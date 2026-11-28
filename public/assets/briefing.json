@@ -1,6 +1,33 @@
 {
-  "checkedAt": "2026-11-28T01:29:14.050753+00:00",
+  "checkedAt": "2026-11-28T15:38:30.711047+00:00",
   "stories": [
+    {
+      "id": "7642d2da0cab337b",
+      "language": "en",
+      "topic": "World",
+      "source": "BBC News",
+      "title": "Argentina's bid to stop Falklands oil drilling rejected",
+      "url": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss",
+      "published": "2026-11-28T13:36:36+00:00"
+    },
+    {
+      "id": "f3d70f2740f257b6",
+      "language": "en",
+      "topic": "World",
+      "source": "BBC News",
+      "title": "Two staff killed in Israeli strike on Gaza medical clinic, MSF says",
+      "url": "https://www.bbc.co.uk/news/articles/cm5y10yydln3o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-11-28T10:34:58+00:00"
+    },
+    {
+      "id": "7479e0f80cfc2f0e",
+      "language": "en",
+      "topic": "World",
+      "source": "BBC News",
+      "title": "Afghanistan explosion kills 10 students and injures more than 100, official says",
+      "url": "https://www.bbc.co.uk/news/articles/ckp80jyz6dl8o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-11-28T14:10:01+00:00"
+    },
     {
       "id": "65e067513a05324a",
       "language": "en",
@@ -11,49 +38,40 @@
       "published": "2026-11-27T21:55:53+00:00"
     },
     {
-      "id": "2eccc11da40e85e3",
+      "id": "3953d8b93f75f499",
       "language": "en",
-      "topic": "World",
+      "topic": "Technology",
       "source": "BBC News",
-      "title": "Zelensky criticises 'strange' Trump-Putin friendship in BBC interview",
-      "url": "https://www.bbc.co.uk/news/articles/c820q9wgrpyyo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-11-27T18:00:40+00:00"
+      "title": "OpenAI counter-sues Apple over alleged theft of trade secrets",
+      "url": "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-11-28T11:35:34+00:00"
     },
     {
-      "id": "1eab93bf7e54c93e",
+      "id": "0b2a52c951b978bc",
       "language": "en",
       "topic": "World",
       "source": "BBC News",
-      "title": "Weary of war but with no sign of backing down, Kyiv faces another punishing winter",
-      "url": "https://www.bbc.co.uk/news/articles/c3pw4yrr8kz9o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-11-27T18:42:50+00:00"
+      "title": "Eight killed in Peruvian military helicopter crash",
+      "url": "https://www.bbc.co.uk/news/articles/cwp9d85mlp88o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-11-28T04:19:16+00:00"
     },
     {
-      "id": "5813550398040e4f",
+      "id": "6811ba22810e73a4",
       "language": "en",
-      "topic": "World",
+      "topic": "Technology",
       "source": "BBC News",
-      "title": "'We couldn't give up that easily': Marching bands scramble to cover costs after Thanksgiving parade rearranged",
-      "url": "https://www.bbc.co.uk/news/articles/ckd71ypy9e8eo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-11-27T20:06:31+00:00"
+      "title": "Pensions and benefits services still down after 'cyber incident'",
+      "url": "https://www.bbc.co.uk/news/articles/cm1wrgqyq4d8o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-11-28T13:02:10+00:00"
     },
     {
-      "id": "f53be474bc7fc47c",
+      "id": "bb0be17c4eefba01",
       "language": "en",
-      "topic": "World",
+      "topic": "Technology",
       "source": "BBC News",
-      "title": "Brazil pushes back on Macron calling its meat 'doped'",
-      "url": "https://www.bbc.co.uk/news/articles/c6rrg28npvzeo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-11-27T15:54:15+00:00"
-    },
-    {
-      "id": "6ccc7c31dee7390a",
-      "language": "en",
-      "topic": "World",
-      "source": "BBC News",
-      "title": "'Poison seller' Kenneth Law apologises in court to the families of his victims",
-      "url": "https://www.bbc.co.uk/news/articles/cmx2898wq2qjo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-11-28T00:56:55+00:00"
+      "title": "How gamers are using AI and leaked files to clone Grand Theft Auto 6",
+      "url": "https://www.bbc.co.uk/news/articles/c64gn8pe5eeqo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-11-28T01:30:50+00:00"
     },
     {
       "id": "3c01055c44d74eef",
@@ -83,85 +101,58 @@
       "published": "2026-11-26T09:27:44+00:00"
     },
     {
-      "id": "762ce6d7fedd6d19",
-      "language": "en",
-      "topic": "Technology",
-      "source": "BBC News",
-      "title": "Huawei found guilty of stealing US trade secrets but acquitted of racketeering",
-      "url": "https://www.bbc.co.uk/news/articles/cmy49ngydqzpo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-11-25T10:52:09+00:00"
-    },
-    {
-      "id": "b50e46d04304c434",
-      "language": "en",
-      "topic": "Technology",
-      "source": "BBC News",
-      "title": "EA adds AI-generated John Motson to FC 27 video game",
-      "url": "https://www.bbc.co.uk/news/articles/c65y10j841jpo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-11-25T10:11:34+00:00"
-    },
-    {
-      "id": "58957c3acc4b07d3",
-      "language": "en",
-      "topic": "Technology",
-      "source": "BBC News",
-      "title": "Zoe Kleinman: Nobody is irreplaceable - unless you're Jensen Huang",
-      "url": "https://www.bbc.co.uk/news/articles/c3rrgqj2zx5yo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-11-25T10:03:12+00:00"
-    },
-    {
-      "id": "01b7508bfffaeaa3",
+      "id": "bec49ba5f8edc66f",
       "language": "pt",
       "topic": "Brasil",
       "source": "Agência Brasil",
-      "title": "Dólar cai quase 4% e fecha em R$ 5,51, após anúncio de Trabuco",
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/dolar-cai-quase-4-e-fecha-em-r-551-apos-anuncio-de-trabuco",
-      "published": "2026-11-27T19:47:00-03:00"
+      "title": "Conceição Evaristo 80 anos: escrita literária como grito de liberdade",
+      "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-11/conceicao-evaristo-80-anos-escrita-literaria-como-grito-de-liberdade",
+      "published": "2026-11-28T11:41:00-03:00"
     },
     {
-      "id": "dec506acb34138e9",
+      "id": "21a8895bba1e9464",
       "language": "pt",
       "topic": "Brasil",
       "source": "Agência Brasil",
-      "title": "Distribuidoras de energia oferecem descontos para renegociar dívidas",
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/distribuidoras-de-energia-oferecem-descontos-para-renegociar-dividas",
-      "published": "2026-11-27T19:40:00-03:00"
+      "title": "Mega-Sena sorteia prêmio de R$ 82 milhões neste domingo",
+      "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-11/mega-sena-sorteia-premio-de-r-82-milhoes-neste-domingo",
+      "published": "2026-11-28T11:05:00-03:00"
     },
     {
-      "id": "b77fd7a65b389f48",
+      "id": "9834cc72513b0ac1",
       "language": "pt",
       "topic": "Brasil",
       "source": "Agência Brasil",
-      "title": "Com bandeira tarifária verde, energia não terá custo extra em dezembro",
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/com-bandeira-tarifaria-verde-energia-nao-tera-custo-extra-em-dezembro",
-      "published": "2026-11-27T19:29:00-03:00"
+      "title": "Enade 2026: concluintes devem preencher questionário antes das provas",
+      "url": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-11/enade-2026-concluintes-devem-preencher-questionario-antes-das-provas",
+      "published": "2026-11-28T10:32:00-03:00"
     },
     {
-      "id": "6cadf68b45afd07b",
+      "id": "9cbbfca650948a64",
       "language": "pt",
       "topic": "Brasil",
       "source": "Agência Brasil",
-      "title": "Inauguração da Árvore de Natal da Lagoa terá queima de fogos e drones",
-      "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-11/inauguracao-da-arvore-de-natal-da-lagoa-tera-queima-de-fogos-e-drones",
-      "published": "2026-11-27T18:50:00-03:00"
+      "title": "Festival Arpoarte valoriza trabalho de artesãos do Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-11/festival-arpoarte-valoriza-trabalho-de-artesaos-do-brasil",
+      "published": "2026-11-28T10:25:00-03:00"
     },
     {
-      "id": "010a5233e2d41f90",
+      "id": "f7ca153b9b1c8003",
       "language": "pt",
       "topic": "Brasil",
       "source": "Agência Brasil",
-      "title": "Ato marca um ano do duplo feminicídio de servidoras no Cefet-RJ",
-      "url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-11/ato-marca-um-ano-do-duplo-feminicidio-de-servidoras-no-cefet-rj",
-      "published": "2026-11-27T18:20:00-03:00"
+      "title": "Rádio MEC apresenta novo álbum do compositor Pedro Eleftheriou",
+      "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-11/radio-mec-apresenta-novo-album-do-compositor-pedro-eleftheriou",
+      "published": "2026-11-28T09:46:00-03:00"
     },
     {
-      "id": "e12df41e78a19762",
+      "id": "c6af4a45ac8f2ea3",
       "language": "pt",
       "topic": "Brasil",
       "source": "Agência Brasil",
-      "title": "Vendas do Tesouro Direto registram melhor outubro da história",
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/vendas-do-tesouro-direto-registram-melhor-outubro-da-historia",
-      "published": "2026-11-27T18:01:00-03:00"
+      "title": "Desafio das mudanças climáticas mobiliza setor do turismo de natureza",
+      "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-11/desafio-das-mudancas-climaticas-mobiliza-setor-do-turismo-de-natureza",
+      "published": "2026-11-28T09:30:00-03:00"
     }
   ],
   "unavailable": []
