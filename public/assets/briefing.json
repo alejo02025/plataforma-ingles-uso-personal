@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-11-28T15:38:30.711047+00:00",
+  "checkedAt": "2026-11-28T23:43:52.345500+00:00",
   "stories": [
     {
       "id": "7642d2da0cab337b",
@@ -8,7 +8,16 @@
       "source": "BBC News",
       "title": "Argentina's bid to stop Falklands oil drilling rejected",
       "url": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss",
-      "published": "2026-11-28T13:36:36+00:00"
+      "published": "2026-11-28T18:01:05+00:00"
+    },
+    {
+      "id": "f4acbbbda738b3bd",
+      "language": "en",
+      "topic": "World",
+      "source": "BBC News",
+      "title": "Dozens killed in Myanmar military strikes on wedding venue and school",
+      "url": "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-11-28T16:53:20+00:00"
     },
     {
       "id": "f3d70f2740f257b6",
@@ -20,24 +29,6 @@
       "published": "2026-11-28T10:34:58+00:00"
     },
     {
-      "id": "7479e0f80cfc2f0e",
-      "language": "en",
-      "topic": "World",
-      "source": "BBC News",
-      "title": "Afghanistan explosion kills 10 students and injures more than 100, official says",
-      "url": "https://www.bbc.co.uk/news/articles/ckp80jyz6dl8o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-11-28T14:10:01+00:00"
-    },
-    {
-      "id": "65e067513a05324a",
-      "language": "en",
-      "topic": "World",
-      "source": "BBC News",
-      "title": "Spanish PM and rivals rally supporters in final pitch for votes",
-      "url": "https://www.bbc.co.uk/news/articles/c8wy5p4gdnwvo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-11-27T21:55:53+00:00"
-    },
-    {
       "id": "3953d8b93f75f499",
       "language": "en",
       "topic": "Technology",
@@ -47,13 +38,22 @@
       "published": "2026-11-28T11:35:34+00:00"
     },
     {
-      "id": "0b2a52c951b978bc",
+      "id": "7479e0f80cfc2f0e",
       "language": "en",
       "topic": "World",
       "source": "BBC News",
-      "title": "Eight killed in Peruvian military helicopter crash",
-      "url": "https://www.bbc.co.uk/news/articles/cwp9d85mlp88o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-11-28T04:19:16+00:00"
+      "title": "Afghanistan explosion kills 10 students and injures more than 100, official says",
+      "url": "https://www.bbc.co.uk/news/articles/ckp80jyz6dl8o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-11-28T14:10:01+00:00"
+    },
+    {
+      "id": "43587a9eefb34108",
+      "language": "en",
+      "topic": "World",
+      "source": "BBC News",
+      "title": "Australian wrestler Bronson Reed dies aged 38, WWE says",
+      "url": "https://www.bbc.co.uk/news/articles/cvwy08g70ldko?at_medium=RSS&at_campaign=rss",
+      "published": "2026-11-28T07:31:14+00:00"
     },
     {
       "id": "6811ba22810e73a4",
@@ -62,7 +62,7 @@
       "source": "BBC News",
       "title": "Pensions and benefits services still down after 'cyber incident'",
       "url": "https://www.bbc.co.uk/news/articles/cm1wrgqyq4d8o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-11-28T13:02:10+00:00"
+      "published": "2026-11-28T16:01:09+00:00"
     },
     {
       "id": "bb0be17c4eefba01",
@@ -101,58 +101,58 @@
       "published": "2026-11-26T09:27:44+00:00"
     },
     {
-      "id": "bec49ba5f8edc66f",
+      "id": "e8a1673be964b2f7",
       "language": "pt",
       "topic": "Brasil",
       "source": "Agência Brasil",
-      "title": "Conceição Evaristo 80 anos: escrita literária como grito de liberdade",
-      "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-11/conceicao-evaristo-80-anos-escrita-literaria-como-grito-de-liberdade",
-      "published": "2026-11-28T11:41:00-03:00"
+      "title": "Médicos Sem Fronteiras condena ataque que matou 2 funcionários em Gaza",
+      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-11/medicos-sem-fronteiras-condena-ataque-que-matou-2-funcionarios-em-gaza",
+      "published": "2026-11-28T16:02:00-03:00"
     },
     {
-      "id": "21a8895bba1e9464",
+      "id": "36515df5752c17d5",
       "language": "pt",
       "topic": "Brasil",
       "source": "Agência Brasil",
-      "title": "Mega-Sena sorteia prêmio de R$ 82 milhões neste domingo",
-      "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-11/mega-sena-sorteia-premio-de-r-82-milhoes-neste-domingo",
-      "published": "2026-11-28T11:05:00-03:00"
+      "title": "Grécia encontra dois migrantes mortos e resgata 41 perto de Creta",
+      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-11/grecia-encontra-migrantes-mortos-e-resgata-41-perto-de-creta",
+      "published": "2026-11-28T15:14:00-03:00"
     },
     {
-      "id": "9834cc72513b0ac1",
+      "id": "0d021b77f2d1fa35",
       "language": "pt",
       "topic": "Brasil",
       "source": "Agência Brasil",
-      "title": "Enade 2026: concluintes devem preencher questionário antes das provas",
-      "url": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-11/enade-2026-concluintes-devem-preencher-questionario-antes-das-provas",
-      "published": "2026-11-28T10:32:00-03:00"
+      "title": "“Vocês vão ter muito orgulho dele”, diz Lula sobre Trabuco",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/voces-vao-ter-muito-orgulho-dele-diz-lula-sobre-trabuco",
+      "published": "2026-11-28T15:01:00-03:00"
     },
     {
-      "id": "9cbbfca650948a64",
+      "id": "b9fc18d10c221916",
       "language": "pt",
       "topic": "Brasil",
       "source": "Agência Brasil",
-      "title": "Festival Arpoarte valoriza trabalho de artesãos do Brasil",
-      "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-11/festival-arpoarte-valoriza-trabalho-de-artesaos-do-brasil",
-      "published": "2026-11-28T10:25:00-03:00"
+      "title": "Linha 17-Ouro do Metrô de São Paulo volta a operar após falha",
+      "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-11/linha-17-ouro-do-metro-de-sao-paulo-volta-operar-apos-falha",
+      "published": "2026-11-28T14:57:00-03:00"
     },
     {
-      "id": "f7ca153b9b1c8003",
+      "id": "9610cf4a1831206c",
       "language": "pt",
       "topic": "Brasil",
       "source": "Agência Brasil",
-      "title": "Rádio MEC apresenta novo álbum do compositor Pedro Eleftheriou",
-      "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-11/radio-mec-apresenta-novo-album-do-compositor-pedro-eleftheriou",
-      "published": "2026-11-28T09:46:00-03:00"
+      "title": "Lula pede desculpas por fala sobre saúde de Fernando Henrique Cardoso",
+      "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-11/lula-pede-desculpa-por-fala-sobre-saude-de-fernando-henrique-cardoso",
+      "published": "2026-11-28T13:19:00-03:00"
     },
     {
-      "id": "c6af4a45ac8f2ea3",
+      "id": "8909cb4fa9126a17",
       "language": "pt",
       "topic": "Brasil",
       "source": "Agência Brasil",
-      "title": "Desafio das mudanças climáticas mobiliza setor do turismo de natureza",
-      "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-11/desafio-das-mudancas-climaticas-mobiliza-setor-do-turismo-de-natureza",
-      "published": "2026-11-28T09:30:00-03:00"
+      "title": "Estados fazem Dia D contra dengue, zika e chikungunya",
+      "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-11/estados-fazem-dia-d-contra-dengue-zika-e-chikungunya",
+      "published": "2026-11-28T13:07:00-03:00"
     }
   ],
   "unavailable": []
