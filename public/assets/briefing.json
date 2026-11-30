@@ -1,59 +1,77 @@
 {
-  "checkedAt": "2026-11-30T00:24:16.632137+00:00",
+  "checkedAt": "2026-11-30T19:25:20.851168+00:00",
   "stories": [
     {
-      "id": "9fed1dea1be17427",
+      "id": "df94b34a4f57cbb9",
       "language": "en",
       "topic": "World",
       "source": "BBC News",
-      "title": "Israeli leadership rivals discuss differences but no more talks planned, reports say",
-      "url": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-11-29T14:47:03+00:00"
+      "title": "Spain's right wing seeks coalition as PM resigns as party leader over election loss",
+      "url": "https://www.bbc.co.uk/news/articles/cmly52nyq0ldo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-11-30T15:46:43+00:00"
     },
     {
-      "id": "3e3eb4501096b622",
+      "id": "5705bfa9dfb6552e",
       "language": "en",
       "topic": "World",
       "source": "BBC News",
-      "title": "'They just kept killing': Ex-president's murder trial to re-open memories of violent drug war",
-      "url": "https://www.bbc.co.uk/news/articles/cqlym41jnezgo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-11-28T23:14:55+00:00"
+      "title": "Court rejects Sarkozy appeal in Libya campaign financing case",
+      "url": "https://www.bbc.co.uk/news/articles/cmp3vxqnk3p4o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-11-30T15:42:06+00:00"
     },
     {
-      "id": "67d2b7ab9c5749dc",
+      "id": "40f44c984d683e77",
       "language": "en",
       "topic": "World",
       "source": "BBC News",
-      "title": "Taiwan's opposition fends off Beijing critic to hold Taipei mayoralty",
-      "url": "https://www.bbc.co.uk/news/articles/c58j4mw1ndwyo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-11-29T02:17:31+00:00"
+      "title": "Pregnant inmate who took police vehicle recaptured in New Mexico",
+      "url": "https://www.bbc.co.uk/news/articles/c6wy9prq22jgo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-11-30T12:15:33+00:00"
     },
     {
-      "id": "280d002e42020d82",
+      "id": "7643c67b0895d7ce",
       "language": "en",
       "topic": "World",
       "source": "BBC News",
-      "title": "Switzerland votes to ease strict arms export rules",
-      "url": "https://www.bbc.co.uk/news/articles/cm93r0zgwnreo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-11-29T14:09:46+00:00"
+      "title": "New Israeli government is opportunity for reset, Unrwa chief tells BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cm2l5pxvw0xlo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-11-30T18:41:40+00:00"
     },
     {
-      "id": "9298aca89c00db4f",
+      "id": "f01f5a94a766dc1b",
       "language": "en",
       "topic": "World",
       "source": "BBC News",
-      "title": "About 2,000 migrants arrive in Crete by boat since Friday, Greek officials say",
-      "url": "https://www.bbc.co.uk/news/articles/c60rk0kgxklzo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-11-29T17:36:28+00:00"
+      "title": "Modi revives bill to dramatically redraw India's political map",
+      "url": "https://www.bbc.co.uk/news/articles/c3y0xk5488v9o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-11-30T10:07:27+00:00"
     },
     {
-      "id": "47c5ecbc05f07e77",
+      "id": "c0d731c610d1cc9e",
       "language": "en",
       "topic": "World",
       "source": "BBC News",
-      "title": "Harry Styles fan injured after falling from balcony at concert",
-      "url": "https://www.bbc.co.uk/news/articles/c6174pld80rko?at_medium=RSS&at_campaign=rss",
-      "published": "2026-11-29T21:00:57+00:00"
+      "title": "More than 100 aftershocks so far recorded after Los Angeles earthquake",
+      "url": "https://www.bbc.co.uk/news/articles/cwp835zjx5d8o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-11-30T10:37:42+00:00"
+    },
+    {
+      "id": "c9140ea065c2ad0a",
+      "language": "en",
+      "topic": "Technology",
+      "source": "BBC News",
+      "title": "DWP cyber attack likely carried out using AI, says Burnham",
+      "url": "https://www.bbc.co.uk/news/articles/cm0evxd9x850o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-11-30T18:23:03+00:00"
+    },
+    {
+      "id": "9491479373814c2c",
+      "language": "en",
+      "topic": "Technology",
+      "source": "BBC News",
+      "title": "Three questions facing Nvidia's Jensen Huang as he appears before Congress",
+      "url": "https://www.bbc.co.uk/news/articles/c6174w90yr4eo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-11-30T10:17:10+00:00"
     },
     {
       "id": "6811ba22810e73a4",
@@ -92,58 +110,58 @@
       "published": "2026-11-28T01:00:00+00:00"
     },
     {
-      "id": "f9646610df2a0ef4",
+      "id": "9e25a9a48086bded",
       "language": "pt",
       "topic": "Brasil",
       "source": "Agência Brasil",
-      "title": "Direita espanhola vence eleições e pode governar com extrema-direita",
-      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-11/direita-espanhola-vence-eleicoes-e-pode-governar-com-extrema-direita",
-      "published": "2026-11-29T19:58:00-03:00"
+      "title": "Governo cria grupo para coordenar posse presidencial de 2027",
+      "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-11/governo-cria-grupo-para-coordenar-posse-presidencial-de-2027",
+      "published": "2026-11-30T15:30:00-03:00"
     },
     {
-      "id": "0cf203d2fb9fe5a0",
+      "id": "f88d14b6b4e08599",
       "language": "pt",
       "topic": "Brasil",
       "source": "Agência Brasil",
-      "title": "Matias Barbosa (MG) decreta situação de emergência e suspende aulas",
-      "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-11/matias-barbosa-mg-decreta-situacao-de-emergencia-e-suspende-aulas",
-      "published": "2026-11-29T19:20:00-03:00"
+      "title": "Caged: Brasil cria 3,2 mil empregos de carteira assinada em outubro",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/caged-brasil-cria-32-mil-empregos-de-carteira-assinada-em-outubro",
+      "published": "2026-11-30T15:30:00-03:00"
     },
     {
-      "id": "4d1ea8aec9a0e924",
+      "id": "8ddee9c10f71e20a",
       "language": "pt",
       "topic": "Brasil",
       "source": "Agência Brasil",
-      "title": "Foguete sul-coreano é lançado com sucesso de Alcântara, no Maranhão",
-      "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-11/foguete-sul-coreano-e-lancado-com-sucesso-de-alcantara-no-maranhao",
-      "published": "2026-11-29T19:07:00-03:00"
+      "title": "Inflação vai apurar preço de vacina, acessório de celular e energético",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/inflacao-vai-apurar-preco-de-vacina-acessorio-de-celular-e-energetico",
+      "published": "2026-11-30T14:50:00-03:00"
     },
     {
-      "id": "e08c1e937c11c6f8",
+      "id": "21a110d792570c5e",
       "language": "pt",
       "topic": "Brasil",
       "source": "Agência Brasil",
-      "title": "Flamengo empata com Coritiba e Pedro vira artilheiro do Brasileirão",
-      "url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-11/flamengo-empata-com-coritiba-e-pedro-vira-artilheiro-do-brasileirao",
-      "published": "2026-11-29T18:28:00-03:00"
+      "title": "MPE pede desaprovação de contas de campanha de Michelle Bolsonaro",
+      "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-11/mpe-pede-desaprovacao-de-contas-de-campanha-de-michelle-bolsonaro",
+      "published": "2026-11-30T14:12:00-03:00"
     },
     {
-      "id": "b3826d1171d970e0",
+      "id": "f8df90244cf46d25",
       "language": "pt",
       "topic": "Brasil",
       "source": "Agência Brasil",
-      "title": "Emissário Submarino de Ipanema é revitalizado após mais de 50 anos",
-      "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-11/emissario-submarino-de-ipanema-e-revitalizado-apos-mais-de-50-anos",
-      "published": "2026-11-29T18:11:00-03:00"
+      "title": "Mais de 9 milhões de estudantes negros estão em escolas sem saneamento",
+      "url": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-11/mais-de-9-milhoes-de-estudantes-negros-estao-em-escolas-sem-saneamento",
+      "published": "2026-11-30T14:10:00-03:00"
     },
     {
-      "id": "b592a6aaf2be8f7c",
+      "id": "655016f6f315d269",
       "language": "pt",
       "topic": "Brasil",
       "source": "Agência Brasil",
-      "title": "Pluxee cancela cartões virtuais após incidente de segurança",
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/pluxee-cancela-cartoes-virtuais-apos-incidente-de-seguranca",
-      "published": "2026-11-29T17:24:00-03:00"
+      "title": "Alison dos Santos é eleito Atleta do Ano pela federação de atletismo",
+      "url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-11/alison-dos-santos-e-eleito-atleta-do-ano-pela-federacao-de-atletismo",
+      "published": "2026-11-30T13:59:00-03:00"
     }
   ],
   "unavailable": []
