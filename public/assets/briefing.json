@@ -1,59 +1,95 @@
 {
-  "checkedAt": "2026-11-30T19:25:20.851168+00:00",
+  "checkedAt": "2026-12-02T02:50:45.732601+00:00",
   "stories": [
     {
-      "id": "df94b34a4f57cbb9",
+      "id": "ad347817a1433584",
       "language": "en",
-      "topic": "World",
+      "topic": "Technology",
       "source": "BBC News",
-      "title": "Spain's right wing seeks coalition as PM resigns as party leader over election loss",
-      "url": "https://www.bbc.co.uk/news/articles/cmly52nyq0ldo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-11-30T15:46:43+00:00"
+      "title": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy",
+      "url": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-01T21:10:26+00:00"
     },
     {
-      "id": "5705bfa9dfb6552e",
+      "id": "c192617080aafa79",
       "language": "en",
       "topic": "World",
       "source": "BBC News",
-      "title": "Court rejects Sarkozy appeal in Libya campaign financing case",
-      "url": "https://www.bbc.co.uk/news/articles/cmp3vxqnk3p4o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-11-30T15:42:06+00:00"
+      "title": "Israeli extremists set fire to West Bank churches as US envoy condemns 'disgusting acts'",
+      "url": "https://www.bbc.co.uk/news/articles/cmn907005893o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-01T13:46:27+00:00"
     },
     {
-      "id": "40f44c984d683e77",
+      "id": "6a8ec85d5dc28b55",
       "language": "en",
       "topic": "World",
       "source": "BBC News",
-      "title": "Pregnant inmate who took police vehicle recaptured in New Mexico",
-      "url": "https://www.bbc.co.uk/news/articles/c6wy9prq22jgo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-11-30T12:15:33+00:00"
+      "title": "Spain's vote-winner vows to govern but not cling to power at all costs",
+      "url": "https://www.bbc.co.uk/news/articles/cm1ew48pzg1jo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-01T15:36:57+00:00"
     },
     {
-      "id": "7643c67b0895d7ce",
+      "id": "d3922a33a4f666f3",
       "language": "en",
       "topic": "World",
       "source": "BBC News",
-      "title": "New Israeli government is opportunity for reset, Unrwa chief tells BBC",
-      "url": "https://www.bbc.co.uk/news/articles/cm2l5pxvw0xlo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-11-30T18:41:40+00:00"
+      "title": "UN says Israel and Hezbollah may have committed war crimes in Lebanon conflict",
+      "url": "https://www.bbc.co.uk/news/articles/cqj6l9z18rn5o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-01T17:47:29+00:00"
     },
     {
-      "id": "f01f5a94a766dc1b",
+      "id": "49c364bb0c867223",
       "language": "en",
       "topic": "World",
       "source": "BBC News",
-      "title": "Modi revives bill to dramatically redraw India's political map",
-      "url": "https://www.bbc.co.uk/news/articles/c3y0xk5488v9o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-11-30T10:07:27+00:00"
+      "title": "Mass trial of more than 560 alleged gang members begins in El Salvador",
+      "url": "https://www.bbc.co.uk/news/articles/cmn50lx161g2o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-01T22:32:29+00:00"
     },
     {
-      "id": "c0d731c610d1cc9e",
+      "id": "4471d5cd4ef2e0c7",
       "language": "en",
       "topic": "World",
       "source": "BBC News",
-      "title": "More than 100 aftershocks so far recorded after Los Angeles earthquake",
-      "url": "https://www.bbc.co.uk/news/articles/cwp835zjx5d8o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-11-30T10:37:42+00:00"
+      "title": "More than 220 migrants die after boat capsizes off Mauritania, official says",
+      "url": "https://www.bbc.co.uk/news/articles/cqkg7d1z4yv1o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-01T17:24:49+00:00"
+    },
+    {
+      "id": "d14b20c7af53ad46",
+      "language": "en",
+      "topic": "Technology",
+      "source": "BBC News",
+      "title": "Could hackers take control of your car?",
+      "url": "https://www.bbc.co.uk/news/articles/cm98x37pn9z2o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-02T00:49:42+00:00"
+    },
+    {
+      "id": "c22b5edc73af7b42",
+      "language": "en",
+      "topic": "Technology",
+      "source": "BBC News",
+      "title": "Canada warns some public websites may go offline after AI cyber threats",
+      "url": "https://www.bbc.co.uk/news/articles/cqpv9dyxm4e3o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-01T19:35:47+00:00"
+    },
+    {
+      "id": "7597a6bf36f05f67",
+      "language": "en",
+      "topic": "Technology",
+      "source": "BBC News",
+      "title": "How Nvidia became a money-making machine worth trillions",
+      "url": "https://www.bbc.co.uk/news/articles/cmlywr43871do?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-01T10:22:28+00:00"
+    },
+    {
+      "id": "f7b72fdc559fb777",
+      "language": "en",
+      "topic": "Technology",
+      "source": "BBC News",
+      "title": "Anthropic says it has found theoretical weaknesses in encryption technology",
+      "url": "https://www.bbc.co.uk/news/articles/c6y80vl349zko?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-01T08:40:34+00:00"
     },
     {
       "id": "c9140ea065c2ad0a",
@@ -65,103 +101,58 @@
       "published": "2026-11-30T18:23:03+00:00"
     },
     {
-      "id": "9491479373814c2c",
-      "language": "en",
-      "topic": "Technology",
-      "source": "BBC News",
-      "title": "Three questions facing Nvidia's Jensen Huang as he appears before Congress",
-      "url": "https://www.bbc.co.uk/news/articles/c6174w90yr4eo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-11-30T10:17:10+00:00"
-    },
-    {
-      "id": "6811ba22810e73a4",
-      "language": "en",
-      "topic": "Technology",
-      "source": "BBC News",
-      "title": "Pensions and benefits services still down after 'cyber incident'",
-      "url": "https://www.bbc.co.uk/news/articles/cm1wrgqyq4d8o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-11-28T16:01:09+00:00"
-    },
-    {
-      "id": "3953d8b93f75f499",
-      "language": "en",
-      "topic": "Technology",
-      "source": "BBC News",
-      "title": "OpenAI counter-sues Apple over alleged theft of trade secrets",
-      "url": "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-11-28T11:35:34+00:00"
-    },
-    {
-      "id": "bb0be17c4eefba01",
-      "language": "en",
-      "topic": "Technology",
-      "source": "BBC News",
-      "title": "How gamers are using AI and leaked files to clone Grand Theft Auto 6",
-      "url": "https://www.bbc.co.uk/news/articles/c64gn8pe5eeqo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-11-28T01:30:50+00:00"
-    },
-    {
-      "id": "7e6740d947b0596d",
-      "language": "en",
-      "topic": "Technology",
-      "source": "BBC News",
-      "title": "Tech Now",
-      "url": "https://www.bbc.co.uk/iplayer/episode/m00353dd?at_medium=RSS&at_campaign=rss",
-      "published": "2026-11-28T01:00:00+00:00"
-    },
-    {
-      "id": "9e25a9a48086bded",
+      "id": "600c4e4b917e017a",
       "language": "pt",
       "topic": "Brasil",
       "source": "Agência Brasil",
-      "title": "Governo cria grupo para coordenar posse presidencial de 2027",
-      "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-11/governo-cria-grupo-para-coordenar-posse-presidencial-de-2027",
-      "published": "2026-11-30T15:30:00-03:00"
+      "title": "Operação da PF investiga organização por fraudes com criptomoedas",
+      "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/operacao-da-pf-investiga-organizacao-por-fraudes-com-criptomoedas",
+      "published": "2026-12-01T21:37:00-03:00"
     },
     {
-      "id": "f88d14b6b4e08599",
+      "id": "9c8fe84692e5cfda",
       "language": "pt",
       "topic": "Brasil",
       "source": "Agência Brasil",
-      "title": "Caged: Brasil cria 3,2 mil empregos de carteira assinada em outubro",
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/caged-brasil-cria-32-mil-empregos-de-carteira-assinada-em-outubro",
-      "published": "2026-11-30T15:30:00-03:00"
+      "title": "Mega-Sena acumula para R$ 96 milhões; confira os números sorteados",
+      "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/mega-sena-acumula-para-r-96-milhoes-confira-os-numeros-sorteados",
+      "published": "2026-12-01T21:33:00-03:00"
     },
     {
-      "id": "8ddee9c10f71e20a",
+      "id": "d43b2e315a1d217e",
       "language": "pt",
       "topic": "Brasil",
       "source": "Agência Brasil",
-      "title": "Inflação vai apurar preço de vacina, acessório de celular e energético",
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/inflacao-vai-apurar-preco-de-vacina-acessorio-de-celular-e-energetico",
-      "published": "2026-11-30T14:50:00-03:00"
+      "title": "Povos indígenas cobram medidas contra queimadas em Santarém",
+      "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/povos-indigenas-cobram-medidas-contra-queimadas-em-santarem",
+      "published": "2026-12-01T20:53:00-03:00"
     },
     {
-      "id": "21a110d792570c5e",
+      "id": "6cfcd4ce1e146c62",
       "language": "pt",
       "topic": "Brasil",
       "source": "Agência Brasil",
-      "title": "MPE pede desaprovação de contas de campanha de Michelle Bolsonaro",
-      "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-11/mpe-pede-desaprovacao-de-contas-de-campanha-de-michelle-bolsonaro",
-      "published": "2026-11-30T14:12:00-03:00"
+      "title": "Força-tarefa da Interpol vai atuar nos 12 países da América do Sul",
+      "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/forca-tarefa-da-interpol-vai-atuar-nos-12-paises-da-america-do-sul",
+      "published": "2026-12-01T20:34:00-03:00"
     },
     {
-      "id": "f8df90244cf46d25",
+      "id": "b32d22938e3c83cf",
       "language": "pt",
       "topic": "Brasil",
       "source": "Agência Brasil",
-      "title": "Mais de 9 milhões de estudantes negros estão em escolas sem saneamento",
-      "url": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-11/mais-de-9-milhoes-de-estudantes-negros-estao-em-escolas-sem-saneamento",
-      "published": "2026-11-30T14:10:00-03:00"
+      "title": "Fundo Amazônia anuncia R$ 94 mi para combate a incêndios florestais",
+      "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/fundo-amazonia-anuncia-r-94-mi-para-combate-incendios-florestais",
+      "published": "2026-12-01T20:05:00-03:00"
     },
     {
-      "id": "655016f6f315d269",
+      "id": "ea8cb5f6e58a5551",
       "language": "pt",
       "topic": "Brasil",
       "source": "Agência Brasil",
-      "title": "Alison dos Santos é eleito Atleta do Ano pela federação de atletismo",
-      "url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-11/alison-dos-santos-e-eleito-atleta-do-ano-pela-federacao-de-atletismo",
-      "published": "2026-11-30T13:59:00-03:00"
+      "title": "Estudo da Firjan estima que El Niño pode reduzir PIB em 1,1%",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/estudo-da-firjan-estima-que-el-nino-pode-reduzir-pib-em-11",
+      "published": "2026-12-01T19:47:00-03:00"
     }
   ],
   "unavailable": []
