@@ -1,167 +1,158 @@
 {
-  "checkedAt": "2026-12-03T07:39:24.067105+00:00",
+  "checkedAt": "2026-12-04T09:43:35.917075+00:00",
   "stories": [
     {
-      "id": "3b355d446a3a1bc5",
+      "id": "eed61d06ca0882ed",
       "language": "en",
       "topic": "World",
       "source": "BBC News",
-      "title": "Rubio warns Ukraine war risks spreading into other countries",
-      "url": "https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-02T23:41:16+00:00"
+      "title": "Five dead in serious incident at Russian nuclear centre, officials say",
+      "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-04T09:21:24+00:00"
     },
     {
-      "id": "66a82598908536d9",
+      "id": "45661b8941e1b127",
       "language": "en",
-      "topic": "World",
+      "topic": "Technology",
       "source": "BBC News",
-      "title": "Norway ousts Nobel Peace Prize chair in rare move",
-      "url": "https://www.bbc.co.uk/news/articles/cw987n7qrqnyo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-03T04:17:36+00:00"
+      "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+      "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-04T07:16:32+00:00"
     },
     {
-      "id": "121a051ec507e3e1",
+      "id": "c5d260915a648773",
       "language": "en",
       "topic": "World",
       "source": "BBC News",
-      "title": "German embassy in Kyiv damaged as 25 killed in Russian attacks across Ukraine, officials say",
-      "url": "https://www.bbc.co.uk/news/articles/cx7v2m90p87qo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-03T00:15:42+00:00"
+      "title": "Hong Kong influencer Abby Choi's ex-husband and in-laws convicted of her murder",
+      "url": "https://www.bbc.co.uk/news/articles/ckm2my74gn6ro?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-04T04:38:48+00:00"
     },
     {
-      "id": "91c15e17662fcbd6",
+      "id": "c898fbbaef292e48",
       "language": "en",
       "topic": "World",
       "source": "BBC News",
-      "title": "'My seven siblings secretly left for Canary Islands, they all died'",
-      "url": "https://www.bbc.co.uk/news/articles/c63egdj4p3wqo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-03T07:16:28+00:00"
+      "title": "US 'concerned' by reported plans to extend BBC licence fee to streaming platforms",
+      "url": "https://www.bbc.co.uk/news/articles/cm5y1526nr29o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-04T07:12:22+00:00"
     },
     {
-      "id": "1ad4ccc42bd8026c",
+      "id": "eecec51205fb75d6",
       "language": "en",
       "topic": "World",
       "source": "BBC News",
-      "title": "Nepal confirms thousands more deaths from August floods",
-      "url": "https://www.bbc.co.uk/news/articles/crvg2xldnkk8o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-03T06:21:46+00:00"
+      "title": "Exiled opposition leader Edmundo González returns to Venezuela",
+      "url": "https://www.bbc.co.uk/news/articles/c3702117kdj5o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-04T04:22:31+00:00"
     },
     {
-      "id": "c6b7270b3c34250b",
+      "id": "9432b5d458c1ec37",
       "language": "en",
       "topic": "World",
       "source": "BBC News",
-      "title": "South Africa police investigate funeral parlour fraud after 122 bodies found in Cape Town",
-      "url": "https://www.bbc.co.uk/news/articles/ck7v2mqd93mgo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-02T14:53:53+00:00"
+      "title": "Carney abandons 2030 climate target as his major projects bill advances",
+      "url": "https://www.bbc.co.uk/news/articles/cmdx1jkl51wlo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-04T01:41:18+00:00"
+    },
+    {
+      "id": "832660188153288c",
+      "language": "en",
+      "topic": "Technology",
+      "source": "BBC News",
+      "title": "Bitcoin hits two-year low over AI encryption fears",
+      "url": "https://www.bbc.co.uk/news/articles/cw5y12262y5no?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-04T09:37:17+00:00"
+    },
+    {
+      "id": "0ee167329570a7e3",
+      "language": "en",
+      "topic": "Technology",
+      "source": "BBC News",
+      "title": "Why people see totally different social media comments",
+      "url": "https://www.bbc.co.uk/news/articles/cwn70dlxn31vo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-04T00:14:54+00:00"
     },
     {
       "id": "482ba59738530064",
       "language": "en",
       "topic": "Technology",
       "source": "BBC News",
-      "title": "US lawmakers say top Nvidia lawyer contradicted Huang as tech boss set for public hearing",
+      "title": "The biggest revelations of Jensen Huang's week in Washington",
       "url": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-03T05:14:35+00:00"
+      "published": "2026-12-03T22:51:27+00:00"
     },
     {
-      "id": "07b45413380ff5bf",
+      "id": "3e132c1ef0fc0360",
       "language": "en",
       "topic": "Technology",
       "source": "BBC News",
-      "title": "Hospitals, schools and power plants to be banned from paying hacker ransoms",
-      "url": "https://www.bbc.co.uk/news/articles/c804wv23dk5yo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-03T00:52:38+00:00"
+      "title": "China seeks to regulate relationships between humans and robots",
+      "url": "https://www.bbc.co.uk/news/articles/ckpdwyxg0nn7o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-03T18:53:03+00:00"
     },
     {
-      "id": "cd47c0b504039c9d",
+      "id": "4dfaa953d317f11c",
       "language": "en",
       "topic": "Technology",
       "source": "BBC News",
-      "title": "Huang's Nvidia comeback sends troubling message to women, tech leaders say",
-      "url": "https://www.bbc.co.uk/news/articles/cr62pdz2d67eo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-03T00:31:07+00:00"
+      "title": "What is the threat to online security and how worried should we be?",
+      "url": "https://www.bbc.co.uk/news/articles/c6wy4gxvxnj1o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-03T17:33:59+00:00"
     },
     {
-      "id": "e8e679ef89a883b3",
-      "language": "en",
-      "topic": "Technology",
-      "source": "BBC News",
-      "title": "'It used to be against my morals': The young defence entrepreneurs",
-      "url": "https://www.bbc.co.uk/news/articles/c6wy070x0j8do?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-03T00:08:05+00:00"
-    },
-    {
-      "id": "c22b5edc73af7b42",
-      "language": "en",
-      "topic": "Technology",
-      "source": "BBC News",
-      "title": "Canada warns some public websites may go offline after AI cyber threats",
-      "url": "https://www.bbc.co.uk/news/articles/cqpv9dyxm4e3o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-02T17:43:28+00:00"
-    },
-    {
-      "id": "3e405e1fa12376f4",
-      "language": "en",
-      "topic": "Technology",
-      "source": "BBC News",
-      "title": "Republicans say Huang was evasive in testimony and had 'wilful blindness' in China spy scandal",
-      "url": "https://www.bbc.co.uk/news/articles/ckjrej1x8zdno?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-02T16:12:07+00:00"
-    },
-    {
-      "id": "c72968cce3c589df",
+      "id": "e56969ba4deff6cc",
       "language": "pt",
       "topic": "Brasil",
       "source": "Agência Brasil",
-      "title": "Brasileirão: Inter é rebaixado e Botafogo cai pela quarta vez",
-      "url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/inter-e-rebaixado-e-botafogo-cai-pela-4-vez",
-      "published": "2026-12-03T00:24:00-03:00"
+      "title": "Mega-Sena acumula para R$ 130 milhões; confira os números sorteados",
+      "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/mega-sena-acumula-para-r-130-milhoes-confira-os-numeros-sorteados",
+      "published": "2026-12-03T21:42:00-03:00"
     },
     {
-      "id": "52a1d42499a2b2d6",
+      "id": "67e8dd5ec76b1695",
       "language": "pt",
       "topic": "Brasil",
       "source": "Agência Brasil",
-      "title": "Maior vencedora, Rebeca Andrade é penta no Prêmio Brasil Olímpico",
-      "url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/maior-vencedora-rebeca-andrade-e-penta-no-premio-brasil-olimpico",
-      "published": "2026-12-02T22:09:00-03:00"
+      "title": "Professor André Aires, espancado no Rio, deixa a CTI após 18 dias",
+      "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/professor-andre-aires-espancado-no-rio-deixa-cti-apos-18-dias",
+      "published": "2026-12-03T21:25:00-03:00"
     },
     {
-      "id": "1c11f57deecea93c",
+      "id": "4998d85ebf403eed",
       "language": "pt",
       "topic": "Brasil",
       "source": "Agência Brasil",
-      "title": "PEC da reparação é prioridade da bancada negra em 2027",
-      "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/pec-da-reparacao-e-prioridade-da-bancada-negra-em-2027",
-      "published": "2026-12-02T21:56:00-03:00"
+      "title": "PR: Cimi denuncia violência policial contra indígenas em reintegração",
+      "url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/pr-cimi-denuncia-violencia-policial-contra-indigenas-em-reintegracao",
+      "published": "2026-12-03T21:07:00-03:00"
     },
     {
-      "id": "b250ffbcfef859a9",
+      "id": "2aadc541a435f2b4",
       "language": "pt",
       "topic": "Brasil",
       "source": "Agência Brasil",
-      "title": "Saque-aniversário FGTS 2027: veja calendário completo e valores",
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/saque-aniversario-fgts-2027-veja-calendario-completo-e-valores",
-      "published": "2026-12-02T21:43:00-03:00"
+      "title": "Governo cita desafios, mas vê conquistas para pessoas com deficiência",
+      "url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/governo-cita-desafios-mas-ve-conquistas-para-pessoas-com-deficiencia",
+      "published": "2026-12-03T20:59:00-03:00"
     },
     {
-      "id": "0c7f1fb9e53a927f",
+      "id": "9ff00bf93f0d4af9",
       "language": "pt",
       "topic": "Brasil",
       "source": "Agência Brasil",
-      "title": "Brasil e França anunciam parceria contra tráfico de pessoas",
-      "url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/brasil-e-franca-anunciam-parceria-contra-trafico-de-pessoas",
-      "published": "2026-12-02T21:31:00-03:00"
+      "title": "Encontro da Rede Nacional de Comunicação Pública pauta futuro do setor",
+      "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/encontro-da-rede-nacional-de-comunicacao-publica-pauta-futuro-do-setor",
+      "published": "2026-12-03T20:23:00-03:00"
     },
     {
-      "id": "b725e997a4d6416b",
+      "id": "20b09d342ed3d003",
       "language": "pt",
       "topic": "Brasil",
       "source": "Agência Brasil",
-      "title": "Novo parecer do PL das big techs limita alcance de fiscalização",
-      "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/novo-parecer-do-pl-das-big-techs-limita-alcance-de-fiscalizacao",
-      "published": "2026-12-02T21:12:00-03:00"
+      "title": "Incêndio de grandes proporções destrói supermercado em Belo Horizonte",
+      "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/incendio-de-grandes-proporcoes-destroi-supermercado-em-belo-horizonte",
+      "published": "2026-12-03T20:21:00-03:00"
     }
   ],
   "unavailable": []
