@@ -1,23 +1,41 @@
 {
-  "checkedAt": "2026-12-05T01:01:59.638530+00:00",
+  "checkedAt": "2026-12-05T15:43:47.745806+00:00",
   "stories": [
     {
-      "id": "eed61d06ca0882ed",
+      "id": "29736c0cc5db0efa",
       "language": "en",
       "topic": "World",
       "source": "BBC News",
-      "title": "Five killed in explosion at Russian nuclear centre, officials say",
-      "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-04T18:19:52+00:00"
+      "title": "Five killed and foreign hostages seized in militant attack on Pakistan mine",
+      "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-05T15:39:33+00:00"
     },
     {
-      "id": "a0c200bd362face4",
+      "id": "4148ddd94ea90e07",
       "language": "en",
       "topic": "World",
       "source": "BBC News",
-      "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
-      "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-04T21:13:36+00:00"
+      "title": "From 'Signalgate' to White House press secretary: Who is Trump's new spokesman Mike Waltz?",
+      "url": "https://www.bbc.co.uk/news/articles/cwvg2vqem094o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-05T10:04:08+00:00"
+    },
+    {
+      "id": "796a49dbbd704344",
+      "language": "en",
+      "topic": "World",
+      "source": "BBC News",
+      "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+      "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-05T12:28:39+00:00"
+    },
+    {
+      "id": "d1090e17b014ac24",
+      "language": "en",
+      "topic": "World",
+      "source": "BBC News",
+      "title": "Highway tunnel fire in China kills 26, state media reports",
+      "url": "https://www.bbc.co.uk/news/articles/cmg46g5657e6o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-05T06:05:38+00:00"
     },
     {
       "id": "766a1e9ebccb6c7d",
@@ -26,25 +44,43 @@
       "source": "BBC News",
       "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
       "url": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-04T22:26:29+00:00"
+      "published": "2026-12-05T03:48:08+00:00"
     },
     {
-      "id": "ed455f8c40fcd36a",
+      "id": "bf7e44cba3785cad",
       "language": "en",
-      "topic": "World",
+      "topic": "Technology",
       "source": "BBC News",
-      "title": "She spent millions on her ex-husband and his family - then they brutally killed her",
-      "url": "https://www.bbc.co.uk/news/articles/cw987pe0mj3go?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-04T19:02:19+00:00"
+      "title": "Keep AI under human control or risk extinction, Anthropic investor warns",
+      "url": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-05T10:59:40+00:00"
     },
     {
-      "id": "70e043270dd2b458",
+      "id": "e4b76c62bde271b9",
       "language": "en",
-      "topic": "World",
+      "topic": "Technology",
       "source": "BBC News",
-      "title": "Russia's claims of Burnham-Macron call 'a new low', say UK and France",
-      "url": "https://www.bbc.co.uk/news/articles/ck987p066nllo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-04T18:34:47+00:00"
+      "title": "Anthropic investor warns of 'human extinction' threat from AI",
+      "url": "https://www.bbc.co.uk/news/videos/cw20x41m4n82o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-05T09:14:54+00:00"
+    },
+    {
+      "id": "397bd2d99a7e2e70",
+      "language": "en",
+      "topic": "Technology",
+      "source": "BBC News",
+      "title": "Meet the face behind a viral AI chatbot",
+      "url": "https://www.bbc.co.uk/news/videos/cm7427nlk0yko?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-05T07:48:33+00:00"
+    },
+    {
+      "id": "482ba59738530064",
+      "language": "en",
+      "topic": "Technology",
+      "source": "BBC News",
+      "title": "The biggest revelations of Jensen Huang's week in Washington",
+      "url": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-05T02:08:26+00:00"
     },
     {
       "id": "4e61f0147b23a2a0",
@@ -65,94 +101,58 @@
       "published": "2026-12-04T18:26:00+00:00"
     },
     {
-      "id": "45661b8941e1b127",
-      "language": "en",
-      "topic": "Technology",
-      "source": "BBC News",
-      "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
-      "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-04T12:41:08+00:00"
-    },
-    {
-      "id": "e06d57bc42557a0e",
-      "language": "en",
-      "topic": "Technology",
-      "source": "BBC News",
-      "title": "Game companies told to do more to protect children from loot boxes",
-      "url": "https://www.bbc.co.uk/news/articles/cq98xjre6jeno?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-04T10:31:29+00:00"
-    },
-    {
-      "id": "832660188153288c",
-      "language": "en",
-      "topic": "Technology",
-      "source": "BBC News",
-      "title": "Bitcoin hits two-year low over AI encryption fears",
-      "url": "https://www.bbc.co.uk/news/articles/cw5y12262y5no?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-04T10:09:32+00:00"
-    },
-    {
-      "id": "0ee167329570a7e3",
-      "language": "en",
-      "topic": "Technology",
-      "source": "BBC News",
-      "title": "Why people see totally different social media comments",
-      "url": "https://www.bbc.co.uk/news/articles/cwn70dlxn31vo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-04T00:14:54+00:00"
-    },
-    {
-      "id": "22e7e2e6e59ad958",
+      "id": "6d28bccdba7f3442",
       "language": "pt",
       "topic": "Brasil",
       "source": "Agência Brasil",
-      "title": "Vigilante é morto por PM após ser rendido por homem armado em SP",
-      "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/vigilante-e-morto-por-pm-apos-ser-rendido-por-homem-armado",
-      "published": "2026-12-04T20:58:00-03:00"
+      "title": "Políticas integradas são fundamentais para formar gestores escolares",
+      "url": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/politicas-integradas-sao-fundamentais-para-formar-gestores-escolares",
+      "published": "2026-12-05T11:32:00-03:00"
     },
     {
-      "id": "8eed367661324b6d",
+      "id": "1fc9784229d00cd3",
       "language": "pt",
       "topic": "Brasil",
       "source": "Agência Brasil",
-      "title": "Lula e Orsi se encontram no Uruguai; nova ponte deve sair do papel",
-      "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-e-orsi-se-encontram-no-uruguai-nova-ponte-deve-sair-do-papel",
-      "published": "2026-12-04T20:51:00-03:00"
+      "title": "Responsáveis por contratos de decoração de Natal em SP são afastados",
+      "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/responsaveis-por-contratos-de-decoracao-de-natal-em-sp-sao-afastados",
+      "published": "2026-12-05T11:30:00-03:00"
     },
     {
-      "id": "2942acc65f8a94d7",
+      "id": "70a4c4edf22c3854",
       "language": "pt",
       "topic": "Brasil",
       "source": "Agência Brasil",
-      "title": "MP aciona Acadêmicos de Niterói por discriminação religiosa em desfile",
-      "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/mp-aciona-academicos-de-niteroi-por-discriminacao-religiosa-em-desfile",
-      "published": "2026-12-04T20:30:00-03:00"
+      "title": "Famílias de 16 vítimas da ditadura recebem certidão corrigida no DF",
+      "url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/familias-de-16-vitimas-da-ditadura-recebem-certidao-corrigida-no-df",
+      "published": "2026-12-05T10:55:00-03:00"
     },
     {
-      "id": "ca92276aa621f626",
+      "id": "c6903e63fe3b92e4",
       "language": "pt",
       "topic": "Brasil",
       "source": "Agência Brasil",
-      "title": "TSE aprova contas da campanha eleitoral da chapa de Lula e Alckmin",
-      "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/tse-aprova-contas-da-campanha-eleitoral-da-chapa-de-lula-e-alckmin",
-      "published": "2026-12-04T20:06:00-03:00"
+      "title": "TV Brasil transmite ao vivo 31ª edição do Trem do Samba neste sábado",
+      "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/tv-brasil-transmite-ao-vivo-31a-edicao-do-trem-do-samba-neste-sabado",
+      "published": "2026-12-05T10:24:00-03:00"
     },
     {
-      "id": "5d6df17a54e07b11",
+      "id": "48e51b38b435082f",
       "language": "pt",
       "topic": "Brasil",
       "source": "Agência Brasil",
-      "title": "Após proibição das bets, 97% dos apostadores pararam ou reduziram jogo",
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/apos-proibicao-das-bets-97-dos-apostadores-pararam-ou-reduziram-jogo",
-      "published": "2026-12-04T19:56:00-03:00"
+      "title": "Operação no Rio mira lavagem de dinheiro pelo Comando Vermelho",
+      "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/operacao-no-rio-mira-lavagem-de-dinheiro-pelo-comando-vermelho",
+      "published": "2026-12-05T10:12:00-03:00"
     },
     {
-      "id": "4e2a4f20c602cb96",
+      "id": "0f2098fea56f57cc",
       "language": "pt",
       "topic": "Brasil",
       "source": "Agência Brasil",
-      "title": "Dólar fecha acima de R$ 5,70 e sobe 3,5% na semana",
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-fecha-acima-de-r-570-e-sobe-35-na-semana",
-      "published": "2026-12-04T19:43:00-03:00"
+      "title": "Berço da futura Transoceânica, Ilhéus já sente impactos do projeto",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/berco-da-futura-transoceanica-ilheus-ja-sente-impactos-do-projeto",
+      "published": "2026-12-05T09:57:00-03:00"
     }
   ],
   "unavailable": []
