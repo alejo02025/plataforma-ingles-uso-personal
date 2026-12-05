@@ -1,14 +1,68 @@
 {
-  "checkedAt": "2026-12-04T09:43:35.917075+00:00",
+  "checkedAt": "2026-12-05T01:01:59.638530+00:00",
   "stories": [
     {
       "id": "eed61d06ca0882ed",
       "language": "en",
       "topic": "World",
       "source": "BBC News",
-      "title": "Five dead in serious incident at Russian nuclear centre, officials say",
+      "title": "Five killed in explosion at Russian nuclear centre, officials say",
       "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-04T09:21:24+00:00"
+      "published": "2026-12-04T18:19:52+00:00"
+    },
+    {
+      "id": "a0c200bd362face4",
+      "language": "en",
+      "topic": "World",
+      "source": "BBC News",
+      "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-04T21:13:36+00:00"
+    },
+    {
+      "id": "766a1e9ebccb6c7d",
+      "language": "en",
+      "topic": "World",
+      "source": "BBC News",
+      "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
+      "url": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-04T22:26:29+00:00"
+    },
+    {
+      "id": "ed455f8c40fcd36a",
+      "language": "en",
+      "topic": "World",
+      "source": "BBC News",
+      "title": "She spent millions on her ex-husband and his family - then they brutally killed her",
+      "url": "https://www.bbc.co.uk/news/articles/cw987pe0mj3go?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-04T19:02:19+00:00"
+    },
+    {
+      "id": "70e043270dd2b458",
+      "language": "en",
+      "topic": "World",
+      "source": "BBC News",
+      "title": "Russia's claims of Burnham-Macron call 'a new low', say UK and France",
+      "url": "https://www.bbc.co.uk/news/articles/ck987p066nllo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-04T18:34:47+00:00"
+    },
+    {
+      "id": "4e61f0147b23a2a0",
+      "language": "en",
+      "topic": "Technology",
+      "source": "BBC News",
+      "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
+      "url": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-04T21:14:42+00:00"
+    },
+    {
+      "id": "cc7f860d4f430a89",
+      "language": "en",
+      "topic": "Technology",
+      "source": "BBC News",
+      "title": "Tech giants agree to 10 rules for AI development after meeting with the King",
+      "url": "https://www.bbc.co.uk/news/articles/cq4gnw481y3mo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-04T18:26:00+00:00"
     },
     {
       "id": "45661b8941e1b127",
@@ -17,43 +71,16 @@
       "source": "BBC News",
       "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
       "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-04T07:16:32+00:00"
+      "published": "2026-12-04T12:41:08+00:00"
     },
     {
-      "id": "c5d260915a648773",
+      "id": "e06d57bc42557a0e",
       "language": "en",
-      "topic": "World",
+      "topic": "Technology",
       "source": "BBC News",
-      "title": "Hong Kong influencer Abby Choi's ex-husband and in-laws convicted of her murder",
-      "url": "https://www.bbc.co.uk/news/articles/ckm2my74gn6ro?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-04T04:38:48+00:00"
-    },
-    {
-      "id": "c898fbbaef292e48",
-      "language": "en",
-      "topic": "World",
-      "source": "BBC News",
-      "title": "US 'concerned' by reported plans to extend BBC licence fee to streaming platforms",
-      "url": "https://www.bbc.co.uk/news/articles/cm5y1526nr29o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-04T07:12:22+00:00"
-    },
-    {
-      "id": "eecec51205fb75d6",
-      "language": "en",
-      "topic": "World",
-      "source": "BBC News",
-      "title": "Exiled opposition leader Edmundo González returns to Venezuela",
-      "url": "https://www.bbc.co.uk/news/articles/c3702117kdj5o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-04T04:22:31+00:00"
-    },
-    {
-      "id": "9432b5d458c1ec37",
-      "language": "en",
-      "topic": "World",
-      "source": "BBC News",
-      "title": "Carney abandons 2030 climate target as his major projects bill advances",
-      "url": "https://www.bbc.co.uk/news/articles/cmdx1jkl51wlo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-04T01:41:18+00:00"
+      "title": "Game companies told to do more to protect children from loot boxes",
+      "url": "https://www.bbc.co.uk/news/articles/cq98xjre6jeno?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-04T10:31:29+00:00"
     },
     {
       "id": "832660188153288c",
@@ -62,7 +89,7 @@
       "source": "BBC News",
       "title": "Bitcoin hits two-year low over AI encryption fears",
       "url": "https://www.bbc.co.uk/news/articles/cw5y12262y5no?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-04T09:37:17+00:00"
+      "published": "2026-12-04T10:09:32+00:00"
     },
     {
       "id": "0ee167329570a7e3",
@@ -74,85 +101,58 @@
       "published": "2026-12-04T00:14:54+00:00"
     },
     {
-      "id": "482ba59738530064",
-      "language": "en",
-      "topic": "Technology",
-      "source": "BBC News",
-      "title": "The biggest revelations of Jensen Huang's week in Washington",
-      "url": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-03T22:51:27+00:00"
-    },
-    {
-      "id": "3e132c1ef0fc0360",
-      "language": "en",
-      "topic": "Technology",
-      "source": "BBC News",
-      "title": "China seeks to regulate relationships between humans and robots",
-      "url": "https://www.bbc.co.uk/news/articles/ckpdwyxg0nn7o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-03T18:53:03+00:00"
-    },
-    {
-      "id": "4dfaa953d317f11c",
-      "language": "en",
-      "topic": "Technology",
-      "source": "BBC News",
-      "title": "What is the threat to online security and how worried should we be?",
-      "url": "https://www.bbc.co.uk/news/articles/c6wy4gxvxnj1o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-03T17:33:59+00:00"
-    },
-    {
-      "id": "e56969ba4deff6cc",
+      "id": "22e7e2e6e59ad958",
       "language": "pt",
       "topic": "Brasil",
       "source": "Agência Brasil",
-      "title": "Mega-Sena acumula para R$ 130 milhões; confira os números sorteados",
-      "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/mega-sena-acumula-para-r-130-milhoes-confira-os-numeros-sorteados",
-      "published": "2026-12-03T21:42:00-03:00"
+      "title": "Vigilante é morto por PM após ser rendido por homem armado em SP",
+      "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/vigilante-e-morto-por-pm-apos-ser-rendido-por-homem-armado",
+      "published": "2026-12-04T20:58:00-03:00"
     },
     {
-      "id": "67e8dd5ec76b1695",
+      "id": "8eed367661324b6d",
       "language": "pt",
       "topic": "Brasil",
       "source": "Agência Brasil",
-      "title": "Professor André Aires, espancado no Rio, deixa a CTI após 18 dias",
-      "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/professor-andre-aires-espancado-no-rio-deixa-cti-apos-18-dias",
-      "published": "2026-12-03T21:25:00-03:00"
+      "title": "Lula e Orsi se encontram no Uruguai; nova ponte deve sair do papel",
+      "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-e-orsi-se-encontram-no-uruguai-nova-ponte-deve-sair-do-papel",
+      "published": "2026-12-04T20:51:00-03:00"
     },
     {
-      "id": "4998d85ebf403eed",
+      "id": "2942acc65f8a94d7",
       "language": "pt",
       "topic": "Brasil",
       "source": "Agência Brasil",
-      "title": "PR: Cimi denuncia violência policial contra indígenas em reintegração",
-      "url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/pr-cimi-denuncia-violencia-policial-contra-indigenas-em-reintegracao",
-      "published": "2026-12-03T21:07:00-03:00"
+      "title": "MP aciona Acadêmicos de Niterói por discriminação religiosa em desfile",
+      "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/mp-aciona-academicos-de-niteroi-por-discriminacao-religiosa-em-desfile",
+      "published": "2026-12-04T20:30:00-03:00"
     },
     {
-      "id": "2aadc541a435f2b4",
+      "id": "ca92276aa621f626",
       "language": "pt",
       "topic": "Brasil",
       "source": "Agência Brasil",
-      "title": "Governo cita desafios, mas vê conquistas para pessoas com deficiência",
-      "url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/governo-cita-desafios-mas-ve-conquistas-para-pessoas-com-deficiencia",
-      "published": "2026-12-03T20:59:00-03:00"
+      "title": "TSE aprova contas da campanha eleitoral da chapa de Lula e Alckmin",
+      "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/tse-aprova-contas-da-campanha-eleitoral-da-chapa-de-lula-e-alckmin",
+      "published": "2026-12-04T20:06:00-03:00"
     },
     {
-      "id": "9ff00bf93f0d4af9",
+      "id": "5d6df17a54e07b11",
       "language": "pt",
       "topic": "Brasil",
       "source": "Agência Brasil",
-      "title": "Encontro da Rede Nacional de Comunicação Pública pauta futuro do setor",
-      "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/encontro-da-rede-nacional-de-comunicacao-publica-pauta-futuro-do-setor",
-      "published": "2026-12-03T20:23:00-03:00"
+      "title": "Após proibição das bets, 97% dos apostadores pararam ou reduziram jogo",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/apos-proibicao-das-bets-97-dos-apostadores-pararam-ou-reduziram-jogo",
+      "published": "2026-12-04T19:56:00-03:00"
     },
     {
-      "id": "20b09d342ed3d003",
+      "id": "4e2a4f20c602cb96",
       "language": "pt",
       "topic": "Brasil",
       "source": "Agência Brasil",
-      "title": "Incêndio de grandes proporções destrói supermercado em Belo Horizonte",
-      "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/incendio-de-grandes-proporcoes-destroi-supermercado-em-belo-horizonte",
-      "published": "2026-12-03T20:21:00-03:00"
+      "title": "Dólar fecha acima de R$ 5,70 e sobe 3,5% na semana",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-fecha-acima-de-r-570-e-sobe-35-na-semana",
+      "published": "2026-12-04T19:43:00-03:00"
     }
   ],
   "unavailable": []
