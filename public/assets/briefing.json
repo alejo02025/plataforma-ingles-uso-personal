@@ -1,14 +1,23 @@
 {
-  "checkedAt": "2026-12-05T15:43:47.745806+00:00",
+  "checkedAt": "2026-12-06T00:12:07.236217+00:00",
   "stories": [
+    {
+      "id": "b957c5cd42e58a3e",
+      "language": "en",
+      "topic": "World",
+      "source": "BBC News",
+      "title": "US military executes Fort Hood attacker by firing squad",
+      "url": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-05T21:48:29+00:00"
+    },
     {
       "id": "29736c0cc5db0efa",
       "language": "en",
       "topic": "World",
       "source": "BBC News",
-      "title": "Five killed and foreign hostages seized in militant attack on Pakistan mine",
+      "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
       "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-05T15:39:33+00:00"
+      "published": "2026-12-05T23:09:51+00:00"
     },
     {
       "id": "4148ddd94ea90e07",
@@ -20,31 +29,40 @@
       "published": "2026-12-05T10:04:08+00:00"
     },
     {
+      "id": "2e96244ecf15393b",
+      "language": "en",
+      "topic": "World",
+      "source": "BBC News",
+      "title": "Luigi Mangione's lawyers ask for 25-year maximum sentence",
+      "url": "https://www.bbc.co.uk/news/articles/crgj3zn13qy1o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-05T20:46:13+00:00"
+    },
+    {
       "id": "796a49dbbd704344",
       "language": "en",
       "topic": "World",
       "source": "BBC News",
       "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
       "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-05T12:28:39+00:00"
+      "published": "2026-12-05T19:04:15+00:00"
     },
     {
-      "id": "d1090e17b014ac24",
+      "id": "aca18c82d4e59638",
       "language": "en",
       "topic": "World",
       "source": "BBC News",
-      "title": "Highway tunnel fire in China kills 26, state media reports",
-      "url": "https://www.bbc.co.uk/news/articles/cmg46g5657e6o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-05T06:05:38+00:00"
+      "title": "Hezbollah says it is launching political movement to defend its existence",
+      "url": "https://www.bbc.co.uk/news/articles/cklyezl0e366o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-05T18:55:01+00:00"
     },
     {
-      "id": "766a1e9ebccb6c7d",
+      "id": "96345447d4b1c3cf",
       "language": "en",
-      "topic": "World",
+      "topic": "Technology",
       "source": "BBC News",
-      "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
-      "url": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-05T03:48:08+00:00"
+      "title": "OpenAI and Anthropic say their discovery prompted US encryption warning",
+      "url": "https://www.bbc.co.uk/news/articles/ckreg03197ygo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-05T20:56:26+00:00"
     },
     {
       "id": "bf7e44cba3785cad",
@@ -92,67 +110,58 @@
       "published": "2026-12-04T21:14:42+00:00"
     },
     {
-      "id": "cc7f860d4f430a89",
-      "language": "en",
-      "topic": "Technology",
-      "source": "BBC News",
-      "title": "Tech giants agree to 10 rules for AI development after meeting with the King",
-      "url": "https://www.bbc.co.uk/news/articles/cq4gnw481y3mo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-04T18:26:00+00:00"
-    },
-    {
-      "id": "6d28bccdba7f3442",
+      "id": "cfd3ae099d12b718",
       "language": "pt",
       "topic": "Brasil",
       "source": "Agência Brasil",
-      "title": "Políticas integradas são fundamentais para formar gestores escolares",
-      "url": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/politicas-integradas-sao-fundamentais-para-formar-gestores-escolares",
-      "published": "2026-12-05T11:32:00-03:00"
+      "title": "Com Robert Scheidt, Brasil vai às quartas do Mundial de Vela no RJ",
+      "url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/com-robert-scheidt-brasil-vai-quartas-do-mundial-de-vela-no-rj",
+      "published": "2026-12-05T20:33:00-03:00"
     },
     {
-      "id": "1fc9784229d00cd3",
+      "id": "cf50595c00f485a6",
       "language": "pt",
       "topic": "Brasil",
       "source": "Agência Brasil",
-      "title": "Responsáveis por contratos de decoração de Natal em SP são afastados",
-      "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/responsaveis-por-contratos-de-decoracao-de-natal-em-sp-sao-afastados",
-      "published": "2026-12-05T11:30:00-03:00"
+      "title": "Lula retira lesão no braço e passa por cirurgia nas pálpebras em SP",
+      "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-retira-lesao-no-braco-e-passa-por-cirurgia-nas-palpebras-em-sp",
+      "published": "2026-12-05T19:05:00-03:00"
     },
     {
-      "id": "70a4c4edf22c3854",
+      "id": "62f7fc6e788338b8",
       "language": "pt",
       "topic": "Brasil",
       "source": "Agência Brasil",
-      "title": "Famílias de 16 vítimas da ditadura recebem certidão corrigida no DF",
-      "url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/familias-de-16-vitimas-da-ditadura-recebem-certidao-corrigida-no-df",
-      "published": "2026-12-05T10:55:00-03:00"
+      "title": "STF: governo do Amazonas contesta responsabilidade por crise de fumaça",
+      "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/stf-governo-do-amazonas-contesta-responsabilidade-por-crise-de-fumaca",
+      "published": "2026-12-05T18:47:00-03:00"
     },
     {
-      "id": "c6903e63fe3b92e4",
+      "id": "e990636ad5f1b93f",
       "language": "pt",
       "topic": "Brasil",
       "source": "Agência Brasil",
-      "title": "TV Brasil transmite ao vivo 31ª edição do Trem do Samba neste sábado",
-      "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/tv-brasil-transmite-ao-vivo-31a-edicao-do-trem-do-samba-neste-sabado",
-      "published": "2026-12-05T10:24:00-03:00"
+      "title": "Shows na Central do Brasil iniciam comemoração do Trem do Samba",
+      "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/shows-na-central-do-brasil-iniciam-comemoracao-do-trem-do-samba",
+      "published": "2026-12-05T18:19:00-03:00"
     },
     {
-      "id": "48e51b38b435082f",
+      "id": "54eb50ee2e44d0bc",
       "language": "pt",
       "topic": "Brasil",
       "source": "Agência Brasil",
-      "title": "Operação no Rio mira lavagem de dinheiro pelo Comando Vermelho",
-      "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/operacao-no-rio-mira-lavagem-de-dinheiro-pelo-comando-vermelho",
-      "published": "2026-12-05T10:12:00-03:00"
+      "title": "Santarém registra 434 casos de intoxicação por fumaça em 2026",
+      "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/santarem-registra-434-casos-de-intoxicacao-por-fumaca-em-2026",
+      "published": "2026-12-05T18:05:00-03:00"
     },
     {
-      "id": "0f2098fea56f57cc",
+      "id": "c0343ae31cad2179",
       "language": "pt",
       "topic": "Brasil",
       "source": "Agência Brasil",
-      "title": "Berço da futura Transoceânica, Ilhéus já sente impactos do projeto",
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/berco-da-futura-transoceanica-ilheus-ja-sente-impactos-do-projeto",
-      "published": "2026-12-05T09:57:00-03:00"
+      "title": "Arte de Mundano reivindica regularização da profissão de brigadista",
+      "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/arte-de-mundano-reivindica-regularizacao-da-profissao-de-brigadista",
+      "published": "2026-12-05T17:00:00-03:00"
     }
   ],
   "unavailable": []
