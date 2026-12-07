@@ -1,59 +1,77 @@
 {
-  "checkedAt": "2026-12-07T00:20:07.284590+00:00",
+  "checkedAt": "2026-12-07T19:48:37.060168+00:00",
   "stories": [
     {
-      "id": "d7cb1ee21da2edb2",
+      "id": "2dafd6881bd60fba",
       "language": "en",
       "topic": "World",
       "source": "BBC News",
-      "title": "Eisenkot says he's ready to form Israeli government",
-      "url": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-06T22:43:46+00:00"
+      "title": "Eisenkot in talks to broaden coalition ahead of vote that would unseat Netanyahu as Israel PM",
+      "url": "https://www.bbc.co.uk/news/articles/cmp3e89w1k08o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-07T15:21:07+00:00"
     },
     {
-      "id": "05dfc9c5994350df",
+      "id": "dfee4d64f3fb8dd6",
       "language": "en",
       "topic": "World",
       "source": "BBC News",
-      "title": "One year on from Bondi Beach shooting, Australia remembers",
-      "url": "https://www.bbc.co.uk/news/videos/c893rw3wkpwxo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-06T13:04:25+00:00"
+      "title": "Eisenkot's plan could make him Israel's next PM - but it's a gamble",
+      "url": "https://www.bbc.co.uk/news/articles/c6n839em4570o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-07T13:10:26+00:00"
     },
     {
-      "id": "d9d7ff00c41bd3a3",
+      "id": "493b00bdfd78656b",
       "language": "en",
-      "topic": "World",
+      "topic": "Technology",
       "source": "BBC News",
-      "title": "Democratic Senate leader Chuck Schumer will not seek re-election in 2028",
-      "url": "https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-06T18:02:44+00:00"
+      "title": "Nvidia shares fall further as Huang's affair delays financial filing",
+      "url": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-07T17:49:22+00:00"
     },
     {
-      "id": "d9e7646d830c6a25",
+      "id": "8a0b016218ab46cf",
       "language": "en",
       "topic": "World",
       "source": "BBC News",
-      "title": "New Yorkers march to honour immigrant chef killed in subway attack",
-      "url": "https://www.bbc.co.uk/news/articles/cr782l5pwg94o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-06T16:45:33+00:00"
+      "title": "Belgian murderer swaps clothes with daughter to escape prison",
+      "url": "https://www.bbc.co.uk/news/articles/cw23j99l87y8o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-07T17:08:23+00:00"
     },
     {
-      "id": "a3442e871461726f",
+      "id": "3006b7137924af4c",
       "language": "en",
       "topic": "World",
       "source": "BBC News",
-      "title": "Hamas military chief killed in overnight Gaza strike",
-      "url": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-06T12:17:02+00:00"
+      "title": "What we know about New York subway killing of chef Liang Jie Cai",
+      "url": "https://www.bbc.co.uk/news/articles/cj5y175vxe9ko?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-07T19:03:43+00:00"
     },
     {
-      "id": "8506ae9e444a904e",
+      "id": "439751a227a33045",
       "language": "en",
       "topic": "World",
       "source": "BBC News",
-      "title": "Iran says women can ride motorcycles - but only if they wear a hijab",
-      "url": "https://www.bbc.co.uk/news/articles/cm9d74128nzpo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-06T16:45:42+00:00"
+      "title": "New stained-glass windows unveiled in Notre-Dame Cathedral",
+      "url": "https://www.bbc.co.uk/news/articles/cmd71jr7p5qzo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-07T13:43:25+00:00"
+    },
+    {
+      "id": "1aa0712a85eb8ebd",
+      "language": "en",
+      "topic": "Technology",
+      "source": "BBC News",
+      "title": "OpenAI boss says US government wants closer ties with AI firms over security risks",
+      "url": "https://www.bbc.co.uk/news/articles/c60mdjxzvrero?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-07T10:47:52+00:00"
+    },
+    {
+      "id": "a677ba5900d56ab6",
+      "language": "en",
+      "topic": "Technology",
+      "source": "BBC News",
+      "title": "India wants to be a chip powerhouse. What's standing in its way?",
+      "url": "https://www.bbc.co.uk/news/articles/c54gn3mwgx8no?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-07T00:28:13+00:00"
     },
     {
       "id": "854ff28b59ce9c27",
@@ -83,85 +101,58 @@
       "published": "2026-12-05T10:59:40+00:00"
     },
     {
-      "id": "e4b76c62bde271b9",
-      "language": "en",
-      "topic": "Technology",
-      "source": "BBC News",
-      "title": "Anthropic investor warns of 'human extinction' threat from AI",
-      "url": "https://www.bbc.co.uk/news/videos/cw20x41m4n82o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-05T09:14:54+00:00"
-    },
-    {
-      "id": "397bd2d99a7e2e70",
-      "language": "en",
-      "topic": "Technology",
-      "source": "BBC News",
-      "title": "Meet the face behind a viral AI chatbot",
-      "url": "https://www.bbc.co.uk/news/videos/cm7427nlk0yko?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-05T07:48:33+00:00"
-    },
-    {
-      "id": "482ba59738530064",
-      "language": "en",
-      "topic": "Technology",
-      "source": "BBC News",
-      "title": "The biggest revelations of Jensen Huang's week in Washington",
-      "url": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-05T02:08:26+00:00"
-    },
-    {
-      "id": "f541371f2d2e447b",
+      "id": "c39b5e00e6c67b27",
       "language": "pt",
       "topic": "Brasil",
       "source": "Agência Brasil",
-      "title": "Palmeiras derrota Grêmio e fatura pentacampeonato na Copa do Brasil",
-      "url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/palmeiras-derrota-gremio-e-fatura-pentacampeonato-na-copa-do-brasil",
-      "published": "2026-12-06T19:40:00-03:00"
+      "title": "Cultura movimenta cadeias produtivas e gera riqueza, diz ministra",
+      "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/cultura-movimenta-cadeias-produtivas-e-gera-riqueza-diz-ministra",
+      "published": "2026-12-07T16:06:00-03:00"
     },
     {
-      "id": "ada8f528bb255e52",
+      "id": "763f44f7d7c68a76",
       "language": "pt",
       "topic": "Brasil",
       "source": "Agência Brasil",
-      "title": "Governo discute neste domingo ações contra queimadas",
-      "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/governo-discute-neste-domingo-acoes-contra-queimadas",
-      "published": "2026-12-06T18:02:00-03:00"
+      "title": "Aterros sanitários no país têm potencial de atender 90% da população",
+      "url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/aterros-sanitarios-no-pais-tem-potencial-de-atender-90-da-populacao",
+      "published": "2026-12-07T16:06:00-03:00"
     },
     {
-      "id": "3c35553fb075bf95",
+      "id": "a544f958e5965f85",
       "language": "pt",
       "topic": "Brasil",
       "source": "Agência Brasil",
-      "title": "Faixa infantil TV Brasil Animada terá conteúdos inéditos",
-      "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/faixa-infantil-tv-brasil-animada-tera-conteudos-ineditos",
-      "published": "2026-12-06T18:00:00-03:00"
+      "title": "Anvisa afasta diretor após denúncias de favorecimento a empresas",
+      "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/anvisa-afasta-diretor-apos-denuncias-de-favorecimento-empresas",
+      "published": "2026-12-07T15:32:00-03:00"
     },
     {
-      "id": "8cda4992ae3a842f",
+      "id": "ed1df4e58344208e",
       "language": "pt",
       "topic": "Brasil",
       "source": "Agência Brasil",
-      "title": "BB alcança resultado histórico em avaliação socioambiental",
-      "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/bb-alcanca-resultado-historico-em-avaliacao-socioambiental",
-      "published": "2026-12-06T17:42:00-03:00"
+      "title": "Nova Indústria Brasil será política de Estado, diz ministro",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/nova-industria-brasil-sera-politica-de-estado-diz-ministro",
+      "published": "2026-12-07T15:31:00-03:00"
     },
     {
-      "id": "dbe6c5be7ab50578",
+      "id": "4d8933c2a47b3e07",
       "language": "pt",
       "topic": "Brasil",
       "source": "Agência Brasil",
-      "title": "Exército israelense mata líder da ala armada do Hamas em Gaza",
-      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/exercito-israelense-mata-lider-da-ala-armada-do-hamas-em-gaza",
-      "published": "2026-12-06T17:04:00-03:00"
+      "title": "Plataforma gigante chega ao pré-sal, e Petrobras quer ampliar produção",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/plataforma-gigante-chega-ao-pre-sal-e-petrobras-quer-ampliar-producao",
+      "published": "2026-12-07T14:18:00-03:00"
     },
     {
-      "id": "9252ad481dcfea78",
+      "id": "47940b4a8fc48788",
       "language": "pt",
       "topic": "Brasil",
       "source": "Agência Brasil",
-      "title": "EUA: Exército fuzila Nidal Hasan, autor de tiroteio em base militar",
-      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/eua-exercito-fuzila-nidal-hasan-autor-de-tiroteio-em-base-militar",
-      "published": "2026-12-06T16:39:00-03:00"
+      "title": "Redução do número de lixões melhora governança de resíduos no país",
+      "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/reducao-do-numero-de-lixoes-melhora-governanca-de-residuos-no-pais",
+      "published": "2026-12-07T13:01:00-03:00"
     }
   ],
   "unavailable": []
