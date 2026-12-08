@@ -1,158 +1,158 @@
 {
-  "checkedAt": "2026-12-07T19:48:37.060168+00:00",
+  "checkedAt": "2026-12-08T18:40:43.766088+00:00",
   "stories": [
     {
-      "id": "2dafd6881bd60fba",
+      "id": "a108088d9a5d68a9",
+      "language": "en",
+      "topic": "Technology",
+      "source": "BBC News",
+      "title": "World on borrowed time with AI safety, Microsoft warns",
+      "url": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-08T17:47:05+00:00"
+    },
+    {
+      "id": "ba8f0df3ef454fe1",
       "language": "en",
       "topic": "World",
       "source": "BBC News",
-      "title": "Eisenkot in talks to broaden coalition ahead of vote that would unseat Netanyahu as Israel PM",
-      "url": "https://www.bbc.co.uk/news/articles/cmp3e89w1k08o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-07T15:21:07+00:00"
+      "title": "Far right takes power in German state for first time since World War Two",
+      "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-08T16:56:50+00:00"
     },
     {
-      "id": "dfee4d64f3fb8dd6",
+      "id": "35bebc41092bb514",
       "language": "en",
       "topic": "World",
       "source": "BBC News",
-      "title": "Eisenkot's plan could make him Israel's next PM - but it's a gamble",
-      "url": "https://www.bbc.co.uk/news/articles/c6n839em4570o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-07T13:10:26+00:00"
+      "title": "Executive linked to Megaspeed charged with conspiring to divert Nvidia chips to China",
+      "url": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-08T17:54:28+00:00"
     },
     {
-      "id": "493b00bdfd78656b",
-      "language": "en",
-      "topic": "Technology",
-      "source": "BBC News",
-      "title": "Nvidia shares fall further as Huang's affair delays financial filing",
-      "url": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-07T17:49:22+00:00"
-    },
-    {
-      "id": "8a0b016218ab46cf",
+      "id": "e613078a766525c7",
       "language": "en",
       "topic": "World",
       "source": "BBC News",
-      "title": "Belgian murderer swaps clothes with daughter to escape prison",
-      "url": "https://www.bbc.co.uk/news/articles/cw23j99l87y8o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-07T17:08:23+00:00"
+      "title": "Batman and Daredevil comic book author Frank Miller dies at 69",
+      "url": "https://www.bbc.co.uk/news/articles/crgj3p5z121eo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-08T18:23:44+00:00"
     },
     {
-      "id": "3006b7137924af4c",
+      "id": "2a0f1a58dc388972",
       "language": "en",
       "topic": "World",
       "source": "BBC News",
-      "title": "What we know about New York subway killing of chef Liang Jie Cai",
-      "url": "https://www.bbc.co.uk/news/articles/cj5y175vxe9ko?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-07T19:03:43+00:00"
+      "title": "Estonia questions whether Nato ready to fend off Russian threat by 2030",
+      "url": "https://www.bbc.co.uk/news/articles/ckvg2zlnn99po?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-08T17:18:43+00:00"
     },
     {
-      "id": "439751a227a33045",
+      "id": "1cf214df6a51cc60",
       "language": "en",
       "topic": "World",
       "source": "BBC News",
-      "title": "New stained-glass windows unveiled in Notre-Dame Cathedral",
-      "url": "https://www.bbc.co.uk/news/articles/cmd71jr7p5qzo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-07T13:43:25+00:00"
+      "title": "French right-winger Lisnard shakes up presidential race and challenges front-runners",
+      "url": "https://www.bbc.co.uk/news/articles/cr930x87qz7go?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-08T15:16:32+00:00"
     },
     {
-      "id": "1aa0712a85eb8ebd",
+      "id": "9560512994255928",
       "language": "en",
       "topic": "Technology",
       "source": "BBC News",
-      "title": "OpenAI boss says US government wants closer ties with AI firms over security risks",
-      "url": "https://www.bbc.co.uk/news/articles/c60mdjxzvrero?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-07T10:47:52+00:00"
+      "title": "Social media ban will be 'emergency brake' for online harm to children, government says",
+      "url": "https://www.bbc.co.uk/news/articles/c620521px5xzo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-08T17:14:28+00:00"
     },
     {
-      "id": "a677ba5900d56ab6",
+      "id": "c23905bb232b34cc",
       "language": "en",
       "topic": "Technology",
       "source": "BBC News",
-      "title": "India wants to be a chip powerhouse. What's standing in its way?",
-      "url": "https://www.bbc.co.uk/news/articles/c54gn3mwgx8no?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-07T00:28:13+00:00"
+      "title": "Retail giant Woolworths and Australia Post hit by suspected cyber-attacks",
+      "url": "https://www.bbc.co.uk/news/articles/ckn90q9y3geyo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-08T11:35:44+00:00"
     },
     {
-      "id": "854ff28b59ce9c27",
+      "id": "881b34dbb2639003",
       "language": "en",
       "topic": "Technology",
       "source": "BBC News",
-      "title": "Hits, misses and hidden gems - the games that made 2026",
-      "url": "https://www.bbc.co.uk/news/articles/cwm25d75l8gro?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-06T10:17:43+00:00"
+      "title": "Nvidia made 'non-public' agreement with China, top lawyer tells Congress",
+      "url": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-08T10:17:17+00:00"
     },
     {
-      "id": "96345447d4b1c3cf",
+      "id": "c60445c896fe722a",
       "language": "en",
       "topic": "Technology",
       "source": "BBC News",
-      "title": "OpenAI and Anthropic say their discovery prompted US encryption warning",
-      "url": "https://www.bbc.co.uk/news/articles/ckreg03197ygo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-05T20:56:26+00:00"
+      "title": "Seven key questions about the UK's social media ban for under-16s",
+      "url": "https://www.bbc.co.uk/news/articles/ckn90qz0e4lyo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-08T09:59:39+00:00"
     },
     {
-      "id": "bf7e44cba3785cad",
+      "id": "413914c438e9a3ce",
       "language": "en",
       "topic": "Technology",
       "source": "BBC News",
-      "title": "Keep AI under human control or risk extinction, Anthropic investor warns",
-      "url": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-05T10:59:40+00:00"
+      "title": "Social media to be banned for under-16s from May",
+      "url": "https://www.bbc.co.uk/news/articles/c6ly59eq830po?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-07T22:30:03+00:00"
     },
     {
-      "id": "c39b5e00e6c67b27",
+      "id": "7d8199a18d6a7537",
       "language": "pt",
       "topic": "Brasil",
       "source": "Agência Brasil",
-      "title": "Cultura movimenta cadeias produtivas e gera riqueza, diz ministra",
-      "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/cultura-movimenta-cadeias-produtivas-e-gera-riqueza-diz-ministra",
-      "published": "2026-12-07T16:06:00-03:00"
+      "title": "Rio: homem que morreu tentando salvar menino em tiroteio é enterrado",
+      "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/rio-homem-que-morreu-tentando-salvar-menino-em-tiroteio-e-enterrado",
+      "published": "2026-12-08T14:27:00-03:00"
     },
     {
-      "id": "763f44f7d7c68a76",
+      "id": "450acba01848c14b",
       "language": "pt",
       "topic": "Brasil",
       "source": "Agência Brasil",
-      "title": "Aterros sanitários no país têm potencial de atender 90% da população",
-      "url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/aterros-sanitarios-no-pais-tem-potencial-de-atender-90-da-populacao",
-      "published": "2026-12-07T16:06:00-03:00"
+      "title": "Ferramenta com IA ajuda na tomada de decisão sobre câncer de mama",
+      "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/ferramenta-com-ia-ajuda-na-tomada-de-decisao-sobre-cancer-de-mama",
+      "published": "2026-12-08T13:52:00-03:00"
     },
     {
-      "id": "a544f958e5965f85",
+      "id": "7b3ff391e1da5c3f",
       "language": "pt",
       "topic": "Brasil",
       "source": "Agência Brasil",
-      "title": "Anvisa afasta diretor após denúncias de favorecimento a empresas",
-      "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/anvisa-afasta-diretor-apos-denuncias-de-favorecimento-empresas",
-      "published": "2026-12-07T15:32:00-03:00"
+      "title": "Homem que ameaçava explodir veículo em Brasília se entrega à polícia",
+      "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/homem-que-ameacava-explodir-veiculo-em-brasilia-se-entrega-policia",
+      "published": "2026-12-08T12:55:00-03:00"
     },
     {
-      "id": "ed1df4e58344208e",
+      "id": "bbbce831b3b5a736",
       "language": "pt",
       "topic": "Brasil",
       "source": "Agência Brasil",
-      "title": "Nova Indústria Brasil será política de Estado, diz ministro",
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/nova-industria-brasil-sera-politica-de-estado-diz-ministro",
-      "published": "2026-12-07T15:31:00-03:00"
+      "title": "SP: cientistas temem projeto que muda financiamento de instituções",
+      "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/sp-cientistas-temem-projeto-que-muda-financiamento-de-institucoes",
+      "published": "2026-12-08T12:48:00-03:00"
     },
     {
-      "id": "4d8933c2a47b3e07",
+      "id": "e77edf18a8e7d973",
       "language": "pt",
       "topic": "Brasil",
       "source": "Agência Brasil",
-      "title": "Plataforma gigante chega ao pré-sal, e Petrobras quer ampliar produção",
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/plataforma-gigante-chega-ao-pre-sal-e-petrobras-quer-ampliar-producao",
-      "published": "2026-12-07T14:18:00-03:00"
+      "title": "DF: homem ameaça explodir veículo, e polícia fecha vias na Esplanada",
+      "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/df-homem-ameaca-explodir-veiculo-e-policia-fecha-vias-na-esplanada",
+      "published": "2026-12-08T11:57:00-03:00"
     },
     {
-      "id": "47940b4a8fc48788",
+      "id": "a7a587371b69f886",
       "language": "pt",
       "topic": "Brasil",
       "source": "Agência Brasil",
-      "title": "Redução do número de lixões melhora governança de resíduos no país",
-      "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/reducao-do-numero-de-lixoes-melhora-governanca-de-residuos-no-pais",
-      "published": "2026-12-07T13:01:00-03:00"
+      "title": "Defesa Civil de SP monitora prejuízos causados por chuvas e ventanias",
+      "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/defesa-civil-de-sp-monitora-prejuizos-causados-por-chuvas-e-ventanias",
+      "published": "2026-12-08T11:36:00-03:00"
     }
   ],
   "unavailable": []
