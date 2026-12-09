@@ -1,158 +1,167 @@
 {
-  "checkedAt": "2026-12-08T18:40:43.766088+00:00",
+  "checkedAt": "2026-12-09T21:14:11.472415+00:00",
   "stories": [
     {
-      "id": "a108088d9a5d68a9",
-      "language": "en",
-      "topic": "Technology",
-      "source": "BBC News",
-      "title": "World on borrowed time with AI safety, Microsoft warns",
-      "url": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-08T17:47:05+00:00"
-    },
-    {
-      "id": "ba8f0df3ef454fe1",
+      "id": "f9e09f50a23d32d3",
       "language": "en",
       "topic": "World",
       "source": "BBC News",
-      "title": "Far right takes power in German state for first time since World War Two",
-      "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-08T16:56:50+00:00"
+      "title": "Israel's Eisenkot expands coalition ahead of vote as deal agreed with ultra-Orthodox party",
+      "url": "https://www.bbc.co.uk/news/articles/c54gn4yvp32jo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-09T18:53:01+00:00"
     },
     {
-      "id": "35bebc41092bb514",
+      "id": "93d435af5717f8b3",
       "language": "en",
       "topic": "World",
       "source": "BBC News",
-      "title": "Executive linked to Megaspeed charged with conspiring to divert Nvidia chips to China",
-      "url": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-08T17:54:28+00:00"
+      "title": "Rubio calls Ukraine's Zelensky 'ungrateful' for questioning Trump's support",
+      "url": "https://www.bbc.co.uk/news/articles/c68943jnvq82o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-09T19:25:51+00:00"
     },
     {
-      "id": "e613078a766525c7",
+      "id": "b6f7d6d4d5f93ecb",
       "language": "en",
       "topic": "World",
       "source": "BBC News",
-      "title": "Batman and Daredevil comic book author Frank Miller dies at 69",
-      "url": "https://www.bbc.co.uk/news/articles/crgj3p5z121eo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-08T18:23:44+00:00"
+      "title": "Iran in public shutdown over flu outbreak and gas shortages",
+      "url": "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-09T12:49:43+00:00"
     },
     {
-      "id": "2a0f1a58dc388972",
+      "id": "b1e3fe24fc008abf",
       "language": "en",
       "topic": "World",
       "source": "BBC News",
-      "title": "Estonia questions whether Nato ready to fend off Russian threat by 2030",
-      "url": "https://www.bbc.co.uk/news/articles/ckvg2zlnn99po?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-08T17:18:43+00:00"
+      "title": "Diana's iconic 'revenge dress' sells for $5.8m at New York auction",
+      "url": "https://www.bbc.co.uk/news/articles/cq8e083wdly0o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-09T19:29:10+00:00"
     },
     {
-      "id": "1cf214df6a51cc60",
+      "id": "65896e5cac3a46d5",
       "language": "en",
       "topic": "World",
       "source": "BBC News",
-      "title": "French right-winger Lisnard shakes up presidential race and challenges front-runners",
-      "url": "https://www.bbc.co.uk/news/articles/cr930x87qz7go?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-08T15:16:32+00:00"
+      "title": "Germany's Merz heavily criticised as far-right AfD takes charge in eastern state",
+      "url": "https://www.bbc.co.uk/news/articles/cw5y177rm3rlo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-09T15:45:58+00:00"
     },
     {
-      "id": "9560512994255928",
+      "id": "245c981f48d89547",
+      "language": "en",
+      "topic": "World",
+      "source": "BBC News",
+      "title": "Elephant grave offers rare glimpse into life of early humans",
+      "url": "https://www.bbc.co.uk/news/articles/cr8943k4890lo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-09T16:15:16+00:00"
+    },
+    {
+      "id": "505938985f46da93",
       "language": "en",
       "topic": "Technology",
       "source": "BBC News",
-      "title": "Social media ban will be 'emergency brake' for online harm to children, government says",
-      "url": "https://www.bbc.co.uk/news/articles/c620521px5xzo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-08T17:14:28+00:00"
+      "title": "NI numbers and account information stolen in Hargreaves Lansdown cyber-attack",
+      "url": "https://www.bbc.co.uk/news/articles/c6vg2zw3z7wqo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-09T19:19:54+00:00"
     },
     {
-      "id": "c23905bb232b34cc",
+      "id": "099188dc1b6a7766",
       "language": "en",
       "topic": "Technology",
       "source": "BBC News",
-      "title": "Retail giant Woolworths and Australia Post hit by suspected cyber-attacks",
-      "url": "https://www.bbc.co.uk/news/articles/ckn90q9y3geyo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-08T11:35:44+00:00"
+      "title": "Businesses told to patch systems over vulnerability in Microsoft software",
+      "url": "https://www.bbc.co.uk/news/articles/c6j9mpxz8e7go?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-09T19:05:08+00:00"
     },
     {
-      "id": "881b34dbb2639003",
+      "id": "cb47a0395a2aefc6",
       "language": "en",
       "topic": "Technology",
       "source": "BBC News",
-      "title": "Nvidia made 'non-public' agreement with China, top lawyer tells Congress",
-      "url": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-08T10:17:17+00:00"
+      "title": "Megaspeed denies links to man accused of diverting Nvidia chips to China",
+      "url": "https://www.bbc.co.uk/news/articles/c6jd7pvllve8o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-09T17:45:48+00:00"
     },
     {
-      "id": "c60445c896fe722a",
+      "id": "68361ac2a332c337",
       "language": "en",
       "topic": "Technology",
       "source": "BBC News",
-      "title": "Seven key questions about the UK's social media ban for under-16s",
-      "url": "https://www.bbc.co.uk/news/articles/ckn90qz0e4lyo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-08T09:59:39+00:00"
+      "title": "AI warning from doctors as families blame ChatGPT for sons' deaths",
+      "url": "https://www.bbc.co.uk/news/articles/cq33gp6jex61o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-09T13:09:45+00:00"
     },
     {
-      "id": "413914c438e9a3ce",
+      "id": "df6ebe13072f3d78",
       "language": "en",
       "topic": "Technology",
       "source": "BBC News",
-      "title": "Social media to be banned for under-16s from May",
-      "url": "https://www.bbc.co.uk/news/articles/c6ly59eq830po?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-07T22:30:03+00:00"
+      "title": "Anthropic tries to block Claude AI from being used to crack security systems",
+      "url": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-09T13:08:04+00:00"
     },
     {
-      "id": "7d8199a18d6a7537",
+      "id": "9c48e4c91b4fcdf0",
+      "language": "en",
+      "topic": "Technology",
+      "source": "BBC News",
+      "title": "TikTok first company to be fined under Australia's social media ban",
+      "url": "https://www.bbc.co.uk/news/articles/c64gn0jqnp09o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-09T11:01:36+00:00"
+    },
+    {
+      "id": "741374f87c3f00ac",
       "language": "pt",
       "topic": "Brasil",
       "source": "Agência Brasil",
-      "title": "Rio: homem que morreu tentando salvar menino em tiroteio é enterrado",
-      "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/rio-homem-que-morreu-tentando-salvar-menino-em-tiroteio-e-enterrado",
-      "published": "2026-12-08T14:27:00-03:00"
+      "title": "Conflitos políticos em universidades quase triplicam em ano eleitoral",
+      "url": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/conflitos-politicos-em-universidades-quase-triplicam-em-ano-eleitoral",
+      "published": "2026-12-09T17:30:00-03:00"
     },
     {
-      "id": "450acba01848c14b",
+      "id": "1ade77a3256d603a",
       "language": "pt",
       "topic": "Brasil",
       "source": "Agência Brasil",
-      "title": "Ferramenta com IA ajuda na tomada de decisão sobre câncer de mama",
-      "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/ferramenta-com-ia-ajuda-na-tomada-de-decisao-sobre-cancer-de-mama",
-      "published": "2026-12-08T13:52:00-03:00"
+      "title": "Quadrinista argentino Liniers expõe obras originais em São Paulo",
+      "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/quadrinista-argentino-liniers-expoe-obras-originais-em-sao-paulo",
+      "published": "2026-12-09T17:23:00-03:00"
     },
     {
-      "id": "7b3ff391e1da5c3f",
+      "id": "3aebc04edd898a53",
       "language": "pt",
       "topic": "Brasil",
       "source": "Agência Brasil",
-      "title": "Homem que ameaçava explodir veículo em Brasília se entrega à polícia",
-      "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/homem-que-ameacava-explodir-veiculo-em-brasilia-se-entrega-policia",
-      "published": "2026-12-08T12:55:00-03:00"
+      "title": "Senado aprova proposta que torna feminicídio e estupro imprescritíveis",
+      "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/senado-aprova-proposta-que-torna-feminicidio-e-estupro-imprescritiveis",
+      "published": "2026-12-09T17:13:00-03:00"
     },
     {
-      "id": "bbbce831b3b5a736",
+      "id": "789fd771629547a6",
       "language": "pt",
       "topic": "Brasil",
       "source": "Agência Brasil",
-      "title": "SP: cientistas temem projeto que muda financiamento de instituções",
-      "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/sp-cientistas-temem-projeto-que-muda-financiamento-de-institucoes",
-      "published": "2026-12-08T12:48:00-03:00"
+      "title": "Papai Noel dos Correios visita crianças em tratamento no Inca",
+      "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/papai-noel-dos-correios-visita-criancas-em-tratamento-no-inca",
+      "published": "2026-12-09T16:36:00-03:00"
     },
     {
-      "id": "e77edf18a8e7d973",
+      "id": "e0126cc703c3c1b1",
       "language": "pt",
       "topic": "Brasil",
       "source": "Agência Brasil",
-      "title": "DF: homem ameaça explodir veículo, e polícia fecha vias na Esplanada",
-      "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/df-homem-ameaca-explodir-veiculo-e-policia-fecha-vias-na-esplanada",
-      "published": "2026-12-08T11:57:00-03:00"
+      "title": "Panorama Coisa de Cinema exibe longa sobre povo kariri-xocó no DF",
+      "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/panorama-coisa-de-cinema-exibe-longa-sobre-povo-kariri-xoco-no-df",
+      "published": "2026-12-09T16:16:00-03:00"
     },
     {
-      "id": "a7a587371b69f886",
+      "id": "48a05e746a2eef19",
       "language": "pt",
       "topic": "Brasil",
       "source": "Agência Brasil",
-      "title": "Defesa Civil de SP monitora prejuízos causados por chuvas e ventanias",
-      "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/defesa-civil-de-sp-monitora-prejuizos-causados-por-chuvas-e-ventanias",
-      "published": "2026-12-08T11:36:00-03:00"
+      "title": "Pacto contra feminicídio reduz prazo de análise de medidas protetivas",
+      "url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/pacto-contra-feminicidio-reduz-prazo-de-analise-de-medidas-protetivas",
+      "published": "2026-12-09T16:12:00-03:00"
     }
   ],
   "unavailable": []
