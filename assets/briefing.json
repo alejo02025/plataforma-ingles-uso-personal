@@ -1,167 +1,158 @@
 {
-  "checkedAt": "2026-12-10T22:57:40.814381+00:00",
+  "checkedAt": "2026-12-11T23:40:06.680955+00:00",
   "stories": [
+    {
+      "id": "72478cf7fc76db50",
+      "language": "en",
+      "topic": "World",
+      "source": "BBC News",
+      "title": "Zelensky condemns 'insane' Russian strike on bus as attacks kill 29 in Ukraine",
+      "url": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-11T22:21:56+00:00"
+    },
+    {
+      "id": "50366b7f7c561a56",
+      "language": "en",
+      "topic": "World",
+      "source": "BBC News",
+      "title": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
+      "url": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-11T22:08:16+00:00"
+    },
+    {
+      "id": "e59bede90fe8c00e",
+      "language": "en",
+      "topic": "Technology",
+      "source": "BBC News",
+      "title": "Harry, Meghan and ex-PMs' passports appear to have been exposed in breach",
+      "url": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-11T20:56:01+00:00"
+    },
     {
       "id": "1404fd2528955dc1",
       "language": "en",
       "topic": "World",
       "source": "BBC News",
-      "title": "Netanyahu ousted as Israel's PM after Gadi Eisenkot wins confidence vote",
+      "title": "Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on",
       "url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-10T21:51:00+00:00"
+      "published": "2026-12-11T11:40:39+00:00"
     },
     {
-      "id": "0f3cefb3748ab584",
+      "id": "801e61d3358db9db",
       "language": "en",
       "topic": "World",
       "source": "BBC News",
-      "title": "Buyer of Princess Diana's $5.8m 'revenge dress' revealed",
-      "url": "https://www.bbc.co.uk/news/articles/c3x29kng1j7vo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-10T21:05:53+00:00"
+      "title": "Eritreans flee to the mountains as military call-up intensifies",
+      "url": "https://www.bbc.co.uk/news/articles/cm894225d17zo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-11T18:56:18+00:00"
     },
     {
-      "id": "1178ce5bc27c2669",
+      "id": "000e27fe00d2d32f",
       "language": "en",
       "topic": "World",
       "source": "BBC News",
-      "title": "Ukrainian strike on Russian city of Taganrog kills 14, authorities say",
-      "url": "https://www.bbc.co.uk/news/articles/cme87k3j64w9o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-10T19:23:11+00:00"
+      "title": "Cyclone lashes Maldives after triggering floods in Sri Lanka",
+      "url": "https://www.bbc.co.uk/news/articles/cw8082m5ydx7o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-11T17:03:26+00:00"
     },
     {
-      "id": "47012cb6681a5784",
-      "language": "en",
-      "topic": "World",
-      "source": "BBC News",
-      "title": "AI firms want Australia to change copyright laws - artists are crying foul",
-      "url": "https://www.bbc.co.uk/news/articles/cq9vwjr4mrgko?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-10T19:28:58+00:00"
-    },
-    {
-      "id": "e3cbb0a81d1ae18c",
-      "language": "en",
-      "topic": "World",
-      "source": "BBC News",
-      "title": "Canada has been quietly building its first ever foreign spy service, Carney says",
-      "url": "https://www.bbc.co.uk/news/articles/cmqj51yddq10o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-10T18:01:01+00:00"
-    },
-    {
-      "id": "e4579d18771bc31a",
-      "language": "en",
-      "topic": "World",
-      "source": "BBC News",
-      "title": "Subject of 'real-life Truman Show' says TV hoax left him angry and embarrassed",
-      "url": "https://www.bbc.co.uk/news/articles/c59vw2yyp737o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-10T15:21:37+00:00"
-    },
-    {
-      "id": "37917bb1d3292ede",
+      "id": "d37307f71a2ad6b0",
       "language": "en",
       "topic": "Technology",
       "source": "BBC News",
-      "title": "ChatGPT spots man is having stroke in chat about tech support",
-      "url": "https://www.bbc.co.uk/news/articles/ckpdw3zzvg26o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-10T16:09:02+00:00"
+      "title": "Jensen Huang was unsure if he had security clearance. How is that possible?",
+      "url": "https://www.bbc.co.uk/news/articles/c3qj51gwwv2eo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-11T21:49:15+00:00"
     },
     {
-      "id": "aa3adc68ffce41f0",
+      "id": "d3d12ce9908fa365",
       "language": "en",
       "topic": "Technology",
       "source": "BBC News",
-      "title": "Hargreaves Lansdown customers struggle to access checking service after cyber-attack",
-      "url": "https://www.bbc.co.uk/news/articles/c8lydr5k9wryo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-10T13:26:22+00:00"
+      "title": "Ryanair reports data breach, affecting half a million passengers",
+      "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-11T21:22:27+00:00"
     },
     {
-      "id": "6faae286879387dd",
+      "id": "b906a594ffe5e0f2",
       "language": "en",
       "topic": "Technology",
       "source": "BBC News",
-      "title": "Data of 1.7 million passengers stolen in Singapore Changi airport hack",
-      "url": "https://www.bbc.co.uk/news/articles/cmde1j27l2r8o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-10T11:25:53+00:00"
+      "title": "Flaws exposed by an 'ethical hacker' highlight increasingly fragile-looking cyber systems",
+      "url": "https://www.bbc.co.uk/news/articles/c6gm3dmwye4yo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-11T16:21:44+00:00"
     },
     {
-      "id": "29b07a9029c8bee2",
+      "id": "c1722b12c9f656b2",
       "language": "en",
       "topic": "Technology",
       "source": "BBC News",
-      "title": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
-      "url": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-10T10:10:25+00:00"
+      "title": "Acorn Computers co-founder Chris Curry dies aged 80",
+      "url": "https://www.bbc.co.uk/news/articles/cw62p1pevy79o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-11T16:02:35+00:00"
     },
     {
-      "id": "cc280349f52849c2",
+      "id": "dfedc909c9b74238",
       "language": "en",
       "topic": "Technology",
       "source": "BBC News",
-      "title": "Ofcom not 'shying away from fight' with tech firms on under-16s social media ban",
-      "url": "https://www.bbc.co.uk/news/articles/c84gnypv12qxo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-10T08:18:07+00:00"
+      "title": "Oil price falls to lowest since August on US-Iran war peace hopes",
+      "url": "https://www.bbc.co.uk/news/articles/c3vg2qy2v857o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-11T13:53:36+00:00"
     },
     {
-      "id": "9c48e4c91b4fcdf0",
-      "language": "en",
-      "topic": "Technology",
-      "source": "BBC News",
-      "title": "More kids on Instagram and TikTok than before Australia's social media ban, survey shows",
-      "url": "https://www.bbc.co.uk/news/articles/c64gn0jqnp09o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-10T03:04:24+00:00"
-    },
-    {
-      "id": "8f4538f8a38852df",
+      "id": "29fac3f36da24505",
       "language": "pt",
       "topic": "Brasil",
       "source": "Agência Brasil",
-      "title": "Indígenas marcam ato na sexta contra o marco temporal em frente ao STF",
-      "url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/indigenas-marcam-ato-na-sexta-contra-o-marco-temporal-em-frente-ao-stf",
-      "published": "2026-12-10T19:08:00-03:00"
+      "title": "Dólar cai para R$ 5,75 nesta sexta-feira, mas sobe 0,74% na semana",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-cai-para-r-575-nesta-sexta-feira-mas-sobe-074-na-semana",
+      "published": "2026-12-11T19:49:00-03:00"
     },
     {
-      "id": "f03326ff26b8ccaf",
+      "id": "cac36559dd0dac9d",
       "language": "pt",
       "topic": "Brasil",
       "source": "Agência Brasil",
-      "title": "Encontro da RNCP faz balanço dos avanços da comunicação pública",
-      "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/ii-encontro-da-rncp-faz-balanco-dos-avancos-da-comunicacao-publica",
-      "published": "2026-12-10T19:06:00-03:00"
+      "title": "Escala 5x2: portaria estende compensação de folgas a mais categorias",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/escala-5x2-portaria-estende-compensacao-de-folgas-mais-categorias",
+      "published": "2026-12-11T19:30:00-03:00"
     },
     {
-      "id": "a6a67f0f20f08a59",
+      "id": "7cc702f322671d9b",
       "language": "pt",
       "topic": "Brasil",
       "source": "Agência Brasil",
-      "title": "Lula e Alckmin são diplomados para novo mandato presidencial",
-      "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-e-alckmin-sao-diplomados-para-novo-mandato-presidencial",
-      "published": "2026-12-10T19:03:00-03:00"
+      "title": "Presença de negros na pós-graduação chega a 35%; brancos são maioria",
+      "url": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/presenca-de-negros-na-pos-graduacao-chega-35-brancos-sao-maioria",
+      "published": "2026-12-11T19:04:00-03:00"
     },
     {
-      "id": "56dccf53f0d06b40",
+      "id": "2c3980a25ea6cbc9",
       "language": "pt",
       "topic": "Brasil",
       "source": "Agência Brasil",
-      "title": "Fazenda: Trabuco manterá chefes da Receita Federal e da PGFN",
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/fazenda-trabuco-mantera-chefes-da-receita-federal-e-da-pgfn",
-      "published": "2026-12-10T18:53:00-03:00"
+      "title": "Brasil luta, mas é eliminado nas quartas do Mundial de Vela no RJ",
+      "url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/brasil-luta-mas-e-eliminado-nas-quartas-do-mundial-de-vela-no-rj",
+      "published": "2026-12-11T18:44:00-03:00"
     },
     {
-      "id": "fb6c530d2cae332d",
+      "id": "2cb5186f67aeed38",
       "language": "pt",
       "topic": "Brasil",
       "source": "Agência Brasil",
-      "title": "Dois homens envolvidos em morte de torcedor do Botafogo são presos",
-      "url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/dois-homens-envolvidos-em-morte-de-torcedor-do-botafogo-sao-presos",
-      "published": "2026-12-10T18:28:00-03:00"
+      "title": "CMN amplia limite de crédito a estados e municípios em R$ 1 bilhão",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/cmn-amplia-limite-de-credito-estados-e-municipios-em-r-1-bilhao",
+      "published": "2026-12-11T18:32:00-03:00"
     },
     {
-      "id": "ab896c51dcdab7b6",
+      "id": "fb570989ea9d6a01",
       "language": "pt",
       "topic": "Brasil",
       "source": "Agência Brasil",
-      "title": "Organizações pedem audiência para denunciar ameaças em favelas",
-      "url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/organizacoes-pedem-audiencia-para-denunciar-ameacas-em-favelas",
-      "published": "2026-12-10T18:21:00-03:00"
+      "title": "Aneel aprova tarifa por horário para unidades com alto consumo",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/aneel-aprova-tarifa-por-horario-para-unidades-com-alto-consumo",
+      "published": "2026-12-11T18:16:00-03:00"
     }
   ],
   "unavailable": []
