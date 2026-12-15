@@ -1,59 +1,104 @@
 {
-  "checkedAt": "2026-12-13T21:50:05.481127+00:00",
+  "checkedAt": "2026-12-15T01:59:35.750942+00:00",
   "stories": [
     {
-      "id": "bd63981ee732bb58",
+      "id": "05d230e0a09635e5",
       "language": "en",
       "topic": "World",
       "source": "BBC News",
-      "title": "Serbia explosion death toll rises to 14 as thousands still displaced",
-      "url": "https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-13T20:59:41+00:00"
+      "title": "Putin tells G20 Ukraine war is not an invasion as Burnham urges him to 'end killing now'",
+      "url": "https://www.bbc.co.uk/news/articles/cwe9kepe14mdo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-15T00:57:29+00:00"
     },
     {
-      "id": "38fbe20c5917b4c1",
+      "id": "361eab2883d63888",
       "language": "en",
       "topic": "World",
       "source": "BBC News",
-      "title": "Smoke rises from site of Serbia blast as cause remains unclear",
-      "url": "https://www.bbc.co.uk/news/videos/cq39gmk09wk7o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-13T10:38:08+00:00"
+      "title": "China earthquake kills 61 as rescuers search for survivors in freezing weather",
+      "url": "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-14T15:03:43+00:00"
     },
     {
-      "id": "0bd615c7995b0526",
+      "id": "8b4b3a03fe794aa5",
       "language": "en",
       "topic": "World",
       "source": "BBC News",
-      "title": "A year on from Bondi shooting, a divided Australia looks for hope",
-      "url": "https://www.bbc.co.uk/news/articles/c3dx1e4l99yno?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-13T19:02:42+00:00"
+      "title": "Israel's new cabinet approves inquiry into 7 October 2023 attack",
+      "url": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-14T16:03:02+00:00"
     },
     {
-      "id": "f9884ee7c775223f",
+      "id": "661000f2e3a52112",
       "language": "en",
       "topic": "World",
       "source": "BBC News",
-      "title": "Republicans win last two House seats of midterms following Louisiana runoffs",
-      "url": "https://www.bbc.co.uk/news/articles/cky86e85y1p2o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-13T11:33:40+00:00"
+      "title": "In the absence of answers, rumours swirl over deadly Serbian explosion",
+      "url": "https://www.bbc.co.uk/news/articles/cm702ly4n49eo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-14T17:55:28+00:00"
     },
     {
-      "id": "61e8bd691f9befda",
+      "id": "57d757d5af94bc72",
       "language": "en",
       "topic": "World",
       "source": "BBC News",
-      "title": "TV actor Lee Majors dies aged 87",
-      "url": "https://www.bbc.co.uk/news/articles/cqx2wzne0v47o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-13T16:43:12+00:00"
+      "title": "Russia confirms Christmas and New Year ceasefires in Ukraine",
+      "url": "https://www.bbc.co.uk/news/articles/ckq6e3jy6gv5o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-14T16:23:19+00:00"
     },
     {
-      "id": "854566d146b42003",
+      "id": "5026d20b9775ac93",
       "language": "en",
       "topic": "World",
       "source": "BBC News",
-      "title": "Canada and India will cut or eliminate most bilateral tariffs, Carney says",
-      "url": "https://www.bbc.co.uk/news/articles/cqp9deerlrgdo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-13T03:36:30+00:00"
+      "title": "Race to find survivors as dozens feared trapped in India coal mine",
+      "url": "https://www.bbc.co.uk/news/articles/c32l5875vrpqo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-14T06:57:45+00:00"
+    },
+    {
+      "id": "9b3f5107501d4776",
+      "language": "en",
+      "topic": "Technology",
+      "source": "BBC News",
+      "title": "Will the Nvidia scandal help rival chip makers?",
+      "url": "https://www.bbc.co.uk/news/articles/cr8682j969d2o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-15T00:03:13+00:00"
+    },
+    {
+      "id": "e7fb4cf5ece8ce15",
+      "language": "en",
+      "topic": "Technology",
+      "source": "BBC News",
+      "title": "UK must build more data centres to support AI, says ex-PM Blair",
+      "url": "https://www.bbc.co.uk/news/articles/cjkgk7zqvweqo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-14T15:57:56+00:00"
+    },
+    {
+      "id": "e6d3c5a3a9868d91",
+      "language": "en",
+      "topic": "Technology",
+      "source": "BBC News",
+      "title": "Meta resolves outage after Instagram, Facebook and WhatsApp go down",
+      "url": "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-14T12:53:07+00:00"
+    },
+    {
+      "id": "81cdaf8cc7a1091a",
+      "language": "en",
+      "topic": "Technology",
+      "source": "BBC News",
+      "title": "Anthropic boss says 'we don't know how' AI models work",
+      "url": "https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-14T04:45:19+00:00"
+    },
+    {
+      "id": "354e588c3df7883c",
+      "language": "en",
+      "topic": "Technology",
+      "source": "BBC News",
+      "title": "Should India's bank customers be worried about their money?",
+      "url": "https://www.bbc.co.uk/news/articles/c6lym1534vj5o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-13T23:34:11+00:00"
     },
     {
       "id": "d3d12ce9908fa365",
@@ -65,103 +110,58 @@
       "published": "2026-12-12T11:14:55+00:00"
     },
     {
-      "id": "d37307f71a2ad6b0",
-      "language": "en",
-      "topic": "Technology",
-      "source": "BBC News",
-      "title": "Jensen Huang was unsure if he had security clearance. How is that possible?",
-      "url": "https://www.bbc.co.uk/news/articles/c3qj51gwwv2eo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-11T21:49:15+00:00"
-    },
-    {
-      "id": "e59bede90fe8c00e",
-      "language": "en",
-      "topic": "Technology",
-      "source": "BBC News",
-      "title": "Harry, Meghan and ex-PMs' passports appear to have been exposed in breach",
-      "url": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-11T20:56:01+00:00"
-    },
-    {
-      "id": "b906a594ffe5e0f2",
-      "language": "en",
-      "topic": "Technology",
-      "source": "BBC News",
-      "title": "Flaws exposed by an 'ethical hacker' highlight increasingly fragile-looking cyber systems",
-      "url": "https://www.bbc.co.uk/news/articles/c6gm3dmwye4yo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-11T16:21:44+00:00"
-    },
-    {
-      "id": "c1722b12c9f656b2",
-      "language": "en",
-      "topic": "Technology",
-      "source": "BBC News",
-      "title": "Acorn Computers co-founder Chris Curry dies aged 80",
-      "url": "https://www.bbc.co.uk/news/articles/cw62p1pevy79o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-11T16:02:35+00:00"
-    },
-    {
-      "id": "dfedc909c9b74238",
-      "language": "en",
-      "topic": "Technology",
-      "source": "BBC News",
-      "title": "Oil price falls to lowest since August on US-Iran war peace hopes",
-      "url": "https://www.bbc.co.uk/news/articles/c3vg2qy2v857o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-11T13:53:36+00:00"
-    },
-    {
-      "id": "3a9dcee1471d9599",
+      "id": "cb7a3ca2606b990c",
       "language": "pt",
       "topic": "Brasil",
       "source": "Agência Brasil",
-      "title": "Título da Copinha coroa ano histórico da Ferroviária na base feminina",
-      "url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/titulo-da-copinha-coroa-ano-historico-da-ferroviaria-na-base-feminina",
-      "published": "2026-12-13T18:02:00-03:00"
+      "title": "Assassinatos de crianças superam média global na América Latina",
+      "url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/assassinatos-de-criancas-superam-media-global-na-america-latina",
+      "published": "2026-12-14T21:01:00-03:00"
     },
     {
-      "id": "e2547d695857680d",
+      "id": "d40e43777b768c93",
       "language": "pt",
       "topic": "Brasil",
       "source": "Agência Brasil",
-      "title": "China habilita mais sete frigoríficos brasileiros para exportação",
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/china-habilita-mais-sete-frigorificos-brasileiros-para-exportacao",
-      "published": "2026-12-13T17:44:00-03:00"
+      "title": "Estado pede desculpas pela chacina da Candelária e anuncia indenização",
+      "url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/estado-pede-desculpas-pela-chacina-da-candelaria-e-anuncia-indenizacao",
+      "published": "2026-12-14T20:37:00-03:00"
     },
     {
-      "id": "e5aabf7f1c6bb187",
+      "id": "0cb80cf9e05b9c76",
       "language": "pt",
       "topic": "Brasil",
       "source": "Agência Brasil",
-      "title": "PA: Força Nacional do SUS amplia assistência a atingidos por queimadas",
-      "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/pa-forca-nacional-do-sus-amplia-assistencia-atingidos-por-queimadas",
-      "published": "2026-12-13T17:25:00-03:00"
+      "title": "Imprensa internacional destaca legado de Raoni na defesa da Amazônia",
+      "url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/imprensa-internacional-destaca-legado-de-raoni-na-defesa-da-amazonia",
+      "published": "2026-12-14T20:11:00-03:00"
     },
     {
-      "id": "848057cda028f535",
+      "id": "2d8d3a502fbabbf0",
       "language": "pt",
       "topic": "Brasil",
       "source": "Agência Brasil",
-      "title": "Brasil terá CEP Digital para identificar endereços com mais precisão",
-      "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/brasil-tera-cep-digital-para-identificar-enderecos-com-mais-precisao",
-      "published": "2026-12-13T16:51:00-03:00"
+      "title": "Calderano encerra 2026 com título inédito para o país no WTT Finals",
+      "url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/calderano-encerra-2026-com-titulo-inedito-para-o-pais-no-wtt-finals",
+      "published": "2026-12-14T20:01:00-03:00"
     },
     {
-      "id": "7632c6f48a7114ae",
+      "id": "e80cc90861d96687",
       "language": "pt",
       "topic": "Brasil",
       "source": "Agência Brasil",
-      "title": "Naufrágio no RS: buscas por 15 pescadores continuam neste domingo",
-      "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/naufragio-no-rs-buscas-por-15-pescadores-continuam-neste-domingo",
-      "published": "2026-12-13T16:37:00-03:00"
+      "title": "Dólar sobe 0,40% e fecha a R$ 5,77 com pressão externa",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-sobe-040-e-fecha-r-577-com-pressao-externa",
+      "published": "2026-12-14T19:44:00-03:00"
     },
     {
-      "id": "3688d369331aa097",
+      "id": "089fb63942e87575",
       "language": "pt",
       "topic": "Brasil",
       "source": "Agência Brasil",
-      "title": "TV Brasil celebra os 91 anos da cantora Alaíde Costa neste domingo",
-      "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/tv-brasil-celebra-os-91-anos-da-cantora-alaide-costa-neste-domingo",
-      "published": "2026-12-13T14:05:00-03:00"
+      "title": "Setor de livros movimentou R$ 4 bi de massa salarial em 2025, diz CBL",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/setor-de-livros-movimentou-r-4-bi-de-massa-salarial-em-2025-diz-cbl",
+      "published": "2026-12-14T19:07:00-03:00"
     }
   ],
   "unavailable": []
