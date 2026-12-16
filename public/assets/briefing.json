@@ -1,59 +1,104 @@
 {
-  "checkedAt": "2026-12-16T02:26:00.885948+00:00",
+  "checkedAt": "2026-12-16T17:21:07.608944+00:00",
   "stories": [
     {
-      "id": "2186d160e5c36550",
+      "id": "751a9a2c623a52f9",
       "language": "en",
       "topic": "World",
       "source": "BBC News",
-      "title": "G20 exposes rifts between Trump and allies on Russia",
-      "url": "https://www.bbc.co.uk/news/videos/c6pv9gd1gg8ko?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-16T01:44:27+00:00"
+      "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
+      "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-16T10:02:36+00:00"
     },
     {
-      "id": "293c17ada0fe1734",
+      "id": "20f02d502c48233e",
       "language": "en",
       "topic": "World",
       "source": "BBC News",
-      "title": "Russia and Ukraine begin largest prisoner exchange of the war",
-      "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-15T21:32:38+00:00"
+      "title": "US Supreme Court agrees to hear Trump's appeal in E Jean Carroll case",
+      "url": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-16T16:54:50+00:00"
     },
     {
-      "id": "3911d3ab548b4af6",
+      "id": "35cdc5e19a42b6b1",
+      "language": "en",
+      "topic": "World",
+      "source": "BBC News",
+      "title": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
+      "url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-16T14:22:58+00:00"
+    },
+    {
+      "id": "26c198d2b25344c0",
+      "language": "en",
+      "topic": "World",
+      "source": "BBC News",
+      "title": "Two UN peacekeepers killed by Israeli artillery fire in southern Syria, Guterres says",
+      "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-16T16:46:13+00:00"
+    },
+    {
+      "id": "5d6cb807ce843966",
+      "language": "en",
+      "topic": "World",
+      "source": "BBC News",
+      "title": "France's National Rally criticised over plan to attend tribute to Auschwitz survivor",
+      "url": "https://www.bbc.co.uk/news/articles/cmpqrg33388yo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-16T14:21:56+00:00"
+    },
+    {
+      "id": "222ff2e2ee43dcbf",
+      "language": "en",
+      "topic": "World",
+      "source": "BBC News",
+      "title": "Florida couple charged after pet raccoon kills baby at nursery",
+      "url": "https://www.bbc.co.uk/news/articles/cxlyl4ey63lqo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-16T14:08:06+00:00"
+    },
+    {
+      "id": "8c65bfef756ae0a9",
       "language": "en",
       "topic": "Technology",
       "source": "BBC News",
-      "title": "Point at which humans can no longer keep pace with AI has begun, Anthropic says",
-      "url": "https://www.bbc.co.uk/news/articles/cq1436k00yvlo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-15T18:02:43+00:00"
+      "title": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
+      "url": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-16T14:46:00+00:00"
     },
     {
-      "id": "87fe5fc055bb8874",
+      "id": "995c0b925577e572",
       "language": "en",
-      "topic": "World",
+      "topic": "Technology",
       "source": "BBC News",
-      "title": "AfD premier plans office to organise 'remigration' from eastern German state",
-      "url": "https://www.bbc.co.uk/news/articles/c64gn10x8v3go?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-15T17:02:38+00:00"
+      "title": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
+      "url": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-16T14:30:12+00:00"
     },
     {
-      "id": "dc2081815fb3974a",
+      "id": "be9b6d6e3c46cdb6",
       "language": "en",
-      "topic": "World",
+      "topic": "Technology",
       "source": "BBC News",
-      "title": "Seeing Leonardo da Vinci's Last Supper to get easier - but more expensive",
-      "url": "https://www.bbc.co.uk/news/articles/cjkgke6146yyo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-15T19:32:53+00:00"
+      "title": "Meta launches changes for teens in US following $18bn settlement",
+      "url": "https://www.bbc.co.uk/news/articles/cjzx9lrrnwl1o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-16T13:31:55+00:00"
     },
     {
-      "id": "0fc3a1fa2cbcfea6",
+      "id": "1d4bf704f89bfd59",
       "language": "en",
-      "topic": "World",
+      "topic": "Technology",
       "source": "BBC News",
-      "title": "Trump agrees to answer questions under oath in BBC defamation lawsuit",
-      "url": "https://www.bbc.co.uk/news/articles/cqze74l94p3ko?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-15T18:22:58+00:00"
+      "title": "Australian retail giant Woolworths says hacked websites will be down until next year",
+      "url": "https://www.bbc.co.uk/news/articles/c804w0xqr0dqo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-16T07:42:40+00:00"
+    },
+    {
+      "id": "660eb7ba47311ead",
+      "language": "en",
+      "topic": "Technology",
+      "source": "BBC News",
+      "title": "'Deepfake' among 100 new AI terms developed for BSL users",
+      "url": "https://www.bbc.co.uk/news/articles/c6kg7leedxvlo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-16T06:21:05+00:00"
     },
     {
       "id": "024b36ea3595e9ec",
@@ -65,94 +110,58 @@
       "published": "2026-12-15T23:08:57+00:00"
     },
     {
-      "id": "2f833277792ac8b7",
-      "language": "en",
-      "topic": "Technology",
-      "source": "BBC News",
-      "title": "Tesla's self-driving system approved for whole of EU",
-      "url": "https://www.bbc.co.uk/news/articles/cmd61d5d6dvxo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-15T14:06:38+00:00"
-    },
-    {
-      "id": "9908bd47c1758c7e",
-      "language": "en",
-      "topic": "Technology",
-      "source": "BBC News",
-      "title": "Dangerous AI incident could be weeks away, warns PM",
-      "url": "https://www.bbc.co.uk/news/articles/cm0ev0nq0e40o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-15T13:21:46+00:00"
-    },
-    {
-      "id": "9de16ee1f6927791",
-      "language": "en",
-      "topic": "Technology",
-      "source": "BBC News",
-      "title": "Karan Johar on ending 'Koffee', single parenting and AI",
-      "url": "https://www.bbc.co.uk/news/videos/ckx27ze80x2zo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-15T10:00:20+00:00"
-    },
-    {
-      "id": "9b3f5107501d4776",
-      "language": "en",
-      "topic": "Technology",
-      "source": "BBC News",
-      "title": "Will the Nvidia scandal help rival chip makers?",
-      "url": "https://www.bbc.co.uk/news/articles/cr8682j969d2o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-15T00:03:13+00:00"
-    },
-    {
-      "id": "86747b29c4d571a4",
+      "id": "3efa2cd010c894e2",
       "language": "pt",
       "topic": "Brasil",
       "source": "Agência Brasil",
-      "title": "Aposta de Campo Grande leva R$ 15 milhões na Mega-Sena, veja números",
-      "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/aposta-de-campo-grande-leva-r-15-milhoes-na-mega-sena-veja-numeros",
-      "published": "2026-12-15T21:56:00-03:00"
+      "title": "IBGE mostra como estão ruas, iluminação e arborização no seu bairro",
+      "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/ibge-mostra-como-estao-ruas-iluminacao-e-arborizacao-no-seu-bairro",
+      "published": "2026-12-16T13:09:00-03:00"
     },
     {
-      "id": "f7654cd50e50245b",
+      "id": "e0e7e2bfb194680a",
       "language": "pt",
       "topic": "Brasil",
       "source": "Agência Brasil",
-      "title": "EBC adota medidas para implantar escala 5x2 para todos os empregados",
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/ebc-adota-medidas-para-implantar-escala-5x2-para-todos-os-empregados",
-      "published": "2026-12-15T21:55:00-03:00"
+      "title": "Dino suspende diplomação de Deltan Dallagnol como senador pelo PR",
+      "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/dino-suspende-diplomacao-de-deltan-dallagnol-como-senador-pelo-pr",
+      "published": "2026-12-16T11:54:00-03:00"
     },
     {
-      "id": "05f6add747fc5ac3",
+      "id": "7377b8227260c55a",
       "language": "pt",
       "topic": "Brasil",
       "source": "Agência Brasil",
-      "title": "PF desarticula quadrilha que agia contra correntistas da Caixa",
-      "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/pf-desarticula-quadrilha-que-agia-contra-correntistas-da-caixa",
-      "published": "2026-12-15T21:44:00-03:00"
+      "title": "Conservação em áreas privadas no Cerrado e Mata Atlântica é ampliada",
+      "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/conservacao-em-areas-privadas-no-cerrado-e-mata-atlantica-e-ampliada",
+      "published": "2026-12-16T11:29:00-03:00"
     },
     {
-      "id": "720c64fee0bb13ea",
+      "id": "dc17c38ac699034a",
       "language": "pt",
       "topic": "Brasil",
       "source": "Agência Brasil",
-      "title": "Com temperatura de 39ºC, Rio entra em protocolo de calor nível 3",
-      "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/com-temperatura-de-39oc-rio-entra-em-protocolo-de-calor-nivel-3",
-      "published": "2026-12-15T20:44:00-03:00"
+      "title": "Toffoli nega liminar para adiar implementação de reforma tributária",
+      "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/toffoli-nega-liminar-para-adiar-implementacao-de-reforma-tributaria",
+      "published": "2026-12-16T11:18:00-03:00"
     },
     {
-      "id": "ca56fc30bd526d5e",
+      "id": "c6e773ab94d1416e",
       "language": "pt",
       "topic": "Brasil",
       "source": "Agência Brasil",
-      "title": "Brasil não assina documento final do G20 divulgado pela Casa Branca",
-      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/brasil-nao-assina-documento-final-do-g20-divulgado-pela-casa-branca",
-      "published": "2026-12-15T20:02:00-03:00"
+      "title": "Um em cada 6 cursos de medicina tem conceito insatisfatório",
+      "url": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/enamed-1-em-cada-6-cursos-de-medicina-tem-conceito-insatisfatorio",
+      "published": "2026-12-16T10:32:00-03:00"
     },
     {
-      "id": "1c30d5bb11abbafe",
+      "id": "e257a9166ad5048c",
       "language": "pt",
       "topic": "Brasil",
       "source": "Agência Brasil",
-      "title": "Estudo aponta empobrecimento de favelas do Rio durante auge das UPPs",
-      "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/estudo-aponta-empobrecimento-de-favelas-do-rio-durante-upps",
-      "published": "2026-12-15T19:33:00-03:00"
+      "title": "Enamed: 49 cursos de medicina ficam com nota máxima no exame",
+      "url": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/enamed-49-cursos-de-medicina-ficam-com-nota-maxima-no-exame",
+      "published": "2026-12-16T10:31:00-03:00"
     }
   ],
   "unavailable": []
