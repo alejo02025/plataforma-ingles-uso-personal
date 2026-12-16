@@ -1,59 +1,95 @@
 {
-  "checkedAt": "2026-12-15T01:59:35.750942+00:00",
+  "checkedAt": "2026-12-16T02:26:00.885948+00:00",
   "stories": [
     {
-      "id": "05d230e0a09635e5",
+      "id": "2186d160e5c36550",
       "language": "en",
       "topic": "World",
       "source": "BBC News",
-      "title": "Putin tells G20 Ukraine war is not an invasion as Burnham urges him to 'end killing now'",
-      "url": "https://www.bbc.co.uk/news/articles/cwe9kepe14mdo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-15T00:57:29+00:00"
+      "title": "G20 exposes rifts between Trump and allies on Russia",
+      "url": "https://www.bbc.co.uk/news/videos/c6pv9gd1gg8ko?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-16T01:44:27+00:00"
     },
     {
-      "id": "361eab2883d63888",
+      "id": "293c17ada0fe1734",
       "language": "en",
       "topic": "World",
       "source": "BBC News",
-      "title": "China earthquake kills 61 as rescuers search for survivors in freezing weather",
-      "url": "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-14T15:03:43+00:00"
+      "title": "Russia and Ukraine begin largest prisoner exchange of the war",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-15T21:32:38+00:00"
     },
     {
-      "id": "8b4b3a03fe794aa5",
+      "id": "3911d3ab548b4af6",
       "language": "en",
-      "topic": "World",
+      "topic": "Technology",
       "source": "BBC News",
-      "title": "Israel's new cabinet approves inquiry into 7 October 2023 attack",
-      "url": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-14T16:03:02+00:00"
+      "title": "Point at which humans can no longer keep pace with AI has begun, Anthropic says",
+      "url": "https://www.bbc.co.uk/news/articles/cq1436k00yvlo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-15T18:02:43+00:00"
     },
     {
-      "id": "661000f2e3a52112",
+      "id": "87fe5fc055bb8874",
       "language": "en",
       "topic": "World",
       "source": "BBC News",
-      "title": "In the absence of answers, rumours swirl over deadly Serbian explosion",
-      "url": "https://www.bbc.co.uk/news/articles/cm702ly4n49eo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-14T17:55:28+00:00"
+      "title": "AfD premier plans office to organise 'remigration' from eastern German state",
+      "url": "https://www.bbc.co.uk/news/articles/c64gn10x8v3go?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-15T17:02:38+00:00"
     },
     {
-      "id": "57d757d5af94bc72",
+      "id": "dc2081815fb3974a",
       "language": "en",
       "topic": "World",
       "source": "BBC News",
-      "title": "Russia confirms Christmas and New Year ceasefires in Ukraine",
-      "url": "https://www.bbc.co.uk/news/articles/ckq6e3jy6gv5o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-14T16:23:19+00:00"
+      "title": "Seeing Leonardo da Vinci's Last Supper to get easier - but more expensive",
+      "url": "https://www.bbc.co.uk/news/articles/cjkgke6146yyo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-15T19:32:53+00:00"
     },
     {
-      "id": "5026d20b9775ac93",
+      "id": "0fc3a1fa2cbcfea6",
       "language": "en",
       "topic": "World",
       "source": "BBC News",
-      "title": "Race to find survivors as dozens feared trapped in India coal mine",
-      "url": "https://www.bbc.co.uk/news/articles/c32l5875vrpqo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-14T06:57:45+00:00"
+      "title": "Trump agrees to answer questions under oath in BBC defamation lawsuit",
+      "url": "https://www.bbc.co.uk/news/articles/cqze74l94p3ko?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-15T18:22:58+00:00"
+    },
+    {
+      "id": "024b36ea3595e9ec",
+      "language": "en",
+      "topic": "Technology",
+      "source": "BBC News",
+      "title": "Watch: Trying out South Korea's free official AI chatbot",
+      "url": "https://www.bbc.co.uk/news/videos/cwe9klvvydxyo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-15T23:08:57+00:00"
+    },
+    {
+      "id": "2f833277792ac8b7",
+      "language": "en",
+      "topic": "Technology",
+      "source": "BBC News",
+      "title": "Tesla's self-driving system approved for whole of EU",
+      "url": "https://www.bbc.co.uk/news/articles/cmd61d5d6dvxo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-15T14:06:38+00:00"
+    },
+    {
+      "id": "9908bd47c1758c7e",
+      "language": "en",
+      "topic": "Technology",
+      "source": "BBC News",
+      "title": "Dangerous AI incident could be weeks away, warns PM",
+      "url": "https://www.bbc.co.uk/news/articles/cm0ev0nq0e40o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-15T13:21:46+00:00"
+    },
+    {
+      "id": "9de16ee1f6927791",
+      "language": "en",
+      "topic": "Technology",
+      "source": "BBC News",
+      "title": "Karan Johar on ending 'Koffee', single parenting and AI",
+      "url": "https://www.bbc.co.uk/news/videos/ckx27ze80x2zo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-15T10:00:20+00:00"
     },
     {
       "id": "9b3f5107501d4776",
@@ -65,103 +101,58 @@
       "published": "2026-12-15T00:03:13+00:00"
     },
     {
-      "id": "e7fb4cf5ece8ce15",
-      "language": "en",
-      "topic": "Technology",
-      "source": "BBC News",
-      "title": "UK must build more data centres to support AI, says ex-PM Blair",
-      "url": "https://www.bbc.co.uk/news/articles/cjkgk7zqvweqo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-14T15:57:56+00:00"
-    },
-    {
-      "id": "e6d3c5a3a9868d91",
-      "language": "en",
-      "topic": "Technology",
-      "source": "BBC News",
-      "title": "Meta resolves outage after Instagram, Facebook and WhatsApp go down",
-      "url": "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-14T12:53:07+00:00"
-    },
-    {
-      "id": "81cdaf8cc7a1091a",
-      "language": "en",
-      "topic": "Technology",
-      "source": "BBC News",
-      "title": "Anthropic boss says 'we don't know how' AI models work",
-      "url": "https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-14T04:45:19+00:00"
-    },
-    {
-      "id": "354e588c3df7883c",
-      "language": "en",
-      "topic": "Technology",
-      "source": "BBC News",
-      "title": "Should India's bank customers be worried about their money?",
-      "url": "https://www.bbc.co.uk/news/articles/c6lym1534vj5o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-13T23:34:11+00:00"
-    },
-    {
-      "id": "d3d12ce9908fa365",
-      "language": "en",
-      "topic": "Technology",
-      "source": "BBC News",
-      "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
-      "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-12T11:14:55+00:00"
-    },
-    {
-      "id": "cb7a3ca2606b990c",
+      "id": "86747b29c4d571a4",
       "language": "pt",
       "topic": "Brasil",
       "source": "Agência Brasil",
-      "title": "Assassinatos de crianças superam média global na América Latina",
-      "url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/assassinatos-de-criancas-superam-media-global-na-america-latina",
-      "published": "2026-12-14T21:01:00-03:00"
+      "title": "Aposta de Campo Grande leva R$ 15 milhões na Mega-Sena, veja números",
+      "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/aposta-de-campo-grande-leva-r-15-milhoes-na-mega-sena-veja-numeros",
+      "published": "2026-12-15T21:56:00-03:00"
     },
     {
-      "id": "d40e43777b768c93",
+      "id": "f7654cd50e50245b",
       "language": "pt",
       "topic": "Brasil",
       "source": "Agência Brasil",
-      "title": "Estado pede desculpas pela chacina da Candelária e anuncia indenização",
-      "url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/estado-pede-desculpas-pela-chacina-da-candelaria-e-anuncia-indenizacao",
-      "published": "2026-12-14T20:37:00-03:00"
+      "title": "EBC adota medidas para implantar escala 5x2 para todos os empregados",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/ebc-adota-medidas-para-implantar-escala-5x2-para-todos-os-empregados",
+      "published": "2026-12-15T21:55:00-03:00"
     },
     {
-      "id": "0cb80cf9e05b9c76",
+      "id": "05f6add747fc5ac3",
       "language": "pt",
       "topic": "Brasil",
       "source": "Agência Brasil",
-      "title": "Imprensa internacional destaca legado de Raoni na defesa da Amazônia",
-      "url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/imprensa-internacional-destaca-legado-de-raoni-na-defesa-da-amazonia",
-      "published": "2026-12-14T20:11:00-03:00"
+      "title": "PF desarticula quadrilha que agia contra correntistas da Caixa",
+      "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/pf-desarticula-quadrilha-que-agia-contra-correntistas-da-caixa",
+      "published": "2026-12-15T21:44:00-03:00"
     },
     {
-      "id": "2d8d3a502fbabbf0",
+      "id": "720c64fee0bb13ea",
       "language": "pt",
       "topic": "Brasil",
       "source": "Agência Brasil",
-      "title": "Calderano encerra 2026 com título inédito para o país no WTT Finals",
-      "url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/calderano-encerra-2026-com-titulo-inedito-para-o-pais-no-wtt-finals",
-      "published": "2026-12-14T20:01:00-03:00"
+      "title": "Com temperatura de 39ºC, Rio entra em protocolo de calor nível 3",
+      "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/com-temperatura-de-39oc-rio-entra-em-protocolo-de-calor-nivel-3",
+      "published": "2026-12-15T20:44:00-03:00"
     },
     {
-      "id": "e80cc90861d96687",
+      "id": "ca56fc30bd526d5e",
       "language": "pt",
       "topic": "Brasil",
       "source": "Agência Brasil",
-      "title": "Dólar sobe 0,40% e fecha a R$ 5,77 com pressão externa",
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-sobe-040-e-fecha-r-577-com-pressao-externa",
-      "published": "2026-12-14T19:44:00-03:00"
+      "title": "Brasil não assina documento final do G20 divulgado pela Casa Branca",
+      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/brasil-nao-assina-documento-final-do-g20-divulgado-pela-casa-branca",
+      "published": "2026-12-15T20:02:00-03:00"
     },
     {
-      "id": "089fb63942e87575",
+      "id": "1c30d5bb11abbafe",
       "language": "pt",
       "topic": "Brasil",
       "source": "Agência Brasil",
-      "title": "Setor de livros movimentou R$ 4 bi de massa salarial em 2025, diz CBL",
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/setor-de-livros-movimentou-r-4-bi-de-massa-salarial-em-2025-diz-cbl",
-      "published": "2026-12-14T19:07:00-03:00"
+      "title": "Estudo aponta empobrecimento de favelas do Rio durante auge das UPPs",
+      "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/estudo-aponta-empobrecimento-de-favelas-do-rio-durante-upps",
+      "published": "2026-12-15T19:33:00-03:00"
     }
   ],
   "unavailable": []
