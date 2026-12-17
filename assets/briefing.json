@@ -1,23 +1,14 @@
 {
-  "checkedAt": "2026-12-17T13:19:19.325798+00:00",
+  "checkedAt": "2026-12-17T22:12:12.069580+00:00",
   "stories": [
     {
-      "id": "1d62149ad2ce4da3",
+      "id": "fc4eec59049231af",
       "language": "en",
       "topic": "World",
       "source": "BBC News",
-      "title": "Congress to vote on overriding Trump after he vetoes new Epstein bill",
-      "url": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-17T12:13:04+00:00"
-    },
-    {
-      "id": "4db56cb9b77c9ea9",
-      "language": "en",
-      "topic": "World",
-      "source": "BBC News",
-      "title": "What's in the new Epstein bill and why is Trump trying to block it?",
-      "url": "https://www.bbc.co.uk/news/articles/cme399v0xq9ro?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-17T10:59:20+00:00"
+      "title": "New Epstein files bill becomes law after US Congress overrides Trump veto",
+      "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-17T21:51:52+00:00"
     },
     {
       "id": "3e0dd0d05e05b378",
@@ -29,13 +20,40 @@
       "published": "2026-12-17T11:20:14+00:00"
     },
     {
-      "id": "d0ecc2c8f228fc2d",
+      "id": "37e08adebce28da5",
       "language": "en",
       "topic": "World",
       "source": "BBC News",
-      "title": "India and EU sign 'mother of all deals' as Trump reshapes global trade",
-      "url": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-17T06:22:05+00:00"
+      "title": "Israel's new government condemned for advancing plans for 3,000 settler homes",
+      "url": "https://www.bbc.co.uk/news/articles/c5gm3327y983o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-17T15:55:52+00:00"
+    },
+    {
+      "id": "469d93b3f8dc51d2",
+      "language": "en",
+      "topic": "World",
+      "source": "BBC News",
+      "title": "Five countries first to receive cash from UN loss and damage climate fund",
+      "url": "https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-17T16:38:34+00:00"
+    },
+    {
+      "id": "8b76c9ab02743720",
+      "language": "en",
+      "topic": "Technology",
+      "source": "BBC News",
+      "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
+      "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-17T21:20:29+00:00"
+    },
+    {
+      "id": "1ca92453e84336ae",
+      "language": "en",
+      "topic": "World",
+      "source": "BBC News",
+      "title": "At least 13 killed by mudslide in Peruvian Andes",
+      "url": "https://www.bbc.co.uk/news/articles/cmz6qq8qlj59o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-17T20:51:07+00:00"
     },
     {
       "id": "1f48d1b778860cc7",
@@ -44,16 +62,7 @@
       "source": "BBC News",
       "title": "TikTok fined €1.9bn and told to stop 'addictive features'",
       "url": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-17T12:29:05+00:00"
-    },
-    {
-      "id": "63cfa04e8668d9c8",
-      "language": "en",
-      "topic": "World",
-      "source": "BBC News",
-      "title": "Trump remark that Ukraine doesn't want peace deal 'nonsense', Zelensky says",
-      "url": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-17T10:58:14+00:00"
+      "published": "2026-12-17T14:03:48+00:00"
     },
     {
       "id": "4ed3184ae4930d40",
@@ -92,67 +101,58 @@
       "published": "2026-12-17T02:23:09+00:00"
     },
     {
-      "id": "8c65bfef756ae0a9",
-      "language": "en",
-      "topic": "Technology",
-      "source": "BBC News",
-      "title": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
-      "url": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-17T01:19:32+00:00"
-    },
-    {
-      "id": "839af58d3a1f4db6",
+      "id": "a485940243c7ea24",
       "language": "pt",
       "topic": "Brasil",
       "source": "Agência Brasil",
-      "title": "Pampa: agricultura avança sobre campos nativos usados como pastos",
-      "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/pampa-agricultura-avanca-sobre-campos-nativos-usados-como-pastos",
-      "published": "2026-12-17T09:15:00-03:00"
+      "title": "Estudantes da Uerj denunciam racismo em grupo de WhatsApp",
+      "url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/estudantes-da-uerj-denunciam-racismo-em-grupo-de-whatsapp",
+      "published": "2026-12-17T18:19:00-03:00"
     },
     {
-      "id": "c514b89fc0c0966f",
+      "id": "4eb342c723b1f34a",
       "language": "pt",
       "topic": "Brasil",
       "source": "Agência Brasil",
-      "title": "Prêmio Jovem Cientista: mulheres vencem nas três categorias",
-      "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/premio-jovem-cientista-mulheres-vencem-nas-tres-categorias",
-      "published": "2026-12-17T09:02:00-03:00"
+      "title": "Gilmar pede sessão urgente para limitar decisões individuais no STF",
+      "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/gilmar-pede-sess%C3%A3o-urgente-para-limitar-decisoes-individuais-no-stf",
+      "published": "2026-12-17T18:16:00-03:00"
     },
     {
-      "id": "82266a8e2de49352",
+      "id": "f2e4399f7f5461f3",
       "language": "pt",
       "topic": "Brasil",
       "source": "Agência Brasil",
-      "title": "Ocupação Luiz Gonzaga é aberta ao público nesta quinta-feira em SP",
-      "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/ocupacao-luiz-gonzaga-e-aberta-ao-publico-nesta-quinta-feira-em-sp",
-      "published": "2026-12-17T08:28:00-03:00"
+      "title": "Conselho do FGTS eleva limite e reduz juros do Minha Casa, Minha Vida",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/conselho-do-fgts-eleva-limite-e-reduz-juros-do-minha-casa-minha-vida",
+      "published": "2026-12-17T18:11:00-03:00"
     },
     {
-      "id": "76b0a45af403eb75",
+      "id": "1a83e08eb7fee8d7",
       "language": "pt",
       "topic": "Brasil",
       "source": "Agência Brasil",
-      "title": "Marcio Pochmann defende criação de big tech pública brasileira",
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/marcio-pochmann-defende-criacao-de-big-tech-publica-brasileira",
-      "published": "2026-12-17T08:02:00-03:00"
+      "title": "Inframerica mantém Aeroporto de Brasília em leilão sem concorrentes",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/inframerica-mantem-aeroporto-de-brasilia-em-leilao-sem-concorrentes",
+      "published": "2026-12-17T17:00:00-03:00"
     },
     {
-      "id": "0a00bae6c8a5b8be",
+      "id": "94d6e5aedf89e848",
       "language": "pt",
       "topic": "Brasil",
       "source": "Agência Brasil",
-      "title": "Livro dos Heróis e Heroínas do Rio de Janeiro ganha versão física",
-      "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/livro-dos-herois-e-heroinas-do-rio-de-janeiro-ganha-versao-fisica",
-      "published": "2026-12-17T07:32:00-03:00"
+      "title": "BRB continuará público após acordo para enfrentar crise, diz Celina",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/brb-continuara-publico-apos-acordo-para-enfrentar-crise-diz-celina",
+      "published": "2026-12-17T16:48:00-03:00"
     },
     {
-      "id": "8613f8cdc822845e",
+      "id": "8d3b0a2e74188b45",
       "language": "pt",
       "topic": "Brasil",
       "source": "Agência Brasil",
-      "title": "São Paulo tem mais de 2,1 mil pessoas desalojadas pelas chuvas",
-      "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/sao-paulo-tem-mais-de-21-mil-pessoas-desalojadas-pelas-chuvas",
-      "published": "2026-12-17T07:30:00-03:00"
+      "title": "Saúde distribuirá 25 mil doses da vacina contra mpox a partir de sexta",
+      "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/saude-distribuira-25-mil-doses-da-vacina-contra-mpox-partir-de-sexta",
+      "published": "2026-12-17T16:30:00-03:00"
     }
   ],
   "unavailable": []
