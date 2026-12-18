@@ -1,68 +1,68 @@
 {
-  "checkedAt": "2026-12-18T12:55:41.546402+00:00",
+  "checkedAt": "2026-12-18T22:07:06.562796+00:00",
   "stories": [
-    {
-      "id": "fc4eec59049231af",
-      "language": "en",
-      "topic": "World",
-      "source": "BBC News",
-      "title": "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
-      "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-18T10:44:25+00:00"
-    },
     {
       "id": "3040a44c85de53a0",
       "language": "en",
       "topic": "World",
       "source": "BBC News",
-      "title": "Ukraine strikes Russian bridge to Crimea, Moscow-installed official says",
+      "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
       "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-18T10:55:10+00:00"
+      "published": "2026-12-18T21:45:15+00:00"
     },
     {
-      "id": "98b3216cadce4f26",
+      "id": "2c631a0759f50e9a",
       "language": "en",
       "topic": "World",
       "source": "BBC News",
-      "title": "German states back commission to assess possible AfD ban",
-      "url": "https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-18T12:44:35+00:00"
+      "title": "Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial",
+      "url": "https://www.bbc.co.uk/news/articles/c6greryl1xlvo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-18T19:55:02+00:00"
     },
     {
-      "id": "6249acce71ee4211",
+      "id": "ce4f5c93d251e836",
       "language": "en",
       "topic": "World",
       "source": "BBC News",
-      "title": "Extra counter-terror resources could not have prevented Bondi attack, antisemitism inquiry says",
-      "url": "https://www.bbc.co.uk/news/articles/cqdj11emnmpno?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-18T08:22:27+00:00"
+      "title": "Rihanna says her 'spirit just fell out of my body' during shooting at her house",
+      "url": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-18T20:23:54+00:00"
     },
     {
-      "id": "d144613ccacb802d",
+      "id": "79ec5dcd8c9bf25f",
       "language": "en",
       "topic": "World",
       "source": "BBC News",
-      "title": "Luigi Mangione faces up to life in prison at Friday sentencing",
-      "url": "https://www.bbc.co.uk/news/articles/cm3eglnlvn8po?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-18T03:13:59+00:00"
+      "title": "Chile firefighters and forestry workers get long jail terms for starting deadly blazes",
+      "url": "https://www.bbc.co.uk/news/articles/cw7v2vep53yvo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-18T21:18:24+00:00"
     },
     {
-      "id": "3367a3b49017c3f6",
+      "id": "234294418701ea6b",
       "language": "en",
       "topic": "World",
       "source": "BBC News",
-      "title": "At least 14 migrants dead as dinghy hits rocks off Italian island",
-      "url": "https://www.bbc.co.uk/news/articles/c9gklllyxd5xo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-18T11:57:00+00:00"
+      "title": "Justin Timberlake tells documentary he was abused as a toddler",
+      "url": "https://www.bbc.co.uk/news/articles/cw05334vvlv8o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-18T12:49:23+00:00"
     },
     {
-      "id": "08639beefc81235c",
+      "id": "112950f810608be6",
+      "language": "en",
+      "topic": "World",
+      "source": "BBC News",
+      "title": "UN peacekeepers to phase out Lebanon withdrawal over next year",
+      "url": "https://www.bbc.co.uk/news/articles/c65y1yde4ke1o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-18T19:57:35+00:00"
+    },
+    {
+      "id": "ace164b97ed47beb",
       "language": "en",
       "topic": "Technology",
       "source": "BBC News",
-      "title": "Meta loses legal challenge against Ofcom's Online Safety Act fines",
-      "url": "https://www.bbc.co.uk/news/articles/cm4gnnnyq5pzo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-18T12:26:05+00:00"
+      "title": "007 will return - James Bond game sequel revealed to be in the works",
+      "url": "https://www.bbc.co.uk/news/articles/cxlyllyzmj93o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-18T18:08:57+00:00"
     },
     {
       "id": "e53cf84bf1adf7cd",
@@ -71,7 +71,16 @@
       "source": "BBC News",
       "title": "We have never seen this many cyber-attacks. This is why they're happening",
       "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-18T11:56:13+00:00"
+      "published": "2026-12-18T16:25:48+00:00"
+    },
+    {
+      "id": "08639beefc81235c",
+      "language": "en",
+      "topic": "Technology",
+      "source": "BBC News",
+      "title": "Meta loses legal challenge against Ofcom's Online Safety Act fines",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gnnnyq5pzo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-18T15:20:54+00:00"
     },
     {
       "id": "7a8779ea8c0c15ab",
@@ -101,67 +110,58 @@
       "published": "2026-12-18T00:02:50+00:00"
     },
     {
-      "id": "8b76c9ab02743720",
-      "language": "en",
-      "topic": "Technology",
-      "source": "BBC News",
-      "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
-      "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-17T23:22:33+00:00"
-    },
-    {
-      "id": "4a3c6894f754537d",
+      "id": "6fd6cb91abaa339f",
       "language": "pt",
       "topic": "Brasil",
       "source": "Agência Brasil",
-      "title": "Procon-RJ encontra irregularidades na venda de bacalhau",
-      "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/procon-rj-encontra-irregularidades-na-venda-de-bacalhau",
-      "published": "2026-12-18T08:48:00-03:00"
+      "title": "Nova plataforma vai facilitar o reaproveitamento de bens públicos",
+      "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/nova-plataforma-vai-facilitar-o-reaproveitamento-de-bens-publicos",
+      "published": "2026-12-18T18:18:00-03:00"
     },
     {
-      "id": "9e5dd174ad748d8d",
+      "id": "ccd0395b8e252505",
       "language": "pt",
       "topic": "Brasil",
       "source": "Agência Brasil",
-      "title": "Pai e dois filhos morrem em desabamento de casa em São Paulo",
-      "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/pai-e-dois-filhos-morrem-em-desabamento-de-casa-em-sao-paulo",
-      "published": "2026-12-18T08:20:00-03:00"
+      "title": "Fux homologa acordo para salvar o BRB e manter banco público",
+      "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/fux-homologa-acordo-para-salvar-o-brb-e-manter-banco-publico",
+      "published": "2026-12-18T18:03:00-03:00"
     },
     {
-      "id": "3b75e4d22a399b6f",
+      "id": "2ac5edf3513e7041",
       "language": "pt",
       "topic": "Brasil",
       "source": "Agência Brasil",
-      "title": "Crea-RJ fiscaliza preparativos do réveillon na Praia de Copacabana",
-      "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/crea-rj-fiscaliza-preparativos-do-reveillon-na-praia-de-copacabana",
-      "published": "2026-12-18T07:28:00-03:00"
+      "title": "Futuro ministro da Segurança, Alckmin garante firmeza contra o crime",
+      "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/futuro-ministro-da-seguranca-alckmin-garante-firmeza-contra-o-crime",
+      "published": "2026-12-18T16:45:00-03:00"
     },
     {
-      "id": "3ed99a1765a4294c",
+      "id": "bd8d59990bffcef7",
       "language": "pt",
       "topic": "Brasil",
       "source": "Agência Brasil",
-      "title": "Empresas têm até esta sexta para pagar segunda parcela do 13º",
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/empresas-tem-ate-esta-sexta-para-pagar-segunda-parcela-do-13o",
-      "published": "2026-12-18T07:02:00-03:00"
+      "title": "Dívida Pública Federal pode alcançar até R$ 11,5 trilhões em 2027",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/divida-publica-federal-pode-alcancar-ate-r-115-trilhoes-em-2027",
+      "published": "2026-12-18T16:05:00-03:00"
     },
     {
-      "id": "1eefac01fe5f0b9c",
+      "id": "0c798d2a62932007",
       "language": "pt",
       "topic": "Brasil",
       "source": "Agência Brasil",
-      "title": "Casa desaba em Barra do Piraí, no Rio, e deixa uma pessoa morta",
-      "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/casa-desaba-em-barra-do-pirai-no-rio-e-deixa-uma-pessoa-morta",
-      "published": "2026-12-18T06:45:00-03:00"
+      "title": "Moraes arquiva inquérito sobre interferência de Bolsonaro na PF",
+      "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/moraes-arquiva-inquerito-sobre-interferencia-de-bolsonaro-na-pf",
+      "published": "2026-12-18T16:03:00-03:00"
     },
     {
-      "id": "9fbe268af1031a55",
+      "id": "9d914bcbe5460400",
       "language": "pt",
       "topic": "Brasil",
       "source": "Agência Brasil",
-      "title": "Congresso aprova orçamento para 2027 com despesas de R$ 7,5 trilhões",
-      "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/congresso-aprova-orcamento-para-2027-com-despesas-de-r-75-trilhoes",
-      "published": "2026-12-17T22:41:00-03:00"
+      "title": "Lula participa de Natal dos Catadores e Catadoras em São Paulo",
+      "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-participa-de-natal-dos-catadores-e-catadoras-em-sao-paulo",
+      "published": "2026-12-18T15:43:00-03:00"
     }
   ],
   "unavailable": []
