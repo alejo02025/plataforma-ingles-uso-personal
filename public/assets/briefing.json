@@ -1,41 +1,104 @@
 {
-  "checkedAt": "2026-12-17T22:12:12.069580+00:00",
+  "checkedAt": "2026-12-18T12:55:41.546402+00:00",
   "stories": [
     {
       "id": "fc4eec59049231af",
       "language": "en",
       "topic": "World",
       "source": "BBC News",
-      "title": "New Epstein files bill becomes law after US Congress overrides Trump veto",
+      "title": "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
       "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-17T21:51:52+00:00"
+      "published": "2026-12-18T10:44:25+00:00"
     },
     {
-      "id": "3e0dd0d05e05b378",
+      "id": "3040a44c85de53a0",
       "language": "en",
       "topic": "World",
       "source": "BBC News",
-      "title": "Sara Duterte ousted as Philippines vice-president and banned from politics",
-      "url": "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-17T11:20:14+00:00"
+      "title": "Ukraine strikes Russian bridge to Crimea, Moscow-installed official says",
+      "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-18T10:55:10+00:00"
     },
     {
-      "id": "37e08adebce28da5",
+      "id": "98b3216cadce4f26",
       "language": "en",
       "topic": "World",
       "source": "BBC News",
-      "title": "Israel's new government condemned for advancing plans for 3,000 settler homes",
-      "url": "https://www.bbc.co.uk/news/articles/c5gm3327y983o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-17T15:55:52+00:00"
+      "title": "German states back commission to assess possible AfD ban",
+      "url": "https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-18T12:44:35+00:00"
     },
     {
-      "id": "469d93b3f8dc51d2",
+      "id": "6249acce71ee4211",
       "language": "en",
       "topic": "World",
       "source": "BBC News",
-      "title": "Five countries first to receive cash from UN loss and damage climate fund",
-      "url": "https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-17T16:38:34+00:00"
+      "title": "Extra counter-terror resources could not have prevented Bondi attack, antisemitism inquiry says",
+      "url": "https://www.bbc.co.uk/news/articles/cqdj11emnmpno?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-18T08:22:27+00:00"
+    },
+    {
+      "id": "d144613ccacb802d",
+      "language": "en",
+      "topic": "World",
+      "source": "BBC News",
+      "title": "Luigi Mangione faces up to life in prison at Friday sentencing",
+      "url": "https://www.bbc.co.uk/news/articles/cm3eglnlvn8po?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-18T03:13:59+00:00"
+    },
+    {
+      "id": "3367a3b49017c3f6",
+      "language": "en",
+      "topic": "World",
+      "source": "BBC News",
+      "title": "At least 14 migrants dead as dinghy hits rocks off Italian island",
+      "url": "https://www.bbc.co.uk/news/articles/c9gklllyxd5xo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-18T11:57:00+00:00"
+    },
+    {
+      "id": "08639beefc81235c",
+      "language": "en",
+      "topic": "Technology",
+      "source": "BBC News",
+      "title": "Meta loses legal challenge against Ofcom's Online Safety Act fines",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gnnnyq5pzo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-18T12:26:05+00:00"
+    },
+    {
+      "id": "e53cf84bf1adf7cd",
+      "language": "en",
+      "topic": "Technology",
+      "source": "BBC News",
+      "title": "We have never seen this many cyber-attacks. This is why they're happening",
+      "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-18T11:56:13+00:00"
+    },
+    {
+      "id": "7a8779ea8c0c15ab",
+      "language": "en",
+      "topic": "Technology",
+      "source": "BBC News",
+      "title": "Anthropic unveils hundreds of potential biological AI discoveries",
+      "url": "https://www.bbc.co.uk/news/articles/cq8e00j065nro?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-18T07:06:04+00:00"
+    },
+    {
+      "id": "868651828eac864b",
+      "language": "en",
+      "topic": "Technology",
+      "source": "BBC News",
+      "title": "Crypto thefts soar past $9bn to new high, researchers say",
+      "url": "https://www.bbc.co.uk/news/articles/cr15ee24ll50o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-18T02:13:28+00:00"
+    },
+    {
+      "id": "01e3cb4434992eb6",
+      "language": "en",
+      "topic": "Technology",
+      "source": "BBC News",
+      "title": "Amazon versus Walmart – the race for faster delivery",
+      "url": "https://www.bbc.co.uk/news/articles/cqd01ryg2jy1o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-18T00:02:50+00:00"
     },
     {
       "id": "8b76c9ab02743720",
@@ -44,115 +107,61 @@
       "source": "BBC News",
       "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
       "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-17T21:20:29+00:00"
+      "published": "2026-12-17T23:22:33+00:00"
     },
     {
-      "id": "1ca92453e84336ae",
-      "language": "en",
-      "topic": "World",
-      "source": "BBC News",
-      "title": "At least 13 killed by mudslide in Peruvian Andes",
-      "url": "https://www.bbc.co.uk/news/articles/cmz6qq8qlj59o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-17T20:51:07+00:00"
-    },
-    {
-      "id": "1f48d1b778860cc7",
-      "language": "en",
-      "topic": "Technology",
-      "source": "BBC News",
-      "title": "TikTok fined €1.9bn and told to stop 'addictive features'",
-      "url": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-17T14:03:48+00:00"
-    },
-    {
-      "id": "4ed3184ae4930d40",
-      "language": "en",
-      "topic": "Technology",
-      "source": "BBC News",
-      "title": "England's esports team crowned champions of Europe",
-      "url": "https://www.bbc.co.uk/news/articles/c65y110zw4xwo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-17T13:05:17+00:00"
-    },
-    {
-      "id": "114f877197fa559c",
-      "language": "en",
-      "topic": "Technology",
-      "source": "BBC News",
-      "title": "A company has been hacked and my data has been stolen - what should I do?",
-      "url": "https://www.bbc.co.uk/news/articles/cmwy599l73edo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-17T10:07:16+00:00"
-    },
-    {
-      "id": "c123b6bcf7af0340",
-      "language": "en",
-      "topic": "Technology",
-      "source": "BBC News",
-      "title": "Microsoft and Amazon join Trump's AI pact as tech boss warns of mounting cyber-attacks",
-      "url": "https://www.bbc.co.uk/news/articles/cq98xxl48wy6o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-17T03:28:01+00:00"
-    },
-    {
-      "id": "995c0b925577e572",
-      "language": "en",
-      "topic": "Technology",
-      "source": "BBC News",
-      "title": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
-      "url": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-17T02:23:09+00:00"
-    },
-    {
-      "id": "a485940243c7ea24",
+      "id": "4a3c6894f754537d",
       "language": "pt",
       "topic": "Brasil",
       "source": "Agência Brasil",
-      "title": "Estudantes da Uerj denunciam racismo em grupo de WhatsApp",
-      "url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/estudantes-da-uerj-denunciam-racismo-em-grupo-de-whatsapp",
-      "published": "2026-12-17T18:19:00-03:00"
+      "title": "Procon-RJ encontra irregularidades na venda de bacalhau",
+      "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/procon-rj-encontra-irregularidades-na-venda-de-bacalhau",
+      "published": "2026-12-18T08:48:00-03:00"
     },
     {
-      "id": "4eb342c723b1f34a",
+      "id": "9e5dd174ad748d8d",
       "language": "pt",
       "topic": "Brasil",
       "source": "Agência Brasil",
-      "title": "Gilmar pede sessão urgente para limitar decisões individuais no STF",
-      "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/gilmar-pede-sess%C3%A3o-urgente-para-limitar-decisoes-individuais-no-stf",
-      "published": "2026-12-17T18:16:00-03:00"
+      "title": "Pai e dois filhos morrem em desabamento de casa em São Paulo",
+      "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/pai-e-dois-filhos-morrem-em-desabamento-de-casa-em-sao-paulo",
+      "published": "2026-12-18T08:20:00-03:00"
     },
     {
-      "id": "f2e4399f7f5461f3",
+      "id": "3b75e4d22a399b6f",
       "language": "pt",
       "topic": "Brasil",
       "source": "Agência Brasil",
-      "title": "Conselho do FGTS eleva limite e reduz juros do Minha Casa, Minha Vida",
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/conselho-do-fgts-eleva-limite-e-reduz-juros-do-minha-casa-minha-vida",
-      "published": "2026-12-17T18:11:00-03:00"
+      "title": "Crea-RJ fiscaliza preparativos do réveillon na Praia de Copacabana",
+      "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/crea-rj-fiscaliza-preparativos-do-reveillon-na-praia-de-copacabana",
+      "published": "2026-12-18T07:28:00-03:00"
     },
     {
-      "id": "1a83e08eb7fee8d7",
+      "id": "3ed99a1765a4294c",
       "language": "pt",
       "topic": "Brasil",
       "source": "Agência Brasil",
-      "title": "Inframerica mantém Aeroporto de Brasília em leilão sem concorrentes",
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/inframerica-mantem-aeroporto-de-brasilia-em-leilao-sem-concorrentes",
-      "published": "2026-12-17T17:00:00-03:00"
+      "title": "Empresas têm até esta sexta para pagar segunda parcela do 13º",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/empresas-tem-ate-esta-sexta-para-pagar-segunda-parcela-do-13o",
+      "published": "2026-12-18T07:02:00-03:00"
     },
     {
-      "id": "94d6e5aedf89e848",
+      "id": "1eefac01fe5f0b9c",
       "language": "pt",
       "topic": "Brasil",
       "source": "Agência Brasil",
-      "title": "BRB continuará público após acordo para enfrentar crise, diz Celina",
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/brb-continuara-publico-apos-acordo-para-enfrentar-crise-diz-celina",
-      "published": "2026-12-17T16:48:00-03:00"
+      "title": "Casa desaba em Barra do Piraí, no Rio, e deixa uma pessoa morta",
+      "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/casa-desaba-em-barra-do-pirai-no-rio-e-deixa-uma-pessoa-morta",
+      "published": "2026-12-18T06:45:00-03:00"
     },
     {
-      "id": "8d3b0a2e74188b45",
+      "id": "9fbe268af1031a55",
       "language": "pt",
       "topic": "Brasil",
       "source": "Agência Brasil",
-      "title": "Saúde distribuirá 25 mil doses da vacina contra mpox a partir de sexta",
-      "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/saude-distribuira-25-mil-doses-da-vacina-contra-mpox-partir-de-sexta",
-      "published": "2026-12-17T16:30:00-03:00"
+      "title": "Congresso aprova orçamento para 2027 com despesas de R$ 7,5 trilhões",
+      "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/congresso-aprova-orcamento-para-2027-com-despesas-de-r-75-trilhoes",
+      "published": "2026-12-17T22:41:00-03:00"
     }
   ],
   "unavailable": []
