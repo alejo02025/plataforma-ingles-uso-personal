@@ -1,6 +1,33 @@
 {
-  "checkedAt": "2026-12-18T22:07:06.562796+00:00",
+  "checkedAt": "2026-12-19T12:24:12.686956+00:00",
   "stories": [
+    {
+      "id": "aec9b3356666164c",
+      "language": "en",
+      "topic": "World",
+      "source": "BBC News",
+      "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
+      "url": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-18T23:54:54+00:00"
+    },
+    {
+      "id": "9221ae2c3c768e94",
+      "language": "en",
+      "topic": "World",
+      "source": "BBC News",
+      "title": "Dune apologises for costume designer's comments after China premiere cancelled",
+      "url": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-19T11:55:10+00:00"
+    },
+    {
+      "id": "cb97c1e13fbaf770",
+      "language": "en",
+      "topic": "World",
+      "source": "BBC News",
+      "title": "US says thousands of Somali refugees could be deported",
+      "url": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-19T07:27:23+00:00"
+    },
     {
       "id": "3040a44c85de53a0",
       "language": "en",
@@ -8,52 +35,25 @@
       "source": "BBC News",
       "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
       "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-18T21:45:15+00:00"
-    },
-    {
-      "id": "2c631a0759f50e9a",
-      "language": "en",
-      "topic": "World",
-      "source": "BBC News",
-      "title": "Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial",
-      "url": "https://www.bbc.co.uk/news/articles/c6greryl1xlvo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-18T19:55:02+00:00"
+      "published": "2026-12-19T05:13:33+00:00"
     },
     {
       "id": "ce4f5c93d251e836",
       "language": "en",
       "topic": "World",
       "source": "BBC News",
-      "title": "Rihanna says her 'spirit just fell out of my body' during shooting at her house",
+      "title": "'Spirit just fell out of my body' - Rihanna details crawling on floor as gunfire hit LA home in new testimony",
       "url": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-18T20:23:54+00:00"
+      "published": "2026-12-19T00:33:50+00:00"
     },
     {
-      "id": "79ec5dcd8c9bf25f",
+      "id": "da1a2bfb0891841b",
       "language": "en",
       "topic": "World",
       "source": "BBC News",
-      "title": "Chile firefighters and forestry workers get long jail terms for starting deadly blazes",
-      "url": "https://www.bbc.co.uk/news/articles/cw7v2vep53yvo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-18T21:18:24+00:00"
-    },
-    {
-      "id": "234294418701ea6b",
-      "language": "en",
-      "topic": "World",
-      "source": "BBC News",
-      "title": "Justin Timberlake tells documentary he was abused as a toddler",
-      "url": "https://www.bbc.co.uk/news/articles/cw05334vvlv8o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-18T12:49:23+00:00"
-    },
-    {
-      "id": "112950f810608be6",
-      "language": "en",
-      "topic": "World",
-      "source": "BBC News",
-      "title": "UN peacekeepers to phase out Lebanon withdrawal over next year",
-      "url": "https://www.bbc.co.uk/news/articles/c65y1yde4ke1o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-18T19:57:35+00:00"
+      "title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's removal",
+      "url": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-19T00:12:39+00:00"
     },
     {
       "id": "ace164b97ed47beb",
@@ -110,58 +110,58 @@
       "published": "2026-12-18T00:02:50+00:00"
     },
     {
-      "id": "6fd6cb91abaa339f",
+      "id": "8520a69af8e75250",
       "language": "pt",
       "topic": "Brasil",
       "source": "Agência Brasil",
-      "title": "Nova plataforma vai facilitar o reaproveitamento de bens públicos",
-      "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/nova-plataforma-vai-facilitar-o-reaproveitamento-de-bens-publicos",
-      "published": "2026-12-18T18:18:00-03:00"
+      "title": "Wi-Fi Brasil leva internet a 2.845 municípios e amplia acesso à saúde",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/wi-fi-brasil-leva-internet-2845-municipios-e-amplia-acesso-saude",
+      "published": "2026-12-19T08:42:00-03:00"
     },
     {
-      "id": "ccd0395b8e252505",
+      "id": "962ca73c319254ac",
       "language": "pt",
       "topic": "Brasil",
       "source": "Agência Brasil",
-      "title": "Fux homologa acordo para salvar o BRB e manter banco público",
-      "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/fux-homologa-acordo-para-salvar-o-brb-e-manter-banco-publico",
-      "published": "2026-12-18T18:03:00-03:00"
+      "title": "Aeroportos do país devem receber 8,5 milhões de passageiros até 5/1",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/aeroportos-do-pais-devem-receber-85-milhoes-de-passageiros-ate-51",
+      "published": "2026-12-19T08:32:00-03:00"
     },
     {
-      "id": "2ac5edf3513e7041",
+      "id": "d4dfa4cae945b1d2",
       "language": "pt",
       "topic": "Brasil",
       "source": "Agência Brasil",
-      "title": "Futuro ministro da Segurança, Alckmin garante firmeza contra o crime",
-      "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/futuro-ministro-da-seguranca-alckmin-garante-firmeza-contra-o-crime",
-      "published": "2026-12-18T16:45:00-03:00"
+      "title": "Tesouro lança portal com dados de diversidade em empresas estaduais",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/tesouro-lanca-portal-com-dados-de-diversidade-em-empresas-estaduais",
+      "published": "2026-12-19T08:09:00-03:00"
     },
     {
-      "id": "bd8d59990bffcef7",
+      "id": "d44588112ee9eae4",
       "language": "pt",
       "topic": "Brasil",
       "source": "Agência Brasil",
-      "title": "Dívida Pública Federal pode alcançar até R$ 11,5 trilhões em 2027",
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/divida-publica-federal-pode-alcancar-ate-r-115-trilhoes-em-2027",
-      "published": "2026-12-18T16:05:00-03:00"
+      "title": "Transposição do Velho Chico agiu como seguro durante seca, diz estudo",
+      "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/transposicao-do-velho-chico-agiu-como-seguro-durante-seca-diz-estudo",
+      "published": "2026-12-19T08:09:00-03:00"
     },
     {
-      "id": "0c798d2a62932007",
+      "id": "db68d02af331106a",
       "language": "pt",
       "topic": "Brasil",
       "source": "Agência Brasil",
-      "title": "Moraes arquiva inquérito sobre interferência de Bolsonaro na PF",
-      "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/moraes-arquiva-inquerito-sobre-interferencia-de-bolsonaro-na-pf",
-      "published": "2026-12-18T16:03:00-03:00"
+      "title": "Lula critica orçamento de R$ 68 bilhões para emendas parlamentares",
+      "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-critica-orcamento-de-r-68-bilhoes-para-emendas-parlamentares",
+      "published": "2026-12-18T22:59:00-03:00"
     },
     {
-      "id": "9d914bcbe5460400",
+      "id": "ec670a0f1574df23",
       "language": "pt",
       "topic": "Brasil",
       "source": "Agência Brasil",
-      "title": "Lula participa de Natal dos Catadores e Catadoras em São Paulo",
-      "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-participa-de-natal-dos-catadores-e-catadoras-em-sao-paulo",
-      "published": "2026-12-18T15:43:00-03:00"
+      "title": "Ministério da Saúde entrega a SP 3 mil frascos de vacina contra mpox",
+      "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/ministerio-da-saude-entrega-sp-3-mil-frascos-de-vacina-contra-mpox",
+      "published": "2026-12-18T20:42:00-03:00"
     }
   ],
   "unavailable": []
