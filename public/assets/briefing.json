@@ -1,23 +1,41 @@
 {
-  "checkedAt": "2026-12-19T12:24:12.686956+00:00",
+  "checkedAt": "2026-12-19T21:26:17.029250+00:00",
   "stories": [
     {
-      "id": "aec9b3356666164c",
+      "id": "d4d299a5fe2315f5",
       "language": "en",
       "topic": "World",
       "source": "BBC News",
-      "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
-      "url": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-18T23:54:54+00:00"
+      "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+      "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-19T17:22:40+00:00"
     },
     {
-      "id": "9221ae2c3c768e94",
+      "id": "863b5ae581e82e8f",
       "language": "en",
       "topic": "World",
       "source": "BBC News",
-      "title": "Dune apologises for costume designer's comments after China premiere cancelled",
-      "url": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-19T11:55:10+00:00"
+      "title": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
+      "url": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-19T19:12:38+00:00"
+    },
+    {
+      "id": "64173852d5ae617c",
+      "language": "en",
+      "topic": "World",
+      "source": "BBC News",
+      "title": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
+      "url": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-19T15:59:59+00:00"
+    },
+    {
+      "id": "2e74b245d747babd",
+      "language": "en",
+      "topic": "World",
+      "source": "BBC News",
+      "title": "Anglo American copper mine in Chile ordered to suspend operations after spill",
+      "url": "https://www.bbc.co.uk/news/articles/cm8686eyen6vo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-19T19:07:20+00:00"
     },
     {
       "id": "cb97c1e13fbaf770",
@@ -29,31 +47,13 @@
       "published": "2026-12-19T07:27:23+00:00"
     },
     {
-      "id": "3040a44c85de53a0",
+      "id": "85a9cb64731de381",
       "language": "en",
       "topic": "World",
       "source": "BBC News",
-      "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
-      "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-19T05:13:33+00:00"
-    },
-    {
-      "id": "ce4f5c93d251e836",
-      "language": "en",
-      "topic": "World",
-      "source": "BBC News",
-      "title": "'Spirit just fell out of my body' - Rihanna details crawling on floor as gunfire hit LA home in new testimony",
-      "url": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-19T00:33:50+00:00"
-    },
-    {
-      "id": "da1a2bfb0891841b",
-      "language": "en",
-      "topic": "World",
-      "source": "BBC News",
-      "title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's removal",
-      "url": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-19T00:12:39+00:00"
+      "title": "Fiji extends state of disaster as El Niño fuels severe drought",
+      "url": "https://www.bbc.co.uk/news/articles/cknv4v5pg1leo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-19T04:47:47+00:00"
     },
     {
       "id": "ace164b97ed47beb",
@@ -110,58 +110,58 @@
       "published": "2026-12-18T00:02:50+00:00"
     },
     {
-      "id": "8520a69af8e75250",
+      "id": "88bc0bcc8a96bda7",
       "language": "pt",
       "topic": "Brasil",
       "source": "Agência Brasil",
-      "title": "Wi-Fi Brasil leva internet a 2.845 municípios e amplia acesso à saúde",
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/wi-fi-brasil-leva-internet-2845-municipios-e-amplia-acesso-saude",
-      "published": "2026-12-19T08:42:00-03:00"
+      "title": "Governo aceita aumentar período de testes da Reforma Tributária",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-aceita-aumentar-periodo-de-testes-da-reforma-tributaria",
+      "published": "2026-12-19T17:26:00-03:00"
     },
     {
-      "id": "962ca73c319254ac",
+      "id": "4490123ac34bbbb7",
       "language": "pt",
       "topic": "Brasil",
       "source": "Agência Brasil",
-      "title": "Aeroportos do país devem receber 8,5 milhões de passageiros até 5/1",
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/aeroportos-do-pais-devem-receber-85-milhoes-de-passageiros-ate-51",
-      "published": "2026-12-19T08:32:00-03:00"
+      "title": "Defesa Civil do Rio alerta para possível chuva forte na capital",
+      "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/defesa-civil-do-rio-alerta-para-possivel-chuva-forte-na-capital",
+      "published": "2026-12-19T17:05:00-03:00"
     },
     {
-      "id": "d4dfa4cae945b1d2",
+      "id": "b2892891545ec2b9",
       "language": "pt",
       "topic": "Brasil",
       "source": "Agência Brasil",
-      "title": "Tesouro lança portal com dados de diversidade em empresas estaduais",
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/tesouro-lanca-portal-com-dados-de-diversidade-em-empresas-estaduais",
-      "published": "2026-12-19T08:09:00-03:00"
+      "title": "Brasil deve registrar menor número de casos de malária em 48 anos",
+      "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/brasil-deve-registrar-menor-numero-de-casos-de-malaria-em-48-anos",
+      "published": "2026-12-19T16:51:00-03:00"
     },
     {
-      "id": "d44588112ee9eae4",
+      "id": "46bbba79d52de786",
       "language": "pt",
       "topic": "Brasil",
       "source": "Agência Brasil",
-      "title": "Transposição do Velho Chico agiu como seguro durante seca, diz estudo",
-      "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/transposicao-do-velho-chico-agiu-como-seguro-durante-seca-diz-estudo",
-      "published": "2026-12-19T08:09:00-03:00"
+      "title": "Gabriel Medina conquista tetracampeonato mundial de surfe no Havaí",
+      "url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/gabriel-medina-conquista-tetracampeonato-mundial-de-surfe-no-havai",
+      "published": "2026-12-19T16:49:00-03:00"
     },
     {
-      "id": "db68d02af331106a",
+      "id": "f9793100f46168bb",
       "language": "pt",
       "topic": "Brasil",
       "source": "Agência Brasil",
-      "title": "Lula critica orçamento de R$ 68 bilhões para emendas parlamentares",
-      "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-critica-orcamento-de-r-68-bilhoes-para-emendas-parlamentares",
-      "published": "2026-12-18T22:59:00-03:00"
+      "title": "STF condena ex-assessor de Moraes a 11 anos de prisão",
+      "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/stf-condena-ex-assessor-de-moraes-11-anos-de-prisao",
+      "published": "2026-12-19T14:51:00-03:00"
     },
     {
-      "id": "ec670a0f1574df23",
+      "id": "21bb32c28e552aee",
       "language": "pt",
       "topic": "Brasil",
       "source": "Agência Brasil",
-      "title": "Ministério da Saúde entrega a SP 3 mil frascos de vacina contra mpox",
-      "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/ministerio-da-saude-entrega-sp-3-mil-frascos-de-vacina-contra-mpox",
-      "published": "2026-12-18T20:42:00-03:00"
+      "title": "Brasil adere à Carta Internacional de Dados Abertos",
+      "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/brasil-adere-carta-internacional-de-dados-abertos",
+      "published": "2026-12-19T14:31:00-03:00"
     }
   ],
   "unavailable": []
