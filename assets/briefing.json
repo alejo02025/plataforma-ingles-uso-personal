@@ -1,12 +1,30 @@
 {
-  "checkedAt": "2026-12-20T12:30:19.712351+00:00",
+  "checkedAt": "2026-12-20T21:43:18.707823+00:00",
   "stories": [
+    {
+      "id": "399748b67a3cac3a",
+      "language": "en",
+      "topic": "World",
+      "source": "BBC News",
+      "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+      "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-20T17:57:08+00:00"
+    },
+    {
+      "id": "c6dcc552771270a9",
+      "language": "en",
+      "topic": "World",
+      "source": "BBC News",
+      "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+      "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-20T15:50:30+00:00"
+    },
     {
       "id": "b0897459b50d50a2",
       "language": "en",
       "topic": "World",
       "source": "BBC News",
-      "title": "Eisenkot says government 'will not surrender' as Israel protests turn violent",
+      "title": "Israeli PM Eisenkot says government 'will not surrender' after protests turn violent",
       "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-20T11:14:22+00:00"
     },
@@ -20,6 +38,15 @@
       "published": "2026-12-20T02:00:53+00:00"
     },
     {
+      "id": "c688ef8cffa743b3",
+      "language": "en",
+      "topic": "World",
+      "source": "BBC News",
+      "title": "Maldives says it has documents showing historic claim to Chagos Islands",
+      "url": "https://www.bbc.co.uk/news/articles/cjvggrk1g2vgo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-20T13:11:23+00:00"
+    },
+    {
       "id": "f301033b92724c77",
       "language": "en",
       "topic": "World",
@@ -27,33 +54,6 @@
       "title": "Jordan executes three men over deadly church shooting",
       "url": "https://www.bbc.co.uk/news/articles/cw144zz42exeo?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-20T11:32:25+00:00"
-    },
-    {
-      "id": "f4efc6327d3401e2",
-      "language": "en",
-      "topic": "World",
-      "source": "BBC News",
-      "title": "Vance calls out hecklers as he's booed at conservative conference",
-      "url": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-20T04:15:07+00:00"
-    },
-    {
-      "id": "778e40f0153db4d9",
-      "language": "en",
-      "topic": "World",
-      "source": "BBC News",
-      "title": "Australia's Home Affairs department hit in latest wave of cyber-attacks",
-      "url": "https://www.bbc.co.uk/news/articles/cqp8686d0k52o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-20T05:26:43+00:00"
-    },
-    {
-      "id": "abe1efc0d9f714b4",
-      "language": "en",
-      "topic": "World",
-      "source": "BBC News",
-      "title": "Iran bans sale of GTA 6 over violence and nudity",
-      "url": "https://www.bbc.co.uk/news/articles/ckddd77d0769o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-20T09:37:08+00:00"
     },
     {
       "id": "bc50a72f23ca1c14",
@@ -110,58 +110,58 @@
       "published": "2026-12-18T07:06:04+00:00"
     },
     {
-      "id": "13afd281f6b5fbe2",
+      "id": "1c16f4b7f749bfad",
       "language": "pt",
       "topic": "Brasil",
       "source": "Agência Brasil",
-      "title": "Presente de Natal: vencedores do Jabuti compartilham dicas de livros",
-      "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/presente-de-natal-vencedores-do-jabuti-compartilham-dicas-de-livros",
-      "published": "2026-12-20T08:32:00-03:00"
+      "title": "Em despedida, ministro Mauro Vieira diz que Brasil saiu do isolamento",
+      "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/em-despedida-ministro-mauro-vieira-diz-que-brasil-saiu-do-isolamento",
+      "published": "2026-12-20T17:35:00-03:00"
     },
     {
-      "id": "2da264bb41e8357a",
+      "id": "8455dca19fa1d120",
       "language": "pt",
       "topic": "Brasil",
       "source": "Agência Brasil",
-      "title": "Conversa com o Autor encerra 2026 com especial poético na Rádio MEC",
-      "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/conversa-com-o-autor-encerra-2026-com-especial-poetico-na-radio-mec",
-      "published": "2026-12-20T08:01:00-03:00"
+      "title": "Governo federal edita Medida Provisória para proteger depósitos no BRB",
+      "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/governo-federal-edita-medida-provisoria-para-proteger-depositos-no-brb",
+      "published": "2026-12-20T17:19:00-03:00"
     },
     {
-      "id": "455e2bcb60224778",
+      "id": "f6e1d715bf6378d9",
       "language": "pt",
       "topic": "Brasil",
       "source": "Agência Brasil",
-      "title": "Setor produtivo elogia adiamento da reforma tributária pelo governo",
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/setor-produtivo-elogia-adiamento-da-reforma-tributaria-pelo-governo",
-      "published": "2026-12-19T18:20:00-03:00"
+      "title": "Arthur Sales, do Mamelodi Sundowns, é internado após pancada na cabeça",
+      "url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/arthur-sales-do-mamelodi-sundowns-e-internado-apos-pancada-na-cabeca",
+      "published": "2026-12-20T15:18:00-03:00"
     },
     {
-      "id": "8b46ce640d91e0f8",
+      "id": "39c629b07c961012",
       "language": "pt",
       "topic": "Brasil",
       "source": "Agência Brasil",
-      "title": "Avião monomotor com propaganda cai no mar e piloto se salva no Rio",
-      "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/aviao-monomotor-com-propaganda-cai-no-mar-e-piloto-se-salva-no-rio",
-      "published": "2026-12-19T18:06:00-03:00"
+      "title": "Lula reprova submissão a líderes estrangeiros e propõe bloco regional",
+      "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-reprova-submissao-lideres-estrangeiros-e-propoe-bloco-regional",
+      "published": "2026-12-20T15:12:00-03:00"
     },
     {
-      "id": "35a0e49d894024bb",
+      "id": "fafae81ab77cc326",
       "language": "pt",
       "topic": "Brasil",
       "source": "Agência Brasil",
-      "title": "Fachin cria colegiado com poder de suspender pagamento de precatórios",
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/fachin-cria-colegiado-com-poder-de-suspender-pagamento-de-precatorios",
-      "published": "2026-12-19T17:54:00-03:00"
+      "title": "Maioria dos consumidores deixa compras de Natal para a última semana",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/maioria-dos-consumidor-deixa-compras-de-natal-para-ultima-semana",
+      "published": "2026-12-20T14:16:00-03:00"
     },
     {
-      "id": "88bc0bcc8a96bda7",
+      "id": "b63c6eac8f60e3a2",
       "language": "pt",
       "topic": "Brasil",
       "source": "Agência Brasil",
-      "title": "Governo aceita aumentar período de testes da reforma tributária",
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-aceita-aumentar-periodo-de-testes-da-reforma-tributaria",
-      "published": "2026-12-19T17:26:00-03:00"
+      "title": "Lucas Pinheiro Braathen é campeão no slalom gigante em Alta Badia",
+      "url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/lucas-pinheiro-braathen-e-campeao-no-slalom-gigante-em-alta-badia",
+      "published": "2026-12-20T13:39:00-03:00"
     }
   ],
   "unavailable": []
