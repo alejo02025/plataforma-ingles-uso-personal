@@ -1,41 +1,50 @@
 {
-  "checkedAt": "2026-12-21T15:39:03.152284+00:00",
+  "checkedAt": "2026-12-22T00:44:19.984152+00:00",
   "stories": [
     {
-      "id": "6055157d4cefa543",
-      "language": "en",
-      "topic": "Technology",
-      "source": "BBC News",
-      "title": "China vows measures against US laws to restrict AI chip exports",
-      "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-21T14:30:59+00:00"
-    },
-    {
-      "id": "8ad5f5688b48b59e",
+      "id": "8ae9760aafa5f600",
       "language": "en",
       "topic": "World",
       "source": "BBC News",
-      "title": "Four Seasons singer Frankie Valli dies aged 92",
-      "url": "https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-21T13:26:08+00:00"
+      "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+      "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-21T22:52:24+00:00"
     },
     {
-      "id": "339251766dec0dc5",
+      "id": "5271806b2e7dbc25",
       "language": "en",
       "topic": "World",
       "source": "BBC News",
-      "title": "European investigators to help Serbia establish cause of deadly explosion",
-      "url": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-21T13:08:30+00:00"
+      "title": "Ukrainians in 'tormented city' see life upended by Russian strikes",
+      "url": "https://www.bbc.co.uk/news/articles/cqrkkm5v2038o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-21T18:35:49+00:00"
     },
     {
-      "id": "c6dcc552771270a9",
+      "id": "372f7bf9a7e8abaf",
       "language": "en",
       "topic": "World",
       "source": "BBC News",
-      "title": "Ukraine says strikes on Putin's Crimean Bridge halted rail traffic",
-      "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-21T09:41:29+00:00"
+      "title": "Large mosaic unearthed at school where Aristotle taught Alexander the Great",
+      "url": "https://www.bbc.co.uk/news/articles/c9j3356xl2rno?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-21T17:59:27+00:00"
+    },
+    {
+      "id": "0fed73e8bd238cf3",
+      "language": "en",
+      "topic": "World",
+      "source": "BBC News",
+      "title": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
+      "url": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-21T22:44:35+00:00"
+    },
+    {
+      "id": "5308a1c2b685022e",
+      "language": "en",
+      "topic": "World",
+      "source": "BBC News",
+      "title": "Two polar bears killed in Iceland after rare sighting in country",
+      "url": "https://www.bbc.co.uk/news/articles/c5evvjwm0l7no?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-21T18:58:37+00:00"
     },
     {
       "id": "0607d222a3241f77",
@@ -47,22 +56,31 @@
       "published": "2026-12-21T00:12:22+00:00"
     },
     {
-      "id": "4a3bd1a27d734686",
-      "language": "en",
-      "topic": "World",
-      "source": "BBC News",
-      "title": "Many at Stanford want to know why a  student charged with rape returned to class",
-      "url": "https://www.bbc.co.uk/news/articles/cw1mdmrekrjeo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-21T02:48:47+00:00"
-    },
-    {
       "id": "6907129f9106a043",
       "language": "en",
       "topic": "Technology",
       "source": "BBC News",
       "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
       "url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-21T14:53:39+00:00"
+      "published": "2026-12-21T22:46:57+00:00"
+    },
+    {
+      "id": "c8068779d253e3f5",
+      "language": "en",
+      "topic": "Technology",
+      "source": "BBC News",
+      "title": "Microsoft boss calls out 'ever-increasing tax' created by new AI models",
+      "url": "https://www.bbc.co.uk/news/articles/cwm22n3r0575o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-21T20:46:23+00:00"
+    },
+    {
+      "id": "6055157d4cefa543",
+      "language": "en",
+      "topic": "Technology",
+      "source": "BBC News",
+      "title": "China vows measures against US laws to restrict AI chip exports",
+      "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-21T15:54:41+00:00"
     },
     {
       "id": "bc50a72f23ca1c14",
@@ -83,76 +101,67 @@
       "published": "2026-12-19T23:05:29+00:00"
     },
     {
-      "id": "ace164b97ed47beb",
+      "id": "bae3f6c690142d01",
       "language": "en",
       "topic": "Technology",
       "source": "BBC News",
-      "title": "007 will return - James Bond game sequel revealed to be in the works",
-      "url": "https://www.bbc.co.uk/news/articles/cxlyllyzmj93o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-18T18:08:57+00:00"
+      "title": "Tech Now",
+      "url": "https://www.bbc.co.uk/iplayer/episode/m00362r5?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-19T01:00:00+00:00"
     },
     {
-      "id": "e53cf84bf1adf7cd",
-      "language": "en",
-      "topic": "Technology",
-      "source": "BBC News",
-      "title": "We have never seen this many cyber-attacks. This is why they're happening",
-      "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-18T16:25:48+00:00"
-    },
-    {
-      "id": "24c1ecae8cde81ae",
+      "id": "ede6001c56da3a15",
       "language": "pt",
       "topic": "Brasil",
       "source": "Agência Brasil",
-      "title": "Governadores do Nordeste discutem investimentos e clima com União",
-      "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/governadores-do-nordeste-discutem-investimentos-e-clima-com-uniao",
-      "published": "2026-12-21T11:36:00-03:00"
+      "title": "TSE vai apurar redução na frota de ônibus em Salvador durante eleição",
+      "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/tse-vai-apurar-reducao-na-frota-de-onibus-em-salvador-durante-eleicao",
+      "published": "2026-12-21T20:32:00-03:00"
     },
     {
-      "id": "b2348610649a130e",
+      "id": "572fb2185f9d8b02",
       "language": "pt",
       "topic": "Brasil",
       "source": "Agência Brasil",
-      "title": "Começa hoje julgamento sobre decisões monocráticas no STF",
-      "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/comeca-hoje-julgamento-sobre-decisoes-monocraticas-no-stf",
-      "published": "2026-12-21T11:07:00-03:00"
+      "title": "Vanessa Dolce de Faria será secretária-geral do Itamaraty",
+      "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/vanessa-dolce-de-faria-sera-secretaria-geral-do-itamaraty",
+      "published": "2026-12-21T20:18:00-03:00"
     },
     {
-      "id": "4a0a56e10f6fb4f9",
+      "id": "b5cceba2b642be56",
       "language": "pt",
       "topic": "Brasil",
       "source": "Agência Brasil",
-      "title": "Mercado aumenta expectativa de inflação em 2027 e reduz a de juros",
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/mercado-aumenta-expectativa-de-inflacao-em-2027-mas-reduz-de-juros",
-      "published": "2026-12-21T10:45:00-03:00"
+      "title": "Fux acompanha Toffoli, e STF tem 2 votos para adiar reforma tributária",
+      "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/fux-acompanha-toffoli-e-stf-tem-2-votos-para-adiar-reforma-tributaria",
+      "published": "2026-12-21T20:02:00-03:00"
     },
     {
-      "id": "169b5d2430795157",
+      "id": "d622edf2c6a9c0b3",
       "language": "pt",
       "topic": "Brasil",
       "source": "Agência Brasil",
-      "title": "Tiroteio deixa oito mortos e três feridos em Salvador",
-      "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/tiroteio-deixa-oito-mortos-e-tres-feridos-em-salvador",
-      "published": "2026-12-21T10:43:00-03:00"
+      "title": "Policiais são denunciados por tortura na Operação Contenção, no RJ",
+      "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/policiais-sao-denunciados-por-tortura-na-operacao-contencao-no-rj",
+      "published": "2026-12-21T19:56:00-03:00"
     },
     {
-      "id": "b417ebca5663989f",
+      "id": "c214e9dea76a3a68",
       "language": "pt",
       "topic": "Brasil",
       "source": "Agência Brasil",
-      "title": "Chuvas deixam dois mortos e dois desaparecidos em Juiz de Fora",
-      "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/chuvas-deixam-dois-mortos-e-dois-desaparecidos-em-juiz-de-fora",
-      "published": "2026-12-21T10:29:00-03:00"
+      "title": "Súmula do STF vai barrar pautas-bomba em todas as esferas",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/sumula-do-stf-vai-barrar-pautas-bomba-em-todas-esferas",
+      "published": "2026-12-21T19:34:00-03:00"
     },
     {
-      "id": "b35ae82f76ced676",
+      "id": "ca9564ed70a6a691",
       "language": "pt",
       "topic": "Brasil",
       "source": "Agência Brasil",
-      "title": "Programa Pé-de-Meia paga mais uma parcela a estudantes do ensino médio",
-      "url": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/programa-pe-de-meia-paga-mais-uma-parcela-estudantes-do-ensino-medio",
-      "published": "2026-12-21T09:59:00-03:00"
+      "title": "Número de identidades digitais de crianças chega a 2 milhões no país",
+      "url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/numero-de-identidades-digitais-de-criancas-chega-2-milhoes-no-pais",
+      "published": "2026-12-21T19:30:00-03:00"
     }
   ],
   "unavailable": []
