@@ -1,14 +1,50 @@
 {
-  "checkedAt": "2026-12-22T14:14:19.425168+00:00",
+  "checkedAt": "2026-12-22T23:14:12.084132+00:00",
   "stories": [
     {
-      "id": "9c4ed2d272b24054",
+      "id": "18b09a03e6209909",
       "language": "en",
       "topic": "World",
       "source": "BBC News",
-      "title": "Serbia blast death toll rises to 20 as Russia continues to deny involvement",
-      "url": "https://www.bbc.co.uk/news/articles/cm5yy961lk41o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-22T12:57:35+00:00"
+      "title": "Trump confirms deal to sell historic building near White House to his library foundation",
+      "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-22T21:08:21+00:00"
+    },
+    {
+      "id": "51bbf9b791202b94",
+      "language": "en",
+      "topic": "World",
+      "source": "BBC News",
+      "title": "SpaceX makes historic double catch of Starship rocket",
+      "url": "https://www.bbc.co.uk/news/videos/cq988yn96773o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-22T20:13:34+00:00"
+    },
+    {
+      "id": "dbc9daa894462d63",
+      "language": "en",
+      "topic": "World",
+      "source": "BBC News",
+      "title": "What we know about Ukraine's new ballistic missile",
+      "url": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-22T20:04:03+00:00"
+    },
+    {
+      "id": "d716f44dbb2d0c9d",
+      "language": "en",
+      "topic": "World",
+      "source": "BBC News",
+      "title": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
+      "url": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-22T21:32:03+00:00"
+    },
+    {
+      "id": "7b1def862e29212b",
+      "language": "en",
+      "topic": "World",
+      "source": "BBC News",
+      "title": "Six members of Maradona's medical team guilty of contributing to his death",
+      "url": "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-22T17:58:06+00:00"
     },
     {
       "id": "8ae9760aafa5f600",
@@ -17,34 +53,16 @@
       "source": "BBC News",
       "title": "China and EU criticise US move to restrict AI chip exports",
       "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-22T14:04:29+00:00"
+      "published": "2026-12-22T14:38:28+00:00"
     },
     {
-      "id": "584ed3669dfae413",
+      "id": "efa63e8ccad9d747",
       "language": "en",
-      "topic": "World",
+      "topic": "Technology",
       "source": "BBC News",
-      "title": "'They want to traumatise a generation': Iranians tell of escalating torture and executions",
-      "url": "https://www.bbc.co.uk/news/articles/c9vg2rj3erdmo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-22T06:00:17+00:00"
-    },
-    {
-      "id": "673edea9ba5f3ab7",
-      "language": "en",
-      "topic": "World",
-      "source": "BBC News",
-      "title": "New Israeli PM Eisenkot to meet Trump for first time, with Iran high on agenda",
-      "url": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-22T14:07:48+00:00"
-    },
-    {
-      "id": "9b69f4a36feeff0e",
-      "language": "en",
-      "topic": "World",
-      "source": "BBC News",
-      "title": "Iran blames US for deadly drone strike in Iraq",
-      "url": "https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-22T12:47:13+00:00"
+      "title": "Major Xbox outage resolved after gamers were unable to log in and play games",
+      "url": "https://www.bbc.co.uk/news/articles/cqvggl7ee3j3o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-22T17:21:29+00:00"
     },
     {
       "id": "415280fbc8c553c7",
@@ -54,15 +72,6 @@
       "title": "FTC sues Roblox and its CEO for 'empty promises' over child safety claims",
       "url": "https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-22T11:56:42+00:00"
-    },
-    {
-      "id": "efa63e8ccad9d747",
-      "language": "en",
-      "topic": "Technology",
-      "source": "BBC News",
-      "title": "Major Xbox outage stops some gamers from logging in and playing games",
-      "url": "https://www.bbc.co.uk/news/articles/cqvggl7ee3j3o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-22T12:44:31+00:00"
     },
     {
       "id": "23b6d67c74e2bcae",
@@ -101,58 +110,58 @@
       "published": "2026-12-21T15:54:41+00:00"
     },
     {
-      "id": "1bfb61b9793b3009",
+      "id": "ea7f53706e2411a5",
       "language": "pt",
       "topic": "Brasil",
       "source": "Agência Brasil",
-      "title": "André Mendonça suspende julgamento de decisões monocráticas",
-      "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/andre-mendonca-suspende-julgamento-de-decisoes-monocraticas",
-      "published": "2026-12-22T10:17:00-03:00"
+      "title": "Governo não encontra novas manchas de óleo no mar do Nordeste",
+      "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/governo-nao-encontra-novas-manchas-de-oleo-no-mar-do-nordeste",
+      "published": "2026-12-22T18:58:00-03:00"
     },
     {
-      "id": "f21f83af0924e125",
+      "id": "32dd9e7eff244c5c",
       "language": "pt",
       "topic": "Brasil",
       "source": "Agência Brasil",
-      "title": "Defesa Civil de São Paulo alerta para temporais em partes do estado",
-      "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/defesa-civil-de-sao-paulo-alerta-para-temporais-em-partes-do-estado",
-      "published": "2026-12-22T09:33:00-03:00"
+      "title": "Rio espera receber 1,1 milhão de turistas nas próximas duas semanas",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/rio-espera-receber-11-milhao-de-turistas-nas-proximas-duas-semanas",
+      "published": "2026-12-22T18:47:00-03:00"
     },
     {
-      "id": "85ce2636183035e5",
+      "id": "a9776d6778c65f37",
       "language": "pt",
       "topic": "Brasil",
       "source": "Agência Brasil",
-      "title": "PF faz operação em endereços ligados a Flávio Bolsonaro e Willer Tomaz",
-      "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/pf-faz-operacao-em-enderecos-ligados-flavio-bolsonaro-e-willer-tomaz",
-      "published": "2026-12-22T09:21:00-03:00"
+      "title": "Policiais são denunciados por obstruir câmeras na Operação Contenção",
+      "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/policiais-sao-denunciados-por-obstruir-cameras-na-operacao-contencao",
+      "published": "2026-12-22T18:02:00-03:00"
     },
     {
-      "id": "0e33e55b626d61d5",
+      "id": "745c5337884822af",
       "language": "pt",
       "topic": "Brasil",
       "source": "Agência Brasil",
-      "title": "Polícia Civil e Gaeco fazem operação contra PCC em São Paulo",
-      "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/policia-civil-e-gaeco-fazem-operacao-contra-pcc-em-sao-paulo",
-      "published": "2026-12-22T09:02:00-03:00"
+      "title": "Celina envia à Câmara projeto para executar reestruturação do BRB",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/celina-envia-camara-projeto-para-executar-reestruturacao-do-brb",
+      "published": "2026-12-22T18:01:00-03:00"
     },
     {
-      "id": "d1fbcd5aa13ab9b0",
+      "id": "7d0d64cf6da079f9",
       "language": "pt",
       "topic": "Brasil",
       "source": "Agência Brasil",
-      "title": "Bancos terão horários especiais de funcionamento no fim do ano",
-      "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/bancos-terao-horarios-especiais-de-funcionamento-no-fim-do-ano",
-      "published": "2026-12-22T08:23:00-03:00"
+      "title": "Goiás registra primeira morte por Mpox; 26 casos são investigados",
+      "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/goias-registra-primeira-morte-por-mpox-26-casos-sao-investigados",
+      "published": "2026-12-22T18:00:00-03:00"
     },
     {
-      "id": "e4cf312bedcae933",
+      "id": "5cf427d23fcffd27",
       "language": "pt",
       "topic": "Brasil",
       "source": "Agência Brasil",
-      "title": "São Paulo distribui 2.800 frascos de vacina contra vírus Mpox",
-      "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/sao-paulo-distribui-2800-frascos-de-vacina-contra-virus-mpox",
-      "published": "2026-12-22T08:06:00-03:00"
+      "title": "Mostra com 80 obras de Picasso circula pelo país e chega ao Rio",
+      "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/mostra-com-80-obras-de-picasso-circula-pelo-pais-e-chega-ao-rio",
+      "published": "2026-12-22T17:47:00-03:00"
     }
   ],
   "unavailable": []
