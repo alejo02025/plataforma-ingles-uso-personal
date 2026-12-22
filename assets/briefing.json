@@ -1,59 +1,77 @@
 {
-  "checkedAt": "2026-12-22T00:44:19.984152+00:00",
+  "checkedAt": "2026-12-22T14:14:19.425168+00:00",
   "stories": [
+    {
+      "id": "9c4ed2d272b24054",
+      "language": "en",
+      "topic": "World",
+      "source": "BBC News",
+      "title": "Serbia blast death toll rises to 20 as Russia continues to deny involvement",
+      "url": "https://www.bbc.co.uk/news/articles/cm5yy961lk41o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-22T12:57:35+00:00"
+    },
     {
       "id": "8ae9760aafa5f600",
       "language": "en",
       "topic": "World",
       "source": "BBC News",
-      "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+      "title": "China and EU criticise US move to restrict AI chip exports",
       "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-21T22:52:24+00:00"
+      "published": "2026-12-22T14:04:29+00:00"
     },
     {
-      "id": "5271806b2e7dbc25",
+      "id": "584ed3669dfae413",
       "language": "en",
       "topic": "World",
       "source": "BBC News",
-      "title": "Ukrainians in 'tormented city' see life upended by Russian strikes",
-      "url": "https://www.bbc.co.uk/news/articles/cqrkkm5v2038o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-21T18:35:49+00:00"
+      "title": "'They want to traumatise a generation': Iranians tell of escalating torture and executions",
+      "url": "https://www.bbc.co.uk/news/articles/c9vg2rj3erdmo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-22T06:00:17+00:00"
     },
     {
-      "id": "372f7bf9a7e8abaf",
+      "id": "673edea9ba5f3ab7",
       "language": "en",
       "topic": "World",
       "source": "BBC News",
-      "title": "Large mosaic unearthed at school where Aristotle taught Alexander the Great",
-      "url": "https://www.bbc.co.uk/news/articles/c9j3356xl2rno?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-21T17:59:27+00:00"
+      "title": "New Israeli PM Eisenkot to meet Trump for first time, with Iran high on agenda",
+      "url": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-22T14:07:48+00:00"
     },
     {
-      "id": "0fed73e8bd238cf3",
+      "id": "9b69f4a36feeff0e",
       "language": "en",
       "topic": "World",
       "source": "BBC News",
-      "title": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
-      "url": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-21T22:44:35+00:00"
+      "title": "Iran blames US for deadly drone strike in Iraq",
+      "url": "https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-22T12:47:13+00:00"
     },
     {
-      "id": "5308a1c2b685022e",
+      "id": "415280fbc8c553c7",
       "language": "en",
-      "topic": "World",
+      "topic": "Technology",
       "source": "BBC News",
-      "title": "Two polar bears killed in Iceland after rare sighting in country",
-      "url": "https://www.bbc.co.uk/news/articles/c5evvjwm0l7no?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-21T18:58:37+00:00"
+      "title": "FTC sues Roblox and its CEO for 'empty promises' over child safety claims",
+      "url": "https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-22T11:56:42+00:00"
     },
     {
-      "id": "0607d222a3241f77",
+      "id": "efa63e8ccad9d747",
       "language": "en",
-      "topic": "World",
+      "topic": "Technology",
       "source": "BBC News",
-      "title": "Drug-carrying drones leave India's Punjab gripped by fear and addiction",
-      "url": "https://www.bbc.co.uk/news/articles/c6pw4grlzepvo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-21T00:12:22+00:00"
+      "title": "Major Xbox outage stops some gamers from logging in and playing games",
+      "url": "https://www.bbc.co.uk/news/articles/cqvggl7ee3j3o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-22T12:44:31+00:00"
+    },
+    {
+      "id": "23b6d67c74e2bcae",
+      "language": "en",
+      "topic": "Technology",
+      "source": "BBC News",
+      "title": "US passes bill to ban prediction market bets on death and war",
+      "url": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-22T02:55:57+00:00"
     },
     {
       "id": "6907129f9106a043",
@@ -83,85 +101,58 @@
       "published": "2026-12-21T15:54:41+00:00"
     },
     {
-      "id": "bc50a72f23ca1c14",
-      "language": "en",
-      "topic": "Technology",
-      "source": "BBC News",
-      "title": "I asked an AI bot to make my phone calls. Here's what happened",
-      "url": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-20T00:40:33+00:00"
-    },
-    {
-      "id": "4e3d67c685016ee3",
-      "language": "en",
-      "topic": "Technology",
-      "source": "BBC News",
-      "title": "His stunning exam results sparked suspicions of AI cheating - then he was found dead",
-      "url": "https://www.bbc.co.uk/news/articles/cwgklldrp8lko?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-19T23:05:29+00:00"
-    },
-    {
-      "id": "bae3f6c690142d01",
-      "language": "en",
-      "topic": "Technology",
-      "source": "BBC News",
-      "title": "Tech Now",
-      "url": "https://www.bbc.co.uk/iplayer/episode/m00362r5?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-19T01:00:00+00:00"
-    },
-    {
-      "id": "ede6001c56da3a15",
+      "id": "1bfb61b9793b3009",
       "language": "pt",
       "topic": "Brasil",
       "source": "Agência Brasil",
-      "title": "TSE vai apurar redução na frota de ônibus em Salvador durante eleição",
-      "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/tse-vai-apurar-reducao-na-frota-de-onibus-em-salvador-durante-eleicao",
-      "published": "2026-12-21T20:32:00-03:00"
+      "title": "André Mendonça suspende julgamento de decisões monocráticas",
+      "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/andre-mendonca-suspende-julgamento-de-decisoes-monocraticas",
+      "published": "2026-12-22T10:17:00-03:00"
     },
     {
-      "id": "572fb2185f9d8b02",
+      "id": "f21f83af0924e125",
       "language": "pt",
       "topic": "Brasil",
       "source": "Agência Brasil",
-      "title": "Vanessa Dolce de Faria será secretária-geral do Itamaraty",
-      "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/vanessa-dolce-de-faria-sera-secretaria-geral-do-itamaraty",
-      "published": "2026-12-21T20:18:00-03:00"
+      "title": "Defesa Civil de São Paulo alerta para temporais em partes do estado",
+      "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/defesa-civil-de-sao-paulo-alerta-para-temporais-em-partes-do-estado",
+      "published": "2026-12-22T09:33:00-03:00"
     },
     {
-      "id": "b5cceba2b642be56",
+      "id": "85ce2636183035e5",
       "language": "pt",
       "topic": "Brasil",
       "source": "Agência Brasil",
-      "title": "Fux acompanha Toffoli, e STF tem 2 votos para adiar reforma tributária",
-      "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/fux-acompanha-toffoli-e-stf-tem-2-votos-para-adiar-reforma-tributaria",
-      "published": "2026-12-21T20:02:00-03:00"
+      "title": "PF faz operação em endereços ligados a Flávio Bolsonaro e Willer Tomaz",
+      "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/pf-faz-operacao-em-enderecos-ligados-flavio-bolsonaro-e-willer-tomaz",
+      "published": "2026-12-22T09:21:00-03:00"
     },
     {
-      "id": "d622edf2c6a9c0b3",
+      "id": "0e33e55b626d61d5",
       "language": "pt",
       "topic": "Brasil",
       "source": "Agência Brasil",
-      "title": "Policiais são denunciados por tortura na Operação Contenção, no RJ",
-      "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/policiais-sao-denunciados-por-tortura-na-operacao-contencao-no-rj",
-      "published": "2026-12-21T19:56:00-03:00"
+      "title": "Polícia Civil e Gaeco fazem operação contra PCC em São Paulo",
+      "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/policia-civil-e-gaeco-fazem-operacao-contra-pcc-em-sao-paulo",
+      "published": "2026-12-22T09:02:00-03:00"
     },
     {
-      "id": "c214e9dea76a3a68",
+      "id": "d1fbcd5aa13ab9b0",
       "language": "pt",
       "topic": "Brasil",
       "source": "Agência Brasil",
-      "title": "Súmula do STF vai barrar pautas-bomba em todas as esferas",
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/sumula-do-stf-vai-barrar-pautas-bomba-em-todas-esferas",
-      "published": "2026-12-21T19:34:00-03:00"
+      "title": "Bancos terão horários especiais de funcionamento no fim do ano",
+      "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/bancos-terao-horarios-especiais-de-funcionamento-no-fim-do-ano",
+      "published": "2026-12-22T08:23:00-03:00"
     },
     {
-      "id": "ca9564ed70a6a691",
+      "id": "e4cf312bedcae933",
       "language": "pt",
       "topic": "Brasil",
       "source": "Agência Brasil",
-      "title": "Número de identidades digitais de crianças chega a 2 milhões no país",
-      "url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/numero-de-identidades-digitais-de-criancas-chega-2-milhoes-no-pais",
-      "published": "2026-12-21T19:30:00-03:00"
+      "title": "São Paulo distribui 2.800 frascos de vacina contra vírus Mpox",
+      "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/sao-paulo-distribui-2800-frascos-de-vacina-contra-virus-mpox",
+      "published": "2026-12-22T08:06:00-03:00"
     }
   ],
   "unavailable": []
