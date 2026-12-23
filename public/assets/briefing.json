@@ -1,59 +1,86 @@
 {
-  "checkedAt": "2026-12-22T23:14:12.084132+00:00",
+  "checkedAt": "2026-12-23T13:57:39.893599+00:00",
   "stories": [
     {
       "id": "18b09a03e6209909",
       "language": "en",
       "topic": "World",
       "source": "BBC News",
-      "title": "Trump confirms deal to sell historic building near White House to his library foundation",
+      "title": "Trump confirms deal to sell historic property near White House to his library foundation",
       "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-22T21:08:21+00:00"
+      "published": "2026-12-23T10:54:54+00:00"
     },
     {
-      "id": "51bbf9b791202b94",
+      "id": "40feb4f72b6a9813",
       "language": "en",
       "topic": "World",
       "source": "BBC News",
-      "title": "SpaceX makes historic double catch of Starship rocket",
-      "url": "https://www.bbc.co.uk/news/videos/cq988yn96773o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-22T20:13:34+00:00"
+      "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+      "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-23T10:59:03+00:00"
     },
     {
-      "id": "dbc9daa894462d63",
+      "id": "5600293d04d4c9aa",
       "language": "en",
       "topic": "World",
       "source": "BBC News",
-      "title": "What we know about Ukraine's new ballistic missile",
-      "url": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-22T20:04:03+00:00"
+      "title": "Russian strikes kill at least 14 in Ukraine on eve of Christmas ceasefire",
+      "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-23T13:37:26+00:00"
     },
     {
-      "id": "d716f44dbb2d0c9d",
+      "id": "1b513ef7bb7b763b",
       "language": "en",
       "topic": "World",
       "source": "BBC News",
-      "title": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
-      "url": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-22T21:32:03+00:00"
+      "title": "Serbia's student movement finally agrees choice for PM two months after ousting Vučić",
+      "url": "https://www.bbc.co.uk/news/articles/cm4ggdqgv0e1o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-23T08:03:46+00:00"
     },
     {
-      "id": "7b1def862e29212b",
+      "id": "45dcd58c20fa40fb",
       "language": "en",
       "topic": "World",
       "source": "BBC News",
-      "title": "Six members of Maradona's medical team guilty of contributing to his death",
-      "url": "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-22T17:58:06+00:00"
+      "title": "Dozens killed in second deadly mudslide in Peru in a week",
+      "url": "https://www.bbc.co.uk/news/articles/c8755641ylxeo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-23T10:18:51+00:00"
     },
     {
-      "id": "8ae9760aafa5f600",
+      "id": "e5f89c675babe467",
       "language": "en",
       "topic": "World",
       "source": "BBC News",
-      "title": "China and EU criticise US move to restrict AI chip exports",
-      "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-22T14:38:28+00:00"
+      "title": "Kenya declares itself free of Ebola after 42 days with no new cases",
+      "url": "https://www.bbc.co.uk/news/articles/cqm22902kn23o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-23T11:09:01+00:00"
+    },
+    {
+      "id": "ea0f3d647be2bc3c",
+      "language": "en",
+      "topic": "Technology",
+      "source": "BBC News",
+      "title": "Anthropic AI agents could lie, cheat and bypass safety controls, says independent report",
+      "url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-23T12:36:17+00:00"
+    },
+    {
+      "id": "3a613b3d692e11f8",
+      "language": "en",
+      "topic": "Technology",
+      "source": "BBC News",
+      "title": "Why new US chip controls will be all but impossible to enforce",
+      "url": "https://www.bbc.co.uk/news/articles/cm200p74pq3eo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-23T09:57:01+00:00"
+    },
+    {
+      "id": "024544b0386d51d9",
+      "language": "en",
+      "topic": "Technology",
+      "source": "BBC News",
+      "title": "Why TV prices are beating inflation",
+      "url": "https://www.bbc.co.uk/news/articles/cw0740mk59ydo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-23T00:01:37+00:00"
     },
     {
       "id": "efa63e8ccad9d747",
@@ -83,85 +110,58 @@
       "published": "2026-12-22T02:55:57+00:00"
     },
     {
-      "id": "6907129f9106a043",
-      "language": "en",
-      "topic": "Technology",
-      "source": "BBC News",
-      "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
-      "url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-21T22:46:57+00:00"
-    },
-    {
-      "id": "c8068779d253e3f5",
-      "language": "en",
-      "topic": "Technology",
-      "source": "BBC News",
-      "title": "Microsoft boss calls out 'ever-increasing tax' created by new AI models",
-      "url": "https://www.bbc.co.uk/news/articles/cwm22n3r0575o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-21T20:46:23+00:00"
-    },
-    {
-      "id": "6055157d4cefa543",
-      "language": "en",
-      "topic": "Technology",
-      "source": "BBC News",
-      "title": "China vows measures against US laws to restrict AI chip exports",
-      "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-21T15:54:41+00:00"
-    },
-    {
-      "id": "ea7f53706e2411a5",
+      "id": "9da26128b9ce416b",
       "language": "pt",
       "topic": "Brasil",
       "source": "Agência Brasil",
-      "title": "Governo não encontra novas manchas de óleo no mar do Nordeste",
-      "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/governo-nao-encontra-novas-manchas-de-oleo-no-mar-do-nordeste",
-      "published": "2026-12-22T18:58:00-03:00"
+      "title": "Forças Armadas dos EUA afirmam ter atacado embarcação no Caribe",
+      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/forcas-armadas-dos-eua-afirmam-ter-atacado-embarcacao-no-caribe",
+      "published": "2026-12-23T10:00:00-03:00"
     },
     {
-      "id": "32dd9e7eff244c5c",
+      "id": "b1c6142099914790",
       "language": "pt",
       "topic": "Brasil",
       "source": "Agência Brasil",
-      "title": "Rio espera receber 1,1 milhão de turistas nas próximas duas semanas",
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/rio-espera-receber-11-milhao-de-turistas-nas-proximas-duas-semanas",
-      "published": "2026-12-22T18:47:00-03:00"
+      "title": "Operação busca prevenir ataques durante posse presidencial",
+      "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/operacao-busca-prevenir-ataques-durante-posse-presidencial",
+      "published": "2026-12-23T09:31:00-03:00"
     },
     {
-      "id": "a9776d6778c65f37",
+      "id": "de428aaa8b60038f",
       "language": "pt",
       "topic": "Brasil",
       "source": "Agência Brasil",
-      "title": "Policiais são denunciados por obstruir câmeras na Operação Contenção",
-      "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/policiais-sao-denunciados-por-obstruir-cameras-na-operacao-contencao",
-      "published": "2026-12-22T18:02:00-03:00"
+      "title": "Superlua na antevéspera de Natal será a maior desde fevereiro de 2019",
+      "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/superlua-na-antevespera-de-natal-sera-maior-desde-fevereiro-de-2019",
+      "published": "2026-12-23T09:12:00-03:00"
     },
     {
-      "id": "745c5337884822af",
+      "id": "061ea61d06fda5e1",
       "language": "pt",
       "topic": "Brasil",
       "source": "Agência Brasil",
-      "title": "Celina envia à Câmara projeto para executar reestruturação do BRB",
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/celina-envia-camara-projeto-para-executar-reestruturacao-do-brb",
-      "published": "2026-12-22T18:01:00-03:00"
+      "title": "Polícia investiga morte durante abordagem da Guarda Civil de São Paulo",
+      "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/policia-investiga-morte-durante-abordagem-da-guarda-civil-de-sao-paulo",
+      "published": "2026-12-23T08:28:00-03:00"
     },
     {
-      "id": "7d0d64cf6da079f9",
+      "id": "7202430177387f02",
       "language": "pt",
       "topic": "Brasil",
       "source": "Agência Brasil",
-      "title": "Goiás registra primeira morte por Mpox; 26 casos são investigados",
-      "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/goias-registra-primeira-morte-por-mpox-26-casos-sao-investigados",
-      "published": "2026-12-22T18:00:00-03:00"
+      "title": "Casa de três andares desaba na Grande São Paulo",
+      "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/casa-de-tres-andares-desaba-na-grande-sao-paulo",
+      "published": "2026-12-23T07:45:00-03:00"
     },
     {
-      "id": "5cf427d23fcffd27",
+      "id": "5a7226ce8af919ca",
       "language": "pt",
       "topic": "Brasil",
       "source": "Agência Brasil",
-      "title": "Mostra com 80 obras de Picasso circula pelo país e chega ao Rio",
-      "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/mostra-com-80-obras-de-picasso-circula-pelo-pais-e-chega-ao-rio",
-      "published": "2026-12-22T17:47:00-03:00"
+      "title": "Rodoviária do Rio prevê mais de 860 mil passageiros neste fim de ano",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/rodoviaria-do-rio-preve-mais-de-860-mil-passageiros-neste-fim-de-ano",
+      "published": "2026-12-23T07:27:00-03:00"
     }
   ],
   "unavailable": []
