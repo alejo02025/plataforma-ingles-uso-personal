@@ -1,41 +1,59 @@
 {
-  "checkedAt": "2026-12-23T23:08:09.617427+00:00",
+  "checkedAt": "2026-12-24T14:00:19.939192+00:00",
   "stories": [
     {
-      "id": "5600293d04d4c9aa",
+      "id": "5a5f096f126efeaa",
       "language": "en",
       "topic": "World",
       "source": "BBC News",
-      "title": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
-      "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-23T18:43:15+00:00"
+      "title": "Ukraine and European allies call for 48-hour truce to extend into January",
+      "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-24T13:27:00+00:00"
+    },
+    {
+      "id": "8b29a8cb9400fba0",
+      "language": "en",
+      "topic": "World",
+      "source": "BBC News",
+      "title": "US and China agree to extend trade truce by six months",
+      "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-24T04:50:47+00:00"
+    },
+    {
+      "id": "d4103f1083f655b7",
+      "language": "en",
+      "topic": "Technology",
+      "source": "BBC News",
+      "title": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
+      "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-24T12:52:12+00:00"
+    },
+    {
+      "id": "e27dca1367a77838",
+      "language": "en",
+      "topic": "Technology",
+      "source": "BBC News",
+      "title": "Sale of Meta smart glasses banned in Netherlands",
+      "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-24T12:32:00+00:00"
     },
     {
       "id": "abc6ce23d96df4b8",
       "language": "en",
       "topic": "World",
       "source": "BBC News",
-      "title": "Severe weather sweeps across US on busiest travel day before Christmas",
+      "title": "A stormy Christmas Eve and more travel disruption ahead for millions of Americans",
       "url": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-23T22:16:20+00:00"
+      "published": "2026-12-24T11:15:33+00:00"
     },
     {
-      "id": "cf0c95b50ee39154",
+      "id": "5d88da0edeedf95f",
       "language": "en",
       "topic": "World",
       "source": "BBC News",
-      "title": "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
-      "url": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-23T16:02:19+00:00"
-    },
-    {
-      "id": "2506ea03c00fa9f2",
-      "language": "en",
-      "topic": "World",
-      "source": "BBC News",
-      "title": "Hezbollah supporters disrupt Beirut airport access as protests intensify",
-      "url": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-23T16:56:28+00:00"
+      "title": "Singapore bus driver shot dead by police after dramatic expressway chase",
+      "url": "https://www.bbc.co.uk/news/articles/ckq66lg6p7e0o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-24T04:06:39+00:00"
     },
     {
       "id": "ea0f3d647be2bc3c",
@@ -45,24 +63,6 @@
       "title": "Anthropic's internal AI agents could cheat safety controls, report says",
       "url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-23T12:36:17+00:00"
-    },
-    {
-      "id": "1b513ef7bb7b763b",
-      "language": "en",
-      "topic": "World",
-      "source": "BBC News",
-      "title": "Serbia's student movement finally agrees choice for PM two months after ousting Vučić",
-      "url": "https://www.bbc.co.uk/news/articles/cm4ggdqgv0e1o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-23T08:03:46+00:00"
-    },
-    {
-      "id": "d4103f1083f655b7",
-      "language": "en",
-      "topic": "Technology",
-      "source": "BBC News",
-      "title": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
-      "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-23T21:48:33+00:00"
     },
     {
       "id": "3a613b3d692e11f8",
@@ -92,67 +92,58 @@
       "published": "2026-12-22T17:21:29+00:00"
     },
     {
-      "id": "415280fbc8c553c7",
-      "language": "en",
-      "topic": "Technology",
-      "source": "BBC News",
-      "title": "FTC sues Roblox and its CEO for 'empty promises' over child safety claims",
-      "url": "https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-22T11:56:42+00:00"
-    },
-    {
-      "id": "99809730b2b21d8e",
+      "id": "b0901edd2fdd9953",
       "language": "pt",
       "topic": "Brasil",
       "source": "Agência Brasil",
-      "title": "Queimadas no Pará impulsionam degradação florestal na Amazônia",
-      "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/queimadas-no-para-impulsionam-degradacao-florestal-na-amazonia",
-      "published": "2026-12-23T19:26:00-03:00"
+      "title": "TV Brasil e Rádio Nacional exibem especial de Natal de Teresa Cristina",
+      "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/tv-brasil-e-radio-nacional-exibem-especial-de-natal-de-teresa-cristina",
+      "published": "2026-12-24T09:30:00-03:00"
     },
     {
-      "id": "cfbf2363d3f77249",
+      "id": "4c86a3e3f051990b",
       "language": "pt",
       "topic": "Brasil",
       "source": "Agência Brasil",
-      "title": "BNDES seleciona instituições para o Restaura Rio Doce",
-      "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/bndes-seleciona-instituicoes-para-o-restaura-rio-doce",
-      "published": "2026-12-23T18:56:00-03:00"
+      "title": "Natal: saiba como diferentes religiões celebram o nascimento de Cristo",
+      "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/natal-saiba-como-diferentes-religioes-celebram-o-nascimento-de-cristo",
+      "published": "2026-12-24T09:15:00-03:00"
     },
     {
-      "id": "5161eb9f515a3ab8",
+      "id": "304d850eca6f20f1",
       "language": "pt",
       "topic": "Brasil",
       "source": "Agência Brasil",
-      "title": "Receita apreende produtos com indícios de irregularidades no Rio",
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/receita-apreende-produtos-com-indicios-de-irregularidades-no-rio",
-      "published": "2026-12-23T18:06:00-03:00"
+      "title": "Recordar TV especial de Natal celebra Clara Nunes na TV Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/recordar-tv-especial-de-natal-celebra-clara-nunes-na-tv-brasil",
+      "published": "2026-12-24T08:40:00-03:00"
     },
     {
-      "id": "351e022a480be2f1",
+      "id": "5c93d6609c5137e8",
       "language": "pt",
       "topic": "Brasil",
       "source": "Agência Brasil",
-      "title": "Grupo suspeito de planejar ataques no DF mantinha 'banco de talentos'",
-      "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/grupo-suspeito-de-planejar-ataques-no-df-mantinha-banco-de-talentos",
-      "published": "2026-12-23T17:55:00-03:00"
+      "title": "Com bandeira tarifária verde, energia não terá custo extra em janeiro",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/com-bandeira-tarifaria-verde-energia-nao-tera-custo-extra-em-janeiro",
+      "published": "2026-12-23T21:56:00-03:00"
     },
     {
-      "id": "c6ecf1688232b758",
+      "id": "937f184d3cebadd6",
       "language": "pt",
       "topic": "Brasil",
       "source": "Agência Brasil",
-      "title": "Lula assina indulto de Natal que exclui crimes contra a democracia",
-      "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-assina-indulto-de-natal-que-exclui-crimes-contra-a-democracia",
-      "published": "2026-12-23T17:39:00-03:00"
+      "title": "Congresso suspende resolução que orienta abortos a vítimas de estupro",
+      "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/congresso-suspende-resolucao-que-orienta-abortos-vitimas-de-estupro",
+      "published": "2026-12-23T21:38:00-03:00"
     },
     {
-      "id": "af940d77507d5e89",
+      "id": "d41206312d357591",
       "language": "pt",
       "topic": "Brasil",
       "source": "Agência Brasil",
-      "title": "Camilo Santana assume Casa Civil; Lula anuncia mais nove ministros",
-      "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/camilo-santana-assume-casa-civil-lula-anuncia-mais-nove-ministros",
-      "published": "2026-12-23T17:19:00-03:00"
+      "title": "Câmara do DF aprova em 1º turno estatal para socorrer BRB",
+      "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/camara-do-df-aprova-em-1o-turno-estatal-para-socorrer-brb",
+      "published": "2026-12-23T21:09:00-03:00"
     }
   ],
   "unavailable": []
