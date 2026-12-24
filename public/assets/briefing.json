@@ -1,23 +1,68 @@
 {
-  "checkedAt": "2026-12-24T14:00:19.939192+00:00",
+  "checkedAt": "2026-12-24T23:01:48.687405+00:00",
   "stories": [
     {
       "id": "5a5f096f126efeaa",
       "language": "en",
       "topic": "World",
       "source": "BBC News",
-      "title": "Ukraine and European allies call for 48-hour truce to extend into January",
+      "title": "Zelensky and Putin say truce largely holding as Ukraine and allies call for extension",
       "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-24T13:27:00+00:00"
+      "published": "2026-12-24T17:14:35+00:00"
     },
     {
-      "id": "8b29a8cb9400fba0",
+      "id": "33e154471c26a3fb",
       "language": "en",
       "topic": "World",
       "source": "BBC News",
-      "title": "US and China agree to extend trade truce by six months",
-      "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-24T04:50:47+00:00"
+      "title": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
+      "url": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-24T20:56:02+00:00"
+    },
+    {
+      "id": "63d119cc4b0c11c8",
+      "language": "en",
+      "topic": "World",
+      "source": "BBC News",
+      "title": "Christmas Eve storms bring flight chaos and flood warnings to US",
+      "url": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-24T21:22:33+00:00"
+    },
+    {
+      "id": "b87f615ace2a4207",
+      "language": "en",
+      "topic": "World",
+      "source": "BBC News",
+      "title": "At least 19 people killed in suicide bombing at Pakistan funeral",
+      "url": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-24T15:31:12+00:00"
+    },
+    {
+      "id": "927b54d824e30828",
+      "language": "en",
+      "topic": "World",
+      "source": "BBC News",
+      "title": "Canadian banks seek to ease cash shortage concerns after cyber-attack warning",
+      "url": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-24T19:16:27+00:00"
+    },
+    {
+      "id": "68601bb01536e7c5",
+      "language": "en",
+      "topic": "World",
+      "source": "BBC News",
+      "title": "Belgium's king uses Christmas message to call for end to political crisis",
+      "url": "https://www.bbc.co.uk/news/articles/c65yyrjn18vno?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-24T16:58:08+00:00"
+    },
+    {
+      "id": "e27dca1367a77838",
+      "language": "en",
+      "topic": "Technology",
+      "source": "BBC News",
+      "title": "Sale of Meta smart glasses banned in Netherlands",
+      "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-24T16:40:54+00:00"
     },
     {
       "id": "d4103f1083f655b7",
@@ -27,33 +72,6 @@
       "title": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
       "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-24T12:52:12+00:00"
-    },
-    {
-      "id": "e27dca1367a77838",
-      "language": "en",
-      "topic": "Technology",
-      "source": "BBC News",
-      "title": "Sale of Meta smart glasses banned in Netherlands",
-      "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-24T12:32:00+00:00"
-    },
-    {
-      "id": "abc6ce23d96df4b8",
-      "language": "en",
-      "topic": "World",
-      "source": "BBC News",
-      "title": "A stormy Christmas Eve and more travel disruption ahead for millions of Americans",
-      "url": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-24T11:15:33+00:00"
-    },
-    {
-      "id": "5d88da0edeedf95f",
-      "language": "en",
-      "topic": "World",
-      "source": "BBC News",
-      "title": "Singapore bus driver shot dead by police after dramatic expressway chase",
-      "url": "https://www.bbc.co.uk/news/articles/ckq66lg6p7e0o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-24T04:06:39+00:00"
     },
     {
       "id": "ea0f3d647be2bc3c",
@@ -92,58 +110,58 @@
       "published": "2026-12-22T17:21:29+00:00"
     },
     {
-      "id": "b0901edd2fdd9953",
+      "id": "5ea63197cd06b727",
       "language": "pt",
       "topic": "Brasil",
       "source": "Agência Brasil",
-      "title": "TV Brasil e Rádio Nacional exibem especial de Natal de Teresa Cristina",
-      "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/tv-brasil-e-radio-nacional-exibem-especial-de-natal-de-teresa-cristina",
-      "published": "2026-12-24T09:30:00-03:00"
+      "title": "Voos cancelados causam impacto no Aeroporto Internacional de Guarulhos",
+      "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/voos-cancelados-causam-impacto-no-aeroporto-internacional-de-guarulhos",
+      "published": "2026-12-24T18:05:00-03:00"
     },
     {
-      "id": "4c86a3e3f051990b",
+      "id": "12c9a1121c37b6ec",
       "language": "pt",
       "topic": "Brasil",
       "source": "Agência Brasil",
-      "title": "Natal: saiba como diferentes religiões celebram o nascimento de Cristo",
-      "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/natal-saiba-como-diferentes-religioes-celebram-o-nascimento-de-cristo",
-      "published": "2026-12-24T09:15:00-03:00"
+      "title": "Cidade de São Paulo registra a maior temperatura do ano: 36,9ᵒC",
+      "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/cidade-de-sao-paulo-registra-maior-temperatura-do-ano-369c",
+      "published": "2026-12-24T17:57:00-03:00"
     },
     {
-      "id": "304d850eca6f20f1",
+      "id": "53197ad19ccc04bb",
       "language": "pt",
       "topic": "Brasil",
       "source": "Agência Brasil",
-      "title": "Recordar TV especial de Natal celebra Clara Nunes na TV Brasil",
-      "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/recordar-tv-especial-de-natal-celebra-clara-nunes-na-tv-brasil",
-      "published": "2026-12-24T08:40:00-03:00"
+      "title": "PGR pede que Fachin reassuma relatoria do caso Master",
+      "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/pgr-pede-que-fachin-reassuma-relatoria-do-caso-master",
+      "published": "2026-12-24T17:50:00-03:00"
     },
     {
-      "id": "5c93d6609c5137e8",
+      "id": "285a347b67fabfe8",
       "language": "pt",
       "topic": "Brasil",
       "source": "Agência Brasil",
-      "title": "Com bandeira tarifária verde, energia não terá custo extra em janeiro",
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/com-bandeira-tarifaria-verde-energia-nao-tera-custo-extra-em-janeiro",
-      "published": "2026-12-23T21:56:00-03:00"
+      "title": "Governo divulga datas de pagamento do Bolsa Família 2027; confira",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-divulga-datas-de-pagamento-do-bolsa-familia-2027-veja-datas",
+      "published": "2026-12-24T17:38:00-03:00"
     },
     {
-      "id": "937f184d3cebadd6",
+      "id": "77e1f830ac728a98",
       "language": "pt",
       "topic": "Brasil",
       "source": "Agência Brasil",
-      "title": "Congresso suspende resolução que orienta abortos a vítimas de estupro",
-      "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/congresso-suspende-resolucao-que-orienta-abortos-vitimas-de-estupro",
-      "published": "2026-12-23T21:38:00-03:00"
+      "title": "Mais 57 condenados pelos atos golpistas têm pena reduzida",
+      "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/mais-57-condenados-pelos-atos-golpistas-tem-pena-reduzida",
+      "published": "2026-12-24T17:32:00-03:00"
     },
     {
-      "id": "d41206312d357591",
+      "id": "c4e206ef1afcf07e",
       "language": "pt",
       "topic": "Brasil",
       "source": "Agência Brasil",
-      "title": "Câmara do DF aprova em 1º turno estatal para socorrer BRB",
-      "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/camara-do-df-aprova-em-1o-turno-estatal-para-socorrer-brb",
-      "published": "2026-12-23T21:09:00-03:00"
+      "title": "Plataforma P-79 atinge topo de produção diária de 180 mil barris",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/plataforma-p-79-atinge-topo-de-producao-180-mil-barris",
+      "published": "2026-12-24T17:17:00-03:00"
     }
   ],
   "unavailable": []
