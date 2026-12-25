@@ -1,14 +1,14 @@
 {
-  "checkedAt": "2026-12-24T23:01:48.687405+00:00",
+  "checkedAt": "2026-12-25T13:58:12.313302+00:00",
   "stories": [
     {
-      "id": "5a5f096f126efeaa",
+      "id": "523362927da6fdee",
       "language": "en",
       "topic": "World",
       "source": "BBC News",
-      "title": "Zelensky and Putin say truce largely holding as Ukraine and allies call for extension",
-      "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-24T17:14:35+00:00"
+      "title": "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it",
+      "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-25T13:03:48+00:00"
     },
     {
       "id": "33e154471c26a3fb",
@@ -26,7 +26,7 @@
       "source": "BBC News",
       "title": "Christmas Eve storms bring flight chaos and flood warnings to US",
       "url": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-24T21:22:33+00:00"
+      "published": "2026-12-25T01:21:15+00:00"
     },
     {
       "id": "b87f615ace2a4207",
@@ -42,7 +42,7 @@
       "language": "en",
       "topic": "World",
       "source": "BBC News",
-      "title": "Canadian banks seek to ease cash shortage concerns after cyber-attack warning",
+      "title": "Demand for cash jumps in Canada after cyber-attack warning",
       "url": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-24T19:16:27+00:00"
     },
@@ -54,6 +54,15 @@
       "title": "Belgium's king uses Christmas message to call for end to political crisis",
       "url": "https://www.bbc.co.uk/news/articles/c65yyrjn18vno?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-24T16:58:08+00:00"
+    },
+    {
+      "id": "6e48c1f1e40fa634",
+      "language": "en",
+      "topic": "Technology",
+      "source": "BBC News",
+      "title": "China threatens reprisals as Trump says he'll sign chip controls law",
+      "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-25T12:50:42+00:00"
     },
     {
       "id": "e27dca1367a77838",
@@ -101,13 +110,13 @@
       "published": "2026-12-23T00:01:37+00:00"
     },
     {
-      "id": "efa63e8ccad9d747",
-      "language": "en",
-      "topic": "Technology",
-      "source": "BBC News",
-      "title": "Major Xbox outage resolved after gamers were unable to log in and play games",
-      "url": "https://www.bbc.co.uk/news/articles/cqvggl7ee3j3o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-22T17:21:29+00:00"
+      "id": "61e51d83080c9d7b",
+      "language": "pt",
+      "topic": "Brasil",
+      "source": "Agência Brasil",
+      "title": "Em pronunciamento, Lula celebra fim da escala 6x1 e das bets",
+      "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/em-pronunciamento-lula-celebra-fim-da-escala-6x1-e-fim-das-bets",
+      "published": "2026-12-24T21:25:00-03:00"
     },
     {
       "id": "5ea63197cd06b727",
@@ -153,15 +162,6 @@
       "title": "Mais 57 condenados pelos atos golpistas têm pena reduzida",
       "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/mais-57-condenados-pelos-atos-golpistas-tem-pena-reduzida",
       "published": "2026-12-24T17:32:00-03:00"
-    },
-    {
-      "id": "c4e206ef1afcf07e",
-      "language": "pt",
-      "topic": "Brasil",
-      "source": "Agência Brasil",
-      "title": "Plataforma P-79 atinge topo de produção diária de 180 mil barris",
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/plataforma-p-79-atinge-topo-de-producao-180-mil-barris",
-      "published": "2026-12-24T17:17:00-03:00"
     }
   ],
   "unavailable": []
