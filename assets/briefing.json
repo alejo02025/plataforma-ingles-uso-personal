@@ -1,23 +1,23 @@
 {
-  "checkedAt": "2026-12-27T13:29:46.735068+00:00",
+  "checkedAt": "2026-12-27T22:24:19.709282+00:00",
   "stories": [
     {
       "id": "c6caf96f59b1a341",
       "language": "en",
       "topic": "World",
       "source": "BBC News",
-      "title": "Funeral procession taking place for Hezbollah commander killed in Israeli strike",
+      "title": "Funeral held for Hezbollah commander killed in Israeli strike",
       "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-27T12:53:59+00:00"
+      "published": "2026-12-27T17:51:10+00:00"
     },
     {
-      "id": "e986c20bd5d1efc5",
+      "id": "3f73da3aab01ebd2",
       "language": "en",
       "topic": "World",
       "source": "BBC News",
-      "title": "Scores injured as pro-Netanyahu protesters clash with Israeli police",
-      "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-27T09:13:58+00:00"
+      "title": "Serbia's student-led movement declares victory in presidential election",
+      "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-27T21:08:48+00:00"
     },
     {
       "id": "bb28e622952efd44",
@@ -29,31 +29,31 @@
       "published": "2026-12-27T08:33:11+00:00"
     },
     {
-      "id": "4a0095544ef7f406",
+      "id": "003845e95fe127b9",
       "language": "en",
       "topic": "World",
       "source": "BBC News",
-      "title": "Two women killed by intercepted Houthi missile debris in Riyadh, officials say",
-      "url": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-27T12:01:12+00:00"
+      "title": "El Niño-linked heatwave in Bolivia kills 13, president says",
+      "url": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-27T13:34:38+00:00"
     },
     {
-      "id": "41a07f670976962d",
+      "id": "f47567dab1f9744c",
       "language": "en",
       "topic": "World",
       "source": "BBC News",
-      "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
-      "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-26T16:48:08+00:00"
+      "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
+      "url": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-27T18:18:37+00:00"
     },
     {
-      "id": "71a67b355a98c127",
+      "id": "393d1392e4441ab8",
       "language": "en",
       "topic": "World",
       "source": "BBC News",
-      "title": "Beirut flights to resume after street protests stopped air travel",
-      "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-27T09:18:03+00:00"
+      "title": "More than 20 killed in crush at Cameroon stadium before Tiakola concert",
+      "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-27T21:55:31+00:00"
     },
     {
       "id": "8848a0120791f8a2",
@@ -74,67 +74,58 @@
       "published": "2026-12-25T14:01:20+00:00"
     },
     {
-      "id": "e27dca1367a77838",
-      "language": "en",
-      "topic": "Technology",
-      "source": "BBC News",
-      "title": "Sale of Meta smart glasses banned in Netherlands",
-      "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-24T16:40:54+00:00"
-    },
-    {
-      "id": "6fb5e5594f1f8857",
+      "id": "74500072b01ce29a",
       "language": "pt",
       "topic": "Brasil",
       "source": "Agência Brasil",
-      "title": "Projeto vai reintroduzir antas em área de Mata Atlântica no Rio",
-      "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/projeto-vai-reintroduzir-antas-em-area-de-mata-atlantica-no-rio",
-      "published": "2026-12-27T09:49:00-03:00"
+      "title": "Códigos Negros busca arte que use IA para reverter imaginário racista",
+      "url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/codigos-negros-busca-arte-que-use-ia-para-reverter-imaginario-racista",
+      "published": "2026-12-27T17:03:00-03:00"
     },
     {
-      "id": "6865135c8067625c",
+      "id": "8d3e6bd419f6262b",
       "language": "pt",
       "topic": "Brasil",
       "source": "Agência Brasil",
-      "title": "Cidade de São Paulo tem dia mais quente do ano, com 37,2°C",
-      "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/cidade-de-sao-paulo-tem-dia-mais-quente-do-ano-com-372degc",
-      "published": "2026-12-26T17:08:00-03:00"
+      "title": "Conheça o Fórum Econômico de Davos, em que Lula confirmou presença",
+      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/conheca-o-forum-economico-de-davos-em-que-lula-confirmou-presenca",
+      "published": "2026-12-27T17:00:00-03:00"
     },
     {
-      "id": "6cd830c093cce09d",
+      "id": "d90c4ad609a5b689",
       "language": "pt",
       "topic": "Brasil",
       "source": "Agência Brasil",
-      "title": "Polícia do Rio apura morte de jovem na Cidade de Deus",
-      "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/policia-do-rio-apura-morte-de-jovem-na-cidade-de-deus",
-      "published": "2026-12-26T17:00:00-03:00"
+      "title": "Idosa morre e quatro se ferem em incêndio em casa de repouso em SP",
+      "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/idosa-morre-e-quatro-se-ferem-em-incendio-em-casa-de-repouso-em-sp",
+      "published": "2026-12-27T16:21:00-03:00"
     },
     {
-      "id": "b9209a52d16d96c2",
+      "id": "9e3332a94aed0f32",
       "language": "pt",
       "topic": "Brasil",
       "source": "Agência Brasil",
-      "title": "Palmeirenses Gómez e Flaco disputam Rei da America com Messi e Paredes",
-      "url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/palmeirenses-gomez-e-flaco-disputam-rei-da-america-com-messi-e-paredes",
-      "published": "2026-12-26T16:04:00-03:00"
+      "title": "Atleta brasileira retorna ao país após mais de um ano presa na Rússia",
+      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/atleta-brasileira-retorna-ao-pais-apos-mais-de-um-ano-presa-na-russia",
+      "published": "2026-12-27T15:56:00-03:00"
     },
     {
-      "id": "f70217a652439c3e",
+      "id": "70c4317399247b4c",
       "language": "pt",
       "topic": "Brasil",
       "source": "Agência Brasil",
-      "title": "Caso Master: Fachin dá prazo de 5 dias para Mendonça rebater PGR",
-      "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/caso-master-fachin-da-prazo-de-5-dias-para-mendonca-rebater-pgr",
-      "published": "2026-12-26T15:24:00-03:00"
+      "title": "Prazo para autônomos de alta renda emitirem CNPJ técnico vai até março",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/prazo-para-autonomos-de-alta-renda-emitirem-cnpj-tecnico-vai-ate-marco",
+      "published": "2026-12-27T15:24:00-03:00"
     },
     {
-      "id": "2190c9ea84ce2e2f",
+      "id": "c784fd54b97c3912",
       "language": "pt",
       "topic": "Brasil",
       "source": "Agência Brasil",
-      "title": "Lula anuncia Kassab em Cidades, e Fátima Bezerra na pasta de Mulheres",
-      "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-anuncia-kassab-em-cidades-e-fatima-bezerra-na-pasta-de-mulheres",
-      "published": "2026-12-26T14:51:00-03:00"
+      "title": "Economia Circular vai integrar currículos da Educação Profissional",
+      "url": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/economia-circular-vai-integrar-curriculos-da-educacao-profissional",
+      "published": "2026-12-27T14:57:00-03:00"
     }
   ],
   "unavailable": []
