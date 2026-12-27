@@ -1,14 +1,41 @@
 {
-  "checkedAt": "2026-12-26T21:58:01.091426+00:00",
+  "checkedAt": "2026-12-27T13:29:46.735068+00:00",
   "stories": [
     {
-      "id": "1a50a51f4c0107d9",
+      "id": "c6caf96f59b1a341",
       "language": "en",
       "topic": "World",
       "source": "BBC News",
-      "title": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
-      "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-26T13:05:14+00:00"
+      "title": "Funeral procession taking place for Hezbollah commander killed in Israeli strike",
+      "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-27T12:53:59+00:00"
+    },
+    {
+      "id": "e986c20bd5d1efc5",
+      "language": "en",
+      "topic": "World",
+      "source": "BBC News",
+      "title": "Scores injured as pro-Netanyahu protesters clash with Israeli police",
+      "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-27T09:13:58+00:00"
+    },
+    {
+      "id": "bb28e622952efd44",
+      "language": "en",
+      "topic": "World",
+      "source": "BBC News",
+      "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
+      "url": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-27T08:33:11+00:00"
+    },
+    {
+      "id": "4a0095544ef7f406",
+      "language": "en",
+      "topic": "World",
+      "source": "BBC News",
+      "title": "Two women killed by intercepted Houthi missile debris in Riyadh, officials say",
+      "url": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-27T12:01:12+00:00"
     },
     {
       "id": "41a07f670976962d",
@@ -20,40 +47,13 @@
       "published": "2026-12-26T16:48:08+00:00"
     },
     {
-      "id": "c6caf96f59b1a341",
-      "language": "en",
-      "topic": "World",
-      "source": "BBC News",
-      "title": "Hezbollah's top military commander targeted in air strike, Israel says",
-      "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-26T21:38:10+00:00"
-    },
-    {
-      "id": "ca00577a794f4e33",
-      "language": "en",
-      "topic": "World",
-      "source": "BBC News",
-      "title": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
-      "url": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-26T19:03:59+00:00"
-    },
-    {
       "id": "71a67b355a98c127",
       "language": "en",
       "topic": "World",
       "source": "BBC News",
-      "title": "Hezbollah protests hit airport again after Christmas pause in Beirut",
+      "title": "Beirut flights to resume after street protests stopped air travel",
       "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-26T18:27:47+00:00"
-    },
-    {
-      "id": "a0c3d31fea72fdaa",
-      "language": "en",
-      "topic": "World",
-      "source": "BBC News",
-      "title": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
-      "url": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-26T20:45:16+00:00"
+      "published": "2026-12-27T09:18:03+00:00"
     },
     {
       "id": "8848a0120791f8a2",
@@ -83,13 +83,31 @@
       "published": "2026-12-24T16:40:54+00:00"
     },
     {
-      "id": "d4103f1083f655b7",
-      "language": "en",
-      "topic": "Technology",
-      "source": "BBC News",
-      "title": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
-      "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-24T12:52:12+00:00"
+      "id": "6fb5e5594f1f8857",
+      "language": "pt",
+      "topic": "Brasil",
+      "source": "Agência Brasil",
+      "title": "Projeto vai reintroduzir antas em área de Mata Atlântica no Rio",
+      "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/projeto-vai-reintroduzir-antas-em-area-de-mata-atlantica-no-rio",
+      "published": "2026-12-27T09:49:00-03:00"
+    },
+    {
+      "id": "6865135c8067625c",
+      "language": "pt",
+      "topic": "Brasil",
+      "source": "Agência Brasil",
+      "title": "Cidade de São Paulo tem dia mais quente do ano, com 37,2°C",
+      "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/cidade-de-sao-paulo-tem-dia-mais-quente-do-ano-com-372degc",
+      "published": "2026-12-26T17:08:00-03:00"
+    },
+    {
+      "id": "6cd830c093cce09d",
+      "language": "pt",
+      "topic": "Brasil",
+      "source": "Agência Brasil",
+      "title": "Polícia do Rio apura morte de jovem na Cidade de Deus",
+      "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/policia-do-rio-apura-morte-de-jovem-na-cidade-de-deus",
+      "published": "2026-12-26T17:00:00-03:00"
     },
     {
       "id": "b9209a52d16d96c2",
@@ -117,33 +135,6 @@
       "title": "Lula anuncia Kassab em Cidades, e Fátima Bezerra na pasta de Mulheres",
       "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-anuncia-kassab-em-cidades-e-fatima-bezerra-na-pasta-de-mulheres",
       "published": "2026-12-26T14:51:00-03:00"
-    },
-    {
-      "id": "492be99bb87f12c4",
-      "language": "pt",
-      "topic": "Brasil",
-      "source": "Agência Brasil",
-      "title": "Programação leva público ao Museu da Imagem e do Som no Rio",
-      "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/programacao-diversa-leva-publico-ao-museu-da-imagem-e-do-som-no-rio",
-      "published": "2026-12-26T14:37:00-03:00"
-    },
-    {
-      "id": "f4ed6396acdc2ae8",
-      "language": "pt",
-      "topic": "Brasil",
-      "source": "Agência Brasil",
-      "title": "Lula lamenta incêndio em lar de idosos de SC e promete fiscalização",
-      "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/lula-lamenta-incendio-em-lar-de-idosos-de-sc-e-promete-fiscalizacao",
-      "published": "2026-12-26T12:44:00-03:00"
-    },
-    {
-      "id": "57e26471cc5b280e",
-      "language": "pt",
-      "topic": "Brasil",
-      "source": "Agência Brasil",
-      "title": "Mobilidade urbana é questão de desigualdade social, diz especialista",
-      "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/mobilidade-urbana-e-questao-de-desigualdade-social-diz-especialista",
-      "published": "2026-12-26T12:38:00-03:00"
     }
   ],
   "unavailable": []
