@@ -1,14 +1,41 @@
 {
-  "checkedAt": "2026-12-27T22:24:19.709282+00:00",
+  "checkedAt": "2026-12-28T16:51:54.973091+00:00",
   "stories": [
     {
-      "id": "c6caf96f59b1a341",
+      "id": "86927aa3d9988afa",
       "language": "en",
       "topic": "World",
       "source": "BBC News",
-      "title": "Funeral held for Hezbollah commander killed in Israeli strike",
-      "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-27T17:51:10+00:00"
+      "title": "Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh",
+      "url": "https://www.bbc.co.uk/news/articles/cm755z9y31plo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-28T10:58:53+00:00"
+    },
+    {
+      "id": "6263e927d1d273a5",
+      "language": "en",
+      "topic": "World",
+      "source": "BBC News",
+      "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+      "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-28T08:29:23+00:00"
+    },
+    {
+      "id": "c324f4808337d4d9",
+      "language": "en",
+      "topic": "Technology",
+      "source": "BBC News",
+      "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+      "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-28T03:37:58+00:00"
+    },
+    {
+      "id": "aa1b5f8143bb5033",
+      "language": "en",
+      "topic": "World",
+      "source": "BBC News",
+      "title": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
+      "url": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-27T23:05:52+00:00"
     },
     {
       "id": "3f73da3aab01ebd2",
@@ -17,43 +44,25 @@
       "source": "BBC News",
       "title": "Serbia's student-led movement declares victory in presidential election",
       "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-27T21:08:48+00:00"
+      "published": "2026-12-28T03:10:33+00:00"
     },
     {
-      "id": "bb28e622952efd44",
+      "id": "95e5a8ce6988ea7e",
       "language": "en",
       "topic": "World",
       "source": "BBC News",
-      "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
-      "url": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-27T08:33:11+00:00"
+      "title": "Organisers detained after 21 die at Tiakola concert crush in Cameroon",
+      "url": "https://www.bbc.co.uk/news/articles/c3n0019vj08do?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-28T01:13:42+00:00"
     },
     {
-      "id": "003845e95fe127b9",
+      "id": "cd0b26629de9e144",
       "language": "en",
-      "topic": "World",
+      "topic": "Technology",
       "source": "BBC News",
-      "title": "El Niño-linked heatwave in Bolivia kills 13, president says",
-      "url": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-27T13:34:38+00:00"
-    },
-    {
-      "id": "f47567dab1f9744c",
-      "language": "en",
-      "topic": "World",
-      "source": "BBC News",
-      "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
-      "url": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-27T18:18:37+00:00"
-    },
-    {
-      "id": "393d1392e4441ab8",
-      "language": "en",
-      "topic": "World",
-      "source": "BBC News",
-      "title": "More than 20 killed in crush at Cameroon stadium before Tiakola concert",
-      "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-27T21:55:31+00:00"
+      "title": "Indian courts have more than 50 million pending cases - can AI help?",
+      "url": "https://www.bbc.co.uk/news/articles/cj93rx4wy4dro?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-28T00:20:31+00:00"
     },
     {
       "id": "8848a0120791f8a2",
@@ -65,67 +74,58 @@
       "published": "2026-12-26T00:15:05+00:00"
     },
     {
-      "id": "6e48c1f1e40fa634",
-      "language": "en",
-      "topic": "Technology",
-      "source": "BBC News",
-      "title": "China warns of global economic chaos over US chip law",
-      "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-25T14:01:20+00:00"
-    },
-    {
-      "id": "74500072b01ce29a",
+      "id": "476872e0b9b9fa3d",
       "language": "pt",
       "topic": "Brasil",
       "source": "Agência Brasil",
-      "title": "Códigos Negros busca arte que use IA para reverter imaginário racista",
-      "url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/codigos-negros-busca-arte-que-use-ia-para-reverter-imaginario-racista",
-      "published": "2026-12-27T17:03:00-03:00"
+      "title": "Em meio a calor, CBAt pede que São Silvestre inicie duas horas antes",
+      "url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/em-meio-calor-cbat-pede-que-sao-silvestre-inicie-duas-horas-antes",
+      "published": "2026-12-28T13:10:00-03:00"
     },
     {
-      "id": "8d3e6bd419f6262b",
+      "id": "ffa5e78f82e311f3",
       "language": "pt",
       "topic": "Brasil",
       "source": "Agência Brasil",
-      "title": "Conheça o Fórum Econômico de Davos, em que Lula confirmou presença",
-      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/conheca-o-forum-economico-de-davos-em-que-lula-confirmou-presenca",
-      "published": "2026-12-27T17:00:00-03:00"
+      "title": "Moraes reduz pena de mais 47 condenados pelos ataques de 8 de janeiro",
+      "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/moraes-reduz-pena-de-mais-47-condenados-pelos-ataques-de-8-de-janeiro",
+      "published": "2026-12-28T13:01:00-03:00"
     },
     {
-      "id": "d90c4ad609a5b689",
+      "id": "313c4ceacef021cc",
       "language": "pt",
       "topic": "Brasil",
       "source": "Agência Brasil",
-      "title": "Idosa morre e quatro se ferem em incêndio em casa de repouso em SP",
-      "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/idosa-morre-e-quatro-se-ferem-em-incendio-em-casa-de-repouso-em-sp",
-      "published": "2026-12-27T16:21:00-03:00"
+      "title": "Destaque de CBS aumenta mesmo com adiamento de reforma tributária",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/destaque-de-cbs-aumenta-mesmo-com-adiamento-de-reforma-tributaria",
+      "published": "2026-12-28T12:27:00-03:00"
     },
     {
-      "id": "9e3332a94aed0f32",
+      "id": "571ec078ea881d53",
       "language": "pt",
       "topic": "Brasil",
       "source": "Agência Brasil",
-      "title": "Atleta brasileira retorna ao país após mais de um ano presa na Rússia",
-      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/atleta-brasileira-retorna-ao-pais-apos-mais-de-um-ano-presa-na-russia",
-      "published": "2026-12-27T15:56:00-03:00"
+      "title": "Fachin propõe mudar regimento para conter guerra de liminares no STF",
+      "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/fachin-propoe-mudar-regimento-para-conter-guerra-de-liminares-no-stf",
+      "published": "2026-12-28T12:06:00-03:00"
     },
     {
-      "id": "70c4317399247b4c",
+      "id": "a3d78789b2c8c563",
       "language": "pt",
       "topic": "Brasil",
       "source": "Agência Brasil",
-      "title": "Prazo para autônomos de alta renda emitirem CNPJ técnico vai até março",
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/prazo-para-autonomos-de-alta-renda-emitirem-cnpj-tecnico-vai-ate-marco",
-      "published": "2026-12-27T15:24:00-03:00"
+      "title": "Cuba rompe relações diplomáticas com os EUA e pede ação da ONU",
+      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/cuba-rompe-relacoes-diplomaticas-com-os-eua-e-pede-acao-da-onu",
+      "published": "2026-12-28T12:00:00-03:00"
     },
     {
-      "id": "c784fd54b97c3912",
+      "id": "2166375470b430f9",
       "language": "pt",
       "topic": "Brasil",
       "source": "Agência Brasil",
-      "title": "Economia Circular vai integrar currículos da Educação Profissional",
-      "url": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/economia-circular-vai-integrar-curriculos-da-educacao-profissional",
-      "published": "2026-12-27T14:57:00-03:00"
+      "title": "Inmet: aviso de grande perigo para calor permanece em 10 estados e DF",
+      "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/inmet-aviso-de-grande-perigo-para-calor-permanece-em-10-estados-e-df",
+      "published": "2026-12-28T11:19:00-03:00"
     }
   ],
   "unavailable": []
