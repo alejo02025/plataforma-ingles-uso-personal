@@ -1,14 +1,14 @@
 {
-  "checkedAt": "2026-12-28T16:51:54.973091+00:00",
+  "checkedAt": "2026-12-29T01:58:44.551743+00:00",
   "stories": [
     {
-      "id": "86927aa3d9988afa",
+      "id": "80787b264e9098e9",
       "language": "en",
       "topic": "World",
       "source": "BBC News",
-      "title": "Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh",
-      "url": "https://www.bbc.co.uk/news/articles/cm755z9y31plo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-28T10:58:53+00:00"
+      "title": "Hasina's foiled homecoming tests India's gamble on Bangladesh",
+      "url": "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-29T00:02:30+00:00"
     },
     {
       "id": "6263e927d1d273a5",
@@ -56,6 +56,15 @@
       "published": "2026-12-28T01:13:42+00:00"
     },
     {
+      "id": "c6b098d3d3ffa203",
+      "language": "en",
+      "topic": "Technology",
+      "source": "BBC News",
+      "title": "VR glasses, new Xbox and 116-inch TVs - five gadgets to look out for in 2027",
+      "url": "https://www.bbc.co.uk/news/articles/cm8e00xw37lno?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-29T01:44:59+00:00"
+    },
+    {
       "id": "cd0b26629de9e144",
       "language": "en",
       "topic": "Technology",
@@ -65,67 +74,58 @@
       "published": "2026-12-28T00:20:31+00:00"
     },
     {
-      "id": "8848a0120791f8a2",
-      "language": "en",
-      "topic": "Technology",
-      "source": "BBC News",
-      "title": "German voice actors who fear being dubbed out of existence by AI",
-      "url": "https://www.bbc.co.uk/news/articles/c3rrr5gdreveo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-26T00:15:05+00:00"
-    },
-    {
-      "id": "476872e0b9b9fa3d",
+      "id": "f1977de4392f0124",
       "language": "pt",
       "topic": "Brasil",
       "source": "Agência Brasil",
-      "title": "Em meio a calor, CBAt pede que São Silvestre inicie duas horas antes",
-      "url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/em-meio-calor-cbat-pede-que-sao-silvestre-inicie-duas-horas-antes",
-      "published": "2026-12-28T13:10:00-03:00"
+      "title": "Moraes nega visita de Silas Malafaia a Bolsonaro em prisão domiciliar",
+      "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/moraes-nega-visita-de-silas-malafaia-bolsonaro-em-prisao-domiciliar",
+      "published": "2026-12-28T20:32:00-03:00"
     },
     {
-      "id": "ffa5e78f82e311f3",
+      "id": "5da2e3aecea17633",
       "language": "pt",
       "topic": "Brasil",
       "source": "Agência Brasil",
-      "title": "Moraes reduz pena de mais 47 condenados pelos ataques de 8 de janeiro",
-      "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/moraes-reduz-pena-de-mais-47-condenados-pelos-ataques-de-8-de-janeiro",
-      "published": "2026-12-28T13:01:00-03:00"
+      "title": "Entidades de comunicação do Brasil condenam ataques dos EUA a Cuba",
+      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/entidades-de-comunicacao-do-brasil-condenam-ataques-dos-eua-cuba",
+      "published": "2026-12-28T20:30:00-03:00"
     },
     {
-      "id": "313c4ceacef021cc",
+      "id": "6fc7d008de9044e0",
       "language": "pt",
       "topic": "Brasil",
       "source": "Agência Brasil",
-      "title": "Destaque de CBS aumenta mesmo com adiamento de reforma tributária",
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/destaque-de-cbs-aumenta-mesmo-com-adiamento-de-reforma-tributaria",
-      "published": "2026-12-28T12:27:00-03:00"
+      "title": "Embaixador apela para países deterem guerra de Trump contra Cuba",
+      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/embaixador-apela-para-paises-deterem-guerra-de-trump-contra-cuba",
+      "published": "2026-12-28T20:15:00-03:00"
     },
     {
-      "id": "571ec078ea881d53",
+      "id": "ea56bafff755ee33",
       "language": "pt",
       "topic": "Brasil",
       "source": "Agência Brasil",
-      "title": "Fachin propõe mudar regimento para conter guerra de liminares no STF",
-      "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/fachin-propoe-mudar-regimento-para-conter-guerra-de-liminares-no-stf",
-      "published": "2026-12-28T12:06:00-03:00"
+      "title": "Governo propõe avaliação de R$ 547 bilhões em benefícios tributários",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-propoe-avaliacao-de-r-547-bilhoes-em-beneficios-tributarios",
+      "published": "2026-12-28T19:58:00-03:00"
     },
     {
-      "id": "a3d78789b2c8c563",
+      "id": "bd457e68c730d3df",
       "language": "pt",
       "topic": "Brasil",
       "source": "Agência Brasil",
-      "title": "Cuba rompe relações diplomáticas com os EUA e pede ação da ONU",
-      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/cuba-rompe-relacoes-diplomaticas-com-os-eua-e-pede-acao-da-onu",
-      "published": "2026-12-28T12:00:00-03:00"
+      "title": "Cubanos fazem ato em Havana contra ataques dos Estados Unidos",
+      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/cubanos-fazem-ato-em-havana-contra-ataques-dos-estados-unidos",
+      "published": "2026-12-28T19:50:00-03:00"
     },
     {
-      "id": "2166375470b430f9",
+      "id": "2e4eb6e7e5118d33",
       "language": "pt",
       "topic": "Brasil",
       "source": "Agência Brasil",
-      "title": "Inmet: aviso de grande perigo para calor permanece em 10 estados e DF",
-      "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/inmet-aviso-de-grande-perigo-para-calor-permanece-em-10-estados-e-df",
-      "published": "2026-12-28T11:19:00-03:00"
+      "title": "Ato no Rio cobra estátua em memória a precursor da festa de Réveillon",
+      "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/ato-no-rio-cobra-estatua-em-memoria-precursor-da-festa-de-reveillon",
+      "published": "2026-12-28T19:04:00-03:00"
     }
   ],
   "unavailable": []
