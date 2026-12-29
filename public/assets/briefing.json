@@ -1,6 +1,24 @@
 {
-  "checkedAt": "2026-12-29T15:09:24.494803+00:00",
+  "checkedAt": "2026-12-29T23:44:57.824839+00:00",
   "stories": [
+    {
+      "id": "3451b9868d5dd89e",
+      "language": "en",
+      "topic": "World",
+      "source": "BBC News",
+      "title": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-29T20:40:58+00:00"
+    },
+    {
+      "id": "a3cc4686b234d38e",
+      "language": "en",
+      "topic": "World",
+      "source": "BBC News",
+      "title": "Cubans tell of anxiety and fears over what could follow US strikes",
+      "url": "https://www.bbc.co.uk/news/articles/crx22gw8891wo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-29T21:34:32+00:00"
+    },
     {
       "id": "a247bfb63603bdb3",
       "language": "en",
@@ -11,22 +29,22 @@
       "published": "2026-12-29T01:41:10+00:00"
     },
     {
-      "id": "80787b264e9098e9",
+      "id": "e0bd4df9d5595a2e",
       "language": "en",
       "topic": "World",
       "source": "BBC News",
-      "title": "Hasina's foiled homecoming tests India's gamble on Bangladesh",
-      "url": "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-29T00:02:30+00:00"
+      "title": "One dead and five injured after California Sikh temple shooting",
+      "url": "https://www.bbc.co.uk/news/articles/c63ee4ne5k4wo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-29T14:27:41+00:00"
     },
     {
-      "id": "5b2342bdcf9f7eeb",
+      "id": "0528056fec38607e",
       "language": "en",
       "topic": "World",
       "source": "BBC News",
-      "title": "Putin admits Russian cruise missile entered Finnish airspace",
-      "url": "https://www.bbc.co.uk/news/articles/c9m223jg817po?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-28T20:03:17+00:00"
+      "title": "Eleven-year-old becomes Mongolia's top Buddhist leader",
+      "url": "https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-29T17:54:00+00:00"
     },
     {
       "id": "1b86ecdae86d9f08",
@@ -36,24 +54,6 @@
       "title": "Pope welcomes Chow Chow puppy Max to Vatican",
       "url": "https://www.bbc.co.uk/news/articles/cq7778nxlre4o?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-29T11:19:52+00:00"
-    },
-    {
-      "id": "e5a7922554fce0f0",
-      "language": "en",
-      "topic": "World",
-      "source": "BBC News",
-      "title": "Ukrainian pilot among four killed in plane crash near Nigerian airport",
-      "url": "https://www.bbc.co.uk/news/articles/cw200dg3jmzyo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-29T13:52:30+00:00"
-    },
-    {
-      "id": "e0bd4df9d5595a2e",
-      "language": "en",
-      "topic": "World",
-      "source": "BBC News",
-      "title": "One dead and five injured after California Sikh temple shooting",
-      "url": "https://www.bbc.co.uk/news/articles/c63ee4ne5k4wo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-29T14:27:41+00:00"
     },
     {
       "id": "c6b098d3d3ffa203",
@@ -83,58 +83,67 @@
       "published": "2026-12-28T00:20:31+00:00"
     },
     {
-      "id": "8c6d6eb73607d2c7",
-      "language": "pt",
-      "topic": "Brasil",
-      "source": "Agência Brasil",
-      "title": "ONU alerta para aumento de ataques contra pessoas LGBTQIA+ no mundo",
-      "url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/onu-alerta-para-aumento-de-ataques-contra-pessoas-lgbtq-no-mundo",
-      "published": "2026-12-29T11:23:00-03:00"
+      "id": "ceda5e9044ee88ae",
+      "language": "en",
+      "topic": "Technology",
+      "source": "BBC News",
+      "title": "Tech Life",
+      "url": "https://www.bbc.co.uk/sounds/play/w3ct8jz2?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-29T20:30:00+00:00"
     },
     {
-      "id": "b456f480a6b6d9d6",
+      "id": "bc2edfd31101826f",
       "language": "pt",
       "topic": "Brasil",
       "source": "Agência Brasil",
-      "title": "Ministério reforça combate em áreas que levam fumaça a Santarém",
-      "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/ministerio-reforca-combate-em-areas-que-levam-fumaca-santarem",
-      "published": "2026-12-29T11:20:00-03:00"
+      "title": "TCE suspende pregões de limpeza e desassoreamento do Rio Tietê em SP",
+      "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/tce-suspende-pregoes-de-limpeza-e-desassoreamento-do-rio-tiete-em-sp",
+      "published": "2026-12-29T20:05:00-03:00"
     },
     {
-      "id": "15c9198c90b19a80",
+      "id": "e96a077ec2017239",
       "language": "pt",
       "topic": "Brasil",
       "source": "Agência Brasil",
-      "title": "Anvisa determina recolhimento de lote de água Indaiá",
-      "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/anvisa-determina-recolhimento-de-lote-de-agua-indaia",
-      "published": "2026-12-29T10:52:00-03:00"
+      "title": "Brasil aciona Lei da Reciprocidade contra União Europeia",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/brasil-aciona-lei-da-reciprocidade-contra-uniao-europeia",
+      "published": "2026-12-29T19:58:00-03:00"
     },
     {
-      "id": "1c71edabe2d23a4f",
+      "id": "da314ef428e42a55",
       "language": "pt",
       "topic": "Brasil",
       "source": "Agência Brasil",
-      "title": "Deputada eleita Anielle Franco denuncia ameaça de morte à PF",
-      "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/deputada-eleita-anielle-franco-denuncia-ameaca-de-morte-pf",
-      "published": "2026-12-29T10:46:00-03:00"
+      "title": "Trabalhadores de empresas de ônibus encerram greve no Rio de Janeiro",
+      "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/trabalhadores-de-empresas-de-onibus-encerram-greve-no-rio-de-janeiro",
+      "published": "2026-12-29T19:19:00-03:00"
     },
     {
-      "id": "c5c2ea838e1efa60",
+      "id": "40cffe3a21f25515",
       "language": "pt",
       "topic": "Brasil",
       "source": "Agência Brasil",
-      "title": "Conselho de Segurança da ONU se reúne para discutir ataque a Cuba",
-      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/conselho-de-seguranca-da-onu-se-reune-para-discutir-ataque-cuba",
-      "published": "2026-12-29T10:44:00-03:00"
+      "title": "Cidade do Rio vive mais um dia sem luz; Light admite falha",
+      "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/rio-vive-mais-um-dia-sem-luz-light-admite-falta-de-preparo-para-calor",
+      "published": "2026-12-29T19:18:00-03:00"
     },
     {
-      "id": "514b352ce7798e76",
+      "id": "ae7413bd431b9eaa",
       "language": "pt",
       "topic": "Brasil",
       "source": "Agência Brasil",
-      "title": "Desemprego cai para 5%, menor taxa desde 2012",
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/desemprego-cai-para-5-menor-taxa-desde-2012",
-      "published": "2026-12-29T10:17:00-03:00"
+      "title": "Brasília terá dois pontos facultativos por causa da posse presidencial",
+      "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/brasilia-tera-dois-pontos-facultativos-por-causa-da-posse-presidencial",
+      "published": "2026-12-29T19:10:00-03:00"
+    },
+    {
+      "id": "1fb436aacdef567f",
+      "language": "pt",
+      "topic": "Brasil",
+      "source": "Agência Brasil",
+      "title": "Justificativa dos EUA para atacar Cuba é ficção, diz Brasil na ONU",
+      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/justificativa-dos-eua-para-atacar-cuba-e-ficcao-diz-brasil-na-onu",
+      "published": "2026-12-29T18:39:00-03:00"
     }
   ],
   "unavailable": []
