@@ -1,41 +1,68 @@
 {
-  "checkedAt": "2026-12-30T14:28:28.734165+00:00",
+  "checkedAt": "2026-12-30T23:42:19.449526+00:00",
   "stories": [
     {
-      "id": "3451b9868d5dd89e",
+      "id": "4ac98e53006750fd",
       "language": "en",
       "topic": "World",
       "source": "BBC News",
-      "title": "Trump says US talking to Cuba 'on daily basis' after strikes",
-      "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-30T07:34:28+00:00"
+      "title": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
+      "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-30T21:03:27+00:00"
     },
     {
-      "id": "a3cc4686b234d38e",
+      "id": "e8a826c17cd72eb7",
       "language": "en",
       "topic": "World",
       "source": "BBC News",
-      "title": "Cubans tell of anxiety and fears over what could follow US strikes",
-      "url": "https://www.bbc.co.uk/news/articles/crx22gw8891wo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-29T21:34:32+00:00"
+      "title": "Cuba 'will not kneel before the empire', President Díaz-Canel says",
+      "url": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-30T16:12:12+00:00"
     },
     {
-      "id": "e9bc3d9cf9163b30",
+      "id": "227353d98591a2fc",
       "language": "en",
       "topic": "World",
       "source": "BBC News",
-      "title": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
-      "url": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-30T13:14:06+00:00"
+      "title": "Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack",
+      "url": "https://www.bbc.co.uk/news/articles/c9gkkg7pr32no?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-30T18:49:24+00:00"
     },
     {
       "id": "b8a6f79d53479c82",
       "language": "en",
       "topic": "World",
       "source": "BBC News",
-      "title": "Gucci owner shares fall after its boss said they 'milk' big spenders 'like cows'",
+      "title": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
       "url": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-30T13:27:36+00:00"
+      "published": "2026-12-30T16:27:31+00:00"
+    },
+    {
+      "id": "0ff38052c510a717",
+      "language": "en",
+      "topic": "Technology",
+      "source": "BBC News",
+      "title": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
+      "url": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-30T18:02:06+00:00"
+    },
+    {
+      "id": "2ab9f93400bc54ef",
+      "language": "en",
+      "topic": "World",
+      "source": "BBC News",
+      "title": "Bishop says more than 30 Christians beheaded in Mozambique",
+      "url": "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-30T15:35:16+00:00"
+    },
+    {
+      "id": "22fd0c9c006e0e74",
+      "language": "en",
+      "topic": "Technology",
+      "source": "BBC News",
+      "title": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
+      "url": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-30T15:32:19+00:00"
     },
     {
       "id": "ca8471ef906928b7",
@@ -45,15 +72,6 @@
       "title": "Google says cutting-edge AI code stolen in Christmas hack",
       "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-30T10:47:35+00:00"
-    },
-    {
-      "id": "1afc445574e60860",
-      "language": "en",
-      "topic": "World",
-      "source": "BBC News",
-      "title": "New Dune film to be released in China despite cancellation of premiere",
-      "url": "https://www.bbc.co.uk/news/articles/cvzeede52dldo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-30T12:51:21+00:00"
     },
     {
       "id": "c6b098d3d3ffa203",
@@ -83,67 +101,58 @@
       "published": "2026-12-28T00:20:31+00:00"
     },
     {
-      "id": "ceda5e9044ee88ae",
-      "language": "en",
-      "topic": "Technology",
-      "source": "BBC News",
-      "title": "Tech Life",
-      "url": "https://www.bbc.co.uk/sounds/play/w3ct8jz2?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-29T20:30:00+00:00"
-    },
-    {
-      "id": "6502d49a73d40fb3",
+      "id": "aa76a9fba5537c91",
       "language": "pt",
       "topic": "Brasil",
       "source": "Agência Brasil",
-      "title": "Saúde aciona Força Nacional do SUS para enfrentar calor extremo no Rio",
-      "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/saude-aciona-forca-nacional-do-sus-para-enfrentar-calor-extremo-no-rio",
-      "published": "2026-12-30T10:48:00-03:00"
+      "title": "Lula anuncia mais 21 nomes para compor ministério; veja lista completa",
+      "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-anuncia-mais-21-nomes-para-compor-ministerio-veja-lista-completa",
+      "published": "2026-12-30T19:51:00-03:00"
     },
     {
-      "id": "dfa98897fe72787a",
+      "id": "d6c7af23e86a6b37",
       "language": "pt",
       "topic": "Brasil",
       "source": "Agência Brasil",
-      "title": "Corpo de goleiro do Santos é encontrado após acidente em Búzios",
-      "url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/corpo-de-goleiro-do-santos-e-encontrado-apos-acidente-em-buzios",
-      "published": "2026-12-30T09:47:00-03:00"
+      "title": "Nova MP não vale para Mega da Virada e prêmio continua em R$ 1 bilhão",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/nova-mp-nao-vale-para-mega-da-virada-e-premio-continua-em-r-1-bilhao",
+      "published": "2026-12-30T19:51:00-03:00"
     },
     {
-      "id": "8d234dda929370a1",
+      "id": "25d30d132c1b3e1b",
       "language": "pt",
       "topic": "Brasil",
       "source": "Agência Brasil",
-      "title": "Papa Leão XIV pede diálogo urgente entre EUA e Cuba",
-      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/papa-leao-xiv-pede-dialogo-urgente-entre-eua-e-cuba",
-      "published": "2026-12-30T09:28:00-03:00"
+      "title": "Ministério da Cultura destina R$ 9 mi a 16 organizações sociais",
+      "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/ministerio-da-cultura-destina-r-9-mi-16-organizacoes-sociais",
+      "published": "2026-12-30T19:25:00-03:00"
     },
     {
-      "id": "499af05ade251b89",
+      "id": "6e7c3d1130d1760e",
       "language": "pt",
       "topic": "Brasil",
       "source": "Agência Brasil",
-      "title": "TV Brasil celebra 2027 com shows exclusivos do Trem do Samba",
-      "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/tv-brasil-celebra-2027-com-shows-exclusivos-do-trem-do-samba",
-      "published": "2026-12-30T09:00:00-03:00"
+      "title": "Após ataque à Cuba, Trump reúne apoio de aliados latino-americanos",
+      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/apos-ataque-cuba-trump-reune-apoio-de-aliados-latino-americanos",
+      "published": "2026-12-30T19:17:00-03:00"
     },
     {
-      "id": "54d562cce07ab8a2",
+      "id": "c0a3ac5ba36f43fb",
       "language": "pt",
       "topic": "Brasil",
       "source": "Agência Brasil",
-      "title": "Justiça decreta prisão de homem suspeito de atear fogo a loja no Rio",
-      "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/justica-decreta-prisao-de-homem-suspeito-de-atear-fogo-loja-no-rio",
-      "published": "2026-12-30T08:54:00-03:00"
+      "title": "Mais de 100 especialistas dos EUA chamam ataque à Cuba de ilegal",
+      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/mais-de-100-especialistas-dos-eua-chamam-ataque-cuba-de-ilegal",
+      "published": "2026-12-30T18:38:00-03:00"
     },
     {
-      "id": "d210524c998133a8",
+      "id": "91359b3e0f20eabf",
       "language": "pt",
       "topic": "Brasil",
       "source": "Agência Brasil",
-      "title": "LCI e LCA passam a pagar IR de 5% em 2027; veja o que muda",
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/lci-e-lca-passam-pagar-ir-de-5-em-2027-veja-o-que-muda",
-      "published": "2026-12-30T08:06:00-03:00"
+      "title": "PRF inicia Operação Réveillon 2026/2027 nesta quinta-feira",
+      "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/prf-inicia-operacao-reveillon-20262027-nesta-quinta-feira",
+      "published": "2026-12-30T18:20:00-03:00"
     }
   ],
   "unavailable": []
