@@ -1,41 +1,68 @@
 {
-  "checkedAt": "2026-12-30T23:42:19.449526+00:00",
+  "checkedAt": "2026-12-31T14:40:25.356318+00:00",
   "stories": [
+    {
+      "id": "ada96f44d1c571ea",
+      "language": "en",
+      "topic": "World",
+      "source": "BBC News",
+      "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
+      "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-31T13:29:33+00:00"
+    },
+    {
+      "id": "8dd6e856996f492c",
+      "language": "en",
+      "topic": "World",
+      "source": "BBC News",
+      "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
+      "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-31T12:33:17+00:00"
+    },
     {
       "id": "4ac98e53006750fd",
       "language": "en",
       "topic": "World",
       "source": "BBC News",
-      "title": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
+      "title": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire appears to hold",
       "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-30T21:03:27+00:00"
+      "published": "2026-12-31T11:25:36+00:00"
     },
     {
-      "id": "e8a826c17cd72eb7",
+      "id": "3461cff3f5e5c450",
       "language": "en",
       "topic": "World",
       "source": "BBC News",
-      "title": "Cuba 'will not kneel before the empire', President Díaz-Canel says",
-      "url": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-30T16:12:12+00:00"
+      "title": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
+      "url": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-31T08:35:33+00:00"
     },
     {
-      "id": "227353d98591a2fc",
+      "id": "d67f178c42aef0d9",
+      "language": "en",
+      "topic": "Technology",
+      "source": "BBC News",
+      "title": "Trump signs legislation to ban Chinese cars from US market",
+      "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-31T07:20:23+00:00"
+    },
+    {
+      "id": "a3023d75828d083c",
       "language": "en",
       "topic": "World",
       "source": "BBC News",
-      "title": "Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack",
-      "url": "https://www.bbc.co.uk/news/articles/c9gkkg7pr32no?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-30T18:49:24+00:00"
+      "title": "UK woman trafficked to Epstein ranch, New Mexico investigation alleges",
+      "url": "https://www.bbc.co.uk/news/articles/c39ww88kpjpro?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-31T10:11:44+00:00"
     },
     {
-      "id": "b8a6f79d53479c82",
+      "id": "2439b1307edcd984",
       "language": "en",
-      "topic": "World",
+      "topic": "Technology",
       "source": "BBC News",
-      "title": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
-      "url": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-30T16:27:31+00:00"
+      "title": "Woolworths says cyber-attack cost the Australian supermarket giant $647m",
+      "url": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-31T01:52:39+00:00"
     },
     {
       "id": "0ff38052c510a717",
@@ -45,15 +72,6 @@
       "title": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
       "url": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-30T18:02:06+00:00"
-    },
-    {
-      "id": "2ab9f93400bc54ef",
-      "language": "en",
-      "topic": "World",
-      "source": "BBC News",
-      "title": "Bishop says more than 30 Christians beheaded in Mozambique",
-      "url": "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-30T15:35:16+00:00"
     },
     {
       "id": "22fd0c9c006e0e74",
@@ -83,76 +101,58 @@
       "published": "2026-12-29T01:44:59+00:00"
     },
     {
-      "id": "c324f4808337d4d9",
-      "language": "en",
-      "topic": "Technology",
-      "source": "BBC News",
-      "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
-      "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-28T03:37:58+00:00"
-    },
-    {
-      "id": "cd0b26629de9e144",
-      "language": "en",
-      "topic": "Technology",
-      "source": "BBC News",
-      "title": "Indian courts have more than 50 million pending cases - can AI help?",
-      "url": "https://www.bbc.co.uk/news/articles/cj93rx4wy4dro?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-28T00:20:31+00:00"
-    },
-    {
-      "id": "aa76a9fba5537c91",
+      "id": "f82b9522be063977",
       "language": "pt",
       "topic": "Brasil",
       "source": "Agência Brasil",
-      "title": "Lula anuncia mais 21 nomes para compor ministério; veja lista completa",
-      "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-anuncia-mais-21-nomes-para-compor-ministerio-veja-lista-completa",
-      "published": "2026-12-30T19:51:00-03:00"
+      "title": "Quilombolas compartilham saberes sobre dinheiro e defesa de direitos",
+      "url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/quilombolas-compartilham-saberes-sobre-dinheiro-defesa-de-direitos",
+      "published": "2026-12-31T10:30:00-03:00"
     },
     {
-      "id": "d6c7af23e86a6b37",
+      "id": "2de8e2c1e9d8d6ee",
       "language": "pt",
       "topic": "Brasil",
       "source": "Agência Brasil",
-      "title": "Nova MP não vale para Mega da Virada e prêmio continua em R$ 1 bilhão",
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/nova-mp-nao-vale-para-mega-da-virada-e-premio-continua-em-r-1-bilhao",
-      "published": "2026-12-30T19:51:00-03:00"
+      "title": "“Foi minha melhor São Silvestre”, diz brasileira Núbia de Oliveira",
+      "url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/foi-minha-melhor-sao-silvestre-diz-brasileira-nubia-de-oliveira",
+      "published": "2026-12-31T10:01:00-03:00"
     },
     {
-      "id": "25d30d132c1b3e1b",
+      "id": "dab5e3029a6e7ca9",
       "language": "pt",
       "topic": "Brasil",
       "source": "Agência Brasil",
-      "title": "Ministério da Cultura destina R$ 9 mi a 16 organizações sociais",
-      "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/ministerio-da-cultura-destina-r-9-mi-16-organizacoes-sociais",
-      "published": "2026-12-30T19:25:00-03:00"
+      "title": "Mega da Virada recebe apostas até as 22h de hoje; prêmio é R$ 1 bilhão",
+      "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/mega-da-virada-recebe-apostas-ate-22h-de-hoje-premio-e-r-1-bilhao",
+      "published": "2026-12-31T09:17:00-03:00"
     },
     {
-      "id": "6e7c3d1130d1760e",
+      "id": "4a41402b59a97056",
       "language": "pt",
       "topic": "Brasil",
       "source": "Agência Brasil",
-      "title": "Após ataque à Cuba, Trump reúne apoio de aliados latino-americanos",
-      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/apos-ataque-cuba-trump-reune-apoio-de-aliados-latino-americanos",
-      "published": "2026-12-30T19:17:00-03:00"
+      "title": "Férias exigem atenção à alimentação de crianças e adolescentes",
+      "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/ferias-exigem-atencao-alimentacao-de-criancas-e-adolescentes",
+      "published": "2026-12-31T08:23:00-03:00"
     },
     {
-      "id": "c0a3ac5ba36f43fb",
+      "id": "532fe2771d42d093",
       "language": "pt",
       "topic": "Brasil",
       "source": "Agência Brasil",
-      "title": "Mais de 100 especialistas dos EUA chamam ataque à Cuba de ilegal",
-      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/mais-de-100-especialistas-dos-eua-chamam-ataque-cuba-de-ilegal",
-      "published": "2026-12-30T18:38:00-03:00"
+      "title": "Queniano Samwel Nyamai Mailu vence a São Silvestre",
+      "url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/queniano-samwel-nyamai-mailu-vence-sao-silvestre",
+      "published": "2026-12-31T08:02:00-03:00"
     },
     {
-      "id": "91359b3e0f20eabf",
+      "id": "c2ef10e65a001553",
       "language": "pt",
       "topic": "Brasil",
       "source": "Agência Brasil",
-      "title": "PRF inicia Operação Réveillon 2026/2027 nesta quinta-feira",
-      "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/prf-inicia-operacao-reveillon-20262027-nesta-quinta-feira",
-      "published": "2026-12-30T18:20:00-03:00"
+      "title": "São Silvestre: Núbia de Oliveira repete 3° lugar dos últimos anos",
+      "url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/sao-silvestre-nubia-de-oliveira-repete-3deg-lugar-dos-ultimos-anos",
+      "published": "2026-12-31T07:42:00-03:00"
     }
   ],
   "unavailable": []
