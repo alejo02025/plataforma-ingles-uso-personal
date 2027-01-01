@@ -1,6 +1,51 @@
 {
-  "checkedAt": "2026-12-31T23:41:10.682553+00:00",
+  "checkedAt": "2027-01-01T15:04:46.783347+00:00",
   "stories": [
+    {
+      "id": "e683747af9ea2d33",
+      "language": "en",
+      "topic": "World",
+      "source": "BBC News",
+      "title": "Raúl Castro says Cuba will 'overcome obstacles' as Trump says Castros could leave country",
+      "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
+      "published": "2027-01-01T10:41:37+00:00"
+    },
+    {
+      "id": "6dd555cc3a30172d",
+      "language": "en",
+      "topic": "World",
+      "source": "BBC News",
+      "title": "News of Kashmir avalanche did not reach outside world for days, locals tell BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
+      "published": "2027-01-01T13:10:09+00:00"
+    },
+    {
+      "id": "0f1d1b94c6bded7b",
+      "language": "en",
+      "topic": "World",
+      "source": "BBC News",
+      "title": "Israeli strikes kill 13 Palestinians in Gaza, rescuers say",
+      "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+      "published": "2027-01-01T11:03:29+00:00"
+    },
+    {
+      "id": "794e4c354d445ab7",
+      "language": "en",
+      "topic": "World",
+      "source": "BBC News",
+      "title": "In pictures: World rings in new year with spectacular celebrations",
+      "url": "https://www.bbc.co.uk/news/articles/crgjj845g0ewo?at_medium=RSS&at_campaign=rss",
+      "published": "2027-01-01T11:47:07+00:00"
+    },
+    {
+      "id": "759557194f5026d3",
+      "language": "en",
+      "topic": "World",
+      "source": "BBC News",
+      "title": "'Nothing imminent' planned against Iran, Trump says after reports he was weighing strikes",
+      "url": "https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o?at_medium=RSS&at_campaign=rss",
+      "published": "2027-01-01T06:13:43+00:00"
+    },
     {
       "id": "15372f75db46864e",
       "language": "en",
@@ -8,52 +53,7 @@
       "source": "BBC News",
       "title": "Trump raises US auto tariffs on Canada in trade war escalation",
       "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-31T23:26:28+00:00"
-    },
-    {
-      "id": "7f0306afe8793d1c",
-      "language": "en",
-      "topic": "World",
-      "source": "BBC News",
-      "title": "'The toughest year for Cubans' - BBC reports from Havana",
-      "url": "https://www.bbc.co.uk/news/videos/crx22yjz8q5eo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-31T21:09:02+00:00"
-    },
-    {
-      "id": "e683747af9ea2d33",
-      "language": "en",
-      "topic": "World",
-      "source": "BBC News",
-      "title": "Trump says US working to get stranded Americans out of Cuba",
-      "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-31T21:46:27+00:00"
-    },
-    {
-      "id": "ada96f44d1c571ea",
-      "language": "en",
-      "topic": "World",
-      "source": "BBC News",
-      "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
-      "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-31T17:53:40+00:00"
-    },
-    {
-      "id": "8dd6e856996f492c",
-      "language": "en",
-      "topic": "World",
-      "source": "BBC News",
-      "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
-      "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-31T12:33:17+00:00"
-    },
-    {
-      "id": "4ac98e53006750fd",
-      "language": "en",
-      "topic": "World",
-      "source": "BBC News",
-      "title": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
-      "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-31T20:15:31+00:00"
+      "published": "2027-01-01T04:10:27+00:00"
     },
     {
       "id": "d67f178c42aef0d9",
@@ -101,67 +101,67 @@
       "published": "2026-12-30T10:47:35+00:00"
     },
     {
-      "id": "c6b098d3d3ffa203",
+      "id": "ceda5e9044ee88ae",
       "language": "en",
       "topic": "Technology",
       "source": "BBC News",
-      "title": "VR glasses, new Xbox and 116-inch TVs - five gadgets to look out for in 2027",
-      "url": "https://www.bbc.co.uk/news/articles/cm8e00xw37lno?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-29T01:44:59+00:00"
+      "title": "Tech Life",
+      "url": "https://www.bbc.co.uk/sounds/play/w3ct8jz2?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-29T20:30:00+00:00"
     },
     {
-      "id": "77de732b1c573522",
+      "id": "5c018905a6e0d370",
       "language": "pt",
       "topic": "Brasil",
       "source": "Agência Brasil",
-      "title": "Anac prorroga prazo para obras no Aeroporto de Fernando de Noronha",
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/anac-prorroga-prazo-para-obras-no-aeroporto-de-fernando-de-noronha",
-      "published": "2026-12-31T16:44:00-03:00"
+      "title": "Salário mínimo de R$ 1.743 passa a valer nesta sexta",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2027-01/salario-minimo-de-r-1743-passa-valer-nesta-sexta",
+      "published": "2027-01-01T11:17:00-03:00"
     },
     {
-      "id": "f236bb6344c17e23",
+      "id": "374e4579afe64f1f",
       "language": "pt",
       "topic": "Brasil",
       "source": "Agência Brasil",
-      "title": "Porto Alegre decreta situação de emergência após temporal",
-      "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/porto-alegre-decreta-situacao-de-emergencia-apos-temporal",
-      "published": "2026-12-31T16:25:00-03:00"
+      "title": "TV Brasil exibe nesta sexta especial Pôr do Som, com Daniela Mercury",
+      "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/tv-brasil-exibe-nesta-sexta-especial-por-do-som-com-daniela-mercury",
+      "published": "2027-01-01T10:53:00-03:00"
     },
     {
-      "id": "e4927cd8c436df3c",
+      "id": "a5fd3cc651629535",
       "language": "pt",
       "topic": "Brasil",
       "source": "Agência Brasil",
-      "title": "Prazo para exigência de biometria em benefícios sociais é ampliado",
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/prazo-para-exigencia-de-biometria-em-beneficios-sociais-e-ampliado",
-      "published": "2026-12-31T15:47:00-03:00"
+      "title": "Salário-paternidade pode ser pedido a partir desta sexta; entenda",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/salario-paternidade-pode-ser-pedido-partir-desta-sexta-entenda",
+      "published": "2027-01-01T10:00:00-03:00"
     },
     {
-      "id": "d4b73987d094aeb3",
+      "id": "5ea29b902b47512a",
       "language": "pt",
       "topic": "Brasil",
       "source": "Agência Brasil",
-      "title": "Corridas de rua marcam a virada do ano e inspiram metas para 2027",
-      "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/corridas-de-rua-marcam-virada-do-ano-e-inspiram-metas-para-2027",
-      "published": "2026-12-31T15:17:00-03:00"
+      "title": "Pacote fiscal: veja mudanças que começam a valer nesta sexta-feira",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/pacote-fiscal-veja-mudancas-que-comecam-valer-nesta-sexta-feira",
+      "published": "2027-01-01T09:31:00-03:00"
     },
     {
-      "id": "698cf537e713ca10",
+      "id": "87cf1a36503b503b",
       "language": "pt",
       "topic": "Brasil",
       "source": "Agência Brasil",
-      "title": "Parte de Porto Alegre pode passar virada do ano sem água e luz",
-      "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/parte-de-porto-alegre-pode-passar-virada-de-ano-sem-agua-e-luz",
-      "published": "2026-12-31T14:56:00-03:00"
+      "title": "Brasileiros 60+ fazem planos para 2027 e muitos outros anos",
+      "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/brasileiros-60-fazem-planos-para-2027-e-muitos-outros-anos",
+      "published": "2027-01-01T07:30:00-03:00"
     },
     {
-      "id": "ffd0d71923228343",
+      "id": "64767ca259e55aff",
       "language": "pt",
       "topic": "Brasil",
       "source": "Agência Brasil",
-      "title": "ONS prepara novas medidas para controlar excedente de energia",
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/ons-prepara-novas-medidas-para-controlar-excedente-de-energia",
-      "published": "2026-12-31T14:12:00-03:00"
+      "title": "Mega-Sena da Virada sorteia hoje prêmio de R$ 1 bilhão",
+      "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/mega-sena-da-virada-sorteia-hoje-premio-de-r-1-bilhao",
+      "published": "2027-01-01T07:12:00-03:00"
     }
   ],
   "unavailable": []
