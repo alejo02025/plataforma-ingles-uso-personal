@@ -1,59 +1,59 @@
 {
-  "checkedAt": "2027-01-01T15:04:46.783347+00:00",
+  "checkedAt": "2027-01-01T23:48:23.594147+00:00",
   "stories": [
-    {
-      "id": "e683747af9ea2d33",
-      "language": "en",
-      "topic": "World",
-      "source": "BBC News",
-      "title": "Raúl Castro says Cuba will 'overcome obstacles' as Trump says Castros could leave country",
-      "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
-      "published": "2027-01-01T10:41:37+00:00"
-    },
     {
       "id": "6dd555cc3a30172d",
       "language": "en",
       "topic": "World",
       "source": "BBC News",
-      "title": "News of Kashmir avalanche did not reach outside world for days, locals tell BBC",
+      "title": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
       "url": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
-      "published": "2027-01-01T13:10:09+00:00"
+      "published": "2027-01-01T17:37:50+00:00"
+    },
+    {
+      "id": "0f6c73c345781c3e",
+      "language": "en",
+      "topic": "World",
+      "source": "BBC News",
+      "title": "Inside Havana shipyard targeted by US strikes",
+      "url": "https://www.bbc.co.uk/news/videos/c6pww7z5782ko?at_medium=RSS&at_campaign=rss",
+      "published": "2027-01-01T17:12:38+00:00"
+    },
+    {
+      "id": "4761c0f5fb6e0cce",
+      "language": "en",
+      "topic": "World",
+      "source": "BBC News",
+      "title": "Cuba says drones targeted in US strikes were for 'defensive' use",
+      "url": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss",
+      "published": "2027-01-01T18:18:02+00:00"
     },
     {
       "id": "0f1d1b94c6bded7b",
       "language": "en",
       "topic": "World",
       "source": "BBC News",
-      "title": "Israeli strikes kill 13 Palestinians in Gaza, rescuers say",
+      "title": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
       "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
-      "published": "2027-01-01T11:03:29+00:00"
+      "published": "2027-01-01T22:20:53+00:00"
     },
     {
-      "id": "794e4c354d445ab7",
+      "id": "6f7ab794be5b8f72",
       "language": "en",
       "topic": "World",
       "source": "BBC News",
-      "title": "In pictures: World rings in new year with spectacular celebrations",
-      "url": "https://www.bbc.co.uk/news/articles/crgjj845g0ewo?at_medium=RSS&at_campaign=rss",
-      "published": "2027-01-01T11:47:07+00:00"
+      "title": "'Every step we take is a victory': One year on from deadly Swiss ski resort fire",
+      "url": "https://www.bbc.co.uk/news/articles/cmy44k8v3pk1o?at_medium=RSS&at_campaign=rss",
+      "published": "2027-01-01T15:21:46+00:00"
     },
     {
-      "id": "759557194f5026d3",
+      "id": "157a93b234be8f32",
       "language": "en",
       "topic": "World",
       "source": "BBC News",
-      "title": "'Nothing imminent' planned against Iran, Trump says after reports he was weighing strikes",
-      "url": "https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o?at_medium=RSS&at_campaign=rss",
-      "published": "2027-01-01T06:13:43+00:00"
-    },
-    {
-      "id": "15372f75db46864e",
-      "language": "en",
-      "topic": "World",
-      "source": "BBC News",
-      "title": "Trump raises US auto tariffs on Canada in trade war escalation",
-      "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
-      "published": "2027-01-01T04:10:27+00:00"
+      "title": "Burnham urged alternative to Iran strikes in Trump call, No 10 says",
+      "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
+      "published": "2027-01-01T23:42:46+00:00"
     },
     {
       "id": "d67f178c42aef0d9",
@@ -101,67 +101,58 @@
       "published": "2026-12-30T10:47:35+00:00"
     },
     {
-      "id": "ceda5e9044ee88ae",
-      "language": "en",
-      "topic": "Technology",
-      "source": "BBC News",
-      "title": "Tech Life",
-      "url": "https://www.bbc.co.uk/sounds/play/w3ct8jz2?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-29T20:30:00+00:00"
-    },
-    {
-      "id": "5c018905a6e0d370",
+      "id": "e3dc6e85feee26ff",
       "language": "pt",
       "topic": "Brasil",
       "source": "Agência Brasil",
-      "title": "Salário mínimo de R$ 1.743 passa a valer nesta sexta",
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2027-01/salario-minimo-de-r-1743-passa-valer-nesta-sexta",
-      "published": "2027-01-01T11:17:00-03:00"
+      "title": "Com 10 minutos de fogos, 1 milhão acompanham virada em Fortaleza",
+      "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2027-01/com-10-minutos-de-fogos-1-milhao-acompanham-virada-em-fortaleza",
+      "published": "2027-01-01T17:37:00-03:00"
     },
     {
-      "id": "374e4579afe64f1f",
+      "id": "9bfd6cff4dd0a72b",
       "language": "pt",
       "topic": "Brasil",
       "source": "Agência Brasil",
-      "title": "TV Brasil exibe nesta sexta especial Pôr do Som, com Daniela Mercury",
-      "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/tv-brasil-exibe-nesta-sexta-especial-por-do-som-com-daniela-mercury",
-      "published": "2027-01-01T10:53:00-03:00"
+      "title": "Mulher morre em festa de Ano Novo em Salvador após desabamento em bar",
+      "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2027-01/mulher-morre-em-festa-de-ano-novo-em-salvador-apos-desabamento-em-bar",
+      "published": "2027-01-01T17:28:00-03:00"
     },
     {
-      "id": "a5fd3cc651629535",
+      "id": "19794d0834f7d465",
       "language": "pt",
       "topic": "Brasil",
       "source": "Agência Brasil",
-      "title": "Salário-paternidade pode ser pedido a partir desta sexta; entenda",
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/salario-paternidade-pode-ser-pedido-partir-desta-sexta-entenda",
-      "published": "2027-01-01T10:00:00-03:00"
+      "title": "Bombeiros buscam 3 desaparecidos após naufrágio na Região dos Lagos",
+      "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2027-01/bombeiros-buscam-3-desaparecidos-apos-naufragio-na-regiao-dos-lagos",
+      "published": "2027-01-01T17:20:00-03:00"
     },
     {
-      "id": "5ea29b902b47512a",
+      "id": "63276fd89cdb454a",
       "language": "pt",
       "topic": "Brasil",
       "source": "Agência Brasil",
-      "title": "Pacote fiscal: veja mudanças que começam a valer nesta sexta-feira",
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/pacote-fiscal-veja-mudancas-que-comecam-valer-nesta-sexta-feira",
-      "published": "2027-01-01T09:31:00-03:00"
+      "title": "Campeã da Libertadores, Byanca Brasil se consagra Rainha da América",
+      "url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2027-01/campea-da-libertadores-byanca-brasil-se-consagra-rainha-da-america",
+      "published": "2027-01-01T17:13:00-03:00"
     },
     {
-      "id": "87cf1a36503b503b",
+      "id": "cafe1a87aded3b93",
       "language": "pt",
       "topic": "Brasil",
       "source": "Agência Brasil",
-      "title": "Brasileiros 60+ fazem planos para 2027 e muitos outros anos",
-      "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/brasileiros-60-fazem-planos-para-2027-e-muitos-outros-anos",
-      "published": "2027-01-01T07:30:00-03:00"
+      "title": "Inmet emite aviso de perigo para tempestade neste sábado em 21 estados",
+      "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2027-01/inmet-emite-aviso-de-perigo-para-tempestade-neste-sabado-em-21-estados",
+      "published": "2027-01-01T16:59:00-03:00"
     },
     {
-      "id": "64767ca259e55aff",
+      "id": "3c9e497dbe7c8197",
       "language": "pt",
       "topic": "Brasil",
       "source": "Agência Brasil",
-      "title": "Mega-Sena da Virada sorteia hoje prêmio de R$ 1 bilhão",
-      "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/mega-sena-da-virada-sorteia-hoje-premio-de-r-1-bilhao",
-      "published": "2027-01-01T07:12:00-03:00"
+      "title": "Paulista reúne milhares com queima de fogos de 16 minutos",
+      "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2027-01/paulista-reune-milhares-com-queima-de-fogos-de-16-minutos",
+      "published": "2027-01-01T16:22:00-03:00"
     }
   ],
   "unavailable": []
